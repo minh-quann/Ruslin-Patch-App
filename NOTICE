@@ -5,6 +5,5 @@ TikTok: minh-quann/buwin-tiktok-patches, based on icysymmetra/tiktok-patches-for
 Facebook: minh-quann/buwin-facebook-patch, based on SysAdminDoc/Hushfacebook.
 Instagram: SysAdminDoc/HushGram.
 Messenger: SysAdminDoc/HushMessenger.
-Telegram: SysAdminDoc/HushTelegram.
 
 All original LICENSE and NOTICE files remain in apps/<app>/. Additional attribution, including Kyant/MEBIECO liquid-glass work, remains with the relevant sources and notices. The MPP includes per-project license/notice copies. Rebranding does not remove original authorship or license obligations.

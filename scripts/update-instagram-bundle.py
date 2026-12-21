@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Replace compiled Instagram payloads in a five-app MPP, preserving other app payloads.
+"""Replace compiled Instagram payloads in a four-app MPP, preserving other app payloads.
 
 Run apps/instagram/scripts/build-local-extension.py first. This incremental path
 requires the base bundle's source commit to match the parent of the current commit
@@ -64,7 +64,7 @@ def main():
         unchanged = 0
         for name in original.namelist():
             if name == 'classes.dex' or name.endswith('.class') or any(name.startswith('extensions/'+app+'/')
-                    for app in ('facebook', 'tiktok', 'messenger', 'telegram')):
+                    for app in ('facebook', 'tiktok', 'messenger')):
                 if original.read(name) != result.read(name):
                     raise ValueError('Unexpected change outside Instagram: '+name)
                 unchanged += 1

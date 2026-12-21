@@ -16,7 +16,7 @@ def canonical_inputs(desktop=None, sdk=None):
     source=[];catalog=[]
     sdk=Path(sdk) if sdk else Path.home()/'Android/Sdk'
     desktop=Path(desktop) if desktop else Path.home()/'.local/share/morphe-desktop/morphe-desktop.jar'
-    for app in ('tiktok','facebook','instagram','messenger','telegram'):
+    for app in ('tiktok','facebook','instagram','messenger'):
         project=ROOT/'apps'/app
         for prefix in ('patches/src/main','extensions'):
             for p in (project/prefix).rglob('*'):

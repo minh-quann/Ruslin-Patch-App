@@ -22,11 +22,5 @@
     "source": "https://github.com/SysAdminDoc/HushMessenger.git",
     "commit": "9655b1cd6118d5db3435430b0ef83d285b006b50",
     "local_source": null
-  },
-  {
-    "app": "telegram",
-    "source": "https://github.com/SysAdminDoc/HushTelegram.git",
-    "commit": "d5aa988d2dc845518e502e0435c492a4ef95c8a5",
-    "local_source": null
   }
 ]

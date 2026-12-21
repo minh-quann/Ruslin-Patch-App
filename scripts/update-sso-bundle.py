@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Package the Facebook/Instagram SSO fix into an existing five-app bundle.
+"""Package the Facebook/Instagram SSO fix into an existing four-app bundle.
 
 Build both extensions and scripts/build.py --apps facebook instagram --patches-only
 into --patch-classes first. Unmodified app payloads and patch class bytes are verified.
@@ -69,7 +69,7 @@ def main():
         payloads['META-INF/MANIFEST.MF'] = manifest_bytes(headers)
         verified = 0
         for name in base.namelist():
-            unchanged = any(name.startswith('extensions/'+app+'/') for app in ('tiktok','messenger','telegram'))
+            unchanged = any(name.startswith('extensions/'+app+'/') for app in ('tiktok','messenger'))
             unchanged |= name.endswith('.class') and not name.startswith(SCOPES)
             if unchanged:
                 if payloads[name] != base.read(name): raise ValueError('Unexpected changed payload: '+name)

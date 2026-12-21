@@ -41,13 +41,6 @@ UPSTREAM_MAP = {
         'bundle_file': 'apps/messenger/patches-bundle.json',
         'fallback_version': '0.27.0',
     },
-    'telegram': {
-        'name': 'Telegram',
-        'repo': 'HushTelegram',
-        'icon': '✈️',
-        'bundle_file': 'apps/telegram/patches-bundle.json',
-        'fallback_version': '0.0.21',
-    },
     'tiktok': {
         'name': 'TikTok',
         'repo': 'HushFeed',
@@ -310,7 +303,7 @@ def main():
     parser.add_argument(
         '--app',
         choices=list(UPSTREAM_MAP.keys()),
-        help='Chỉ kiểm tra một ứng dụng cụ thể (facebook, instagram, messenger, telegram)',
+        help='Chỉ kiểm tra một ứng dụng cụ thể (facebook, instagram, messenger)',
     )
     parser.add_argument(
         '--json',

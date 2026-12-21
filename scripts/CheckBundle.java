@@ -10,9 +10,16 @@ public final class CheckBundle {
    var headers=jar.getManifest().getMainAttributes();
    if(!"Ruslin".equals(headers.getValue("Name")) || !headers.getValue("Description").startsWith("Ruslin ")
       || !headers.getValue("Author").startsWith("Ruslin "))throw new IllegalStateException("Unexpected bundle branding");
-   if(jar.stream().anyMatch(e->e.getName().startsWith("extensions/telegram/") ||
-       e.getName().equals("extensions/viettype.dex") || e.getName().startsWith("app/hushtelegram/")))
-    throw new IllegalStateException("Unexpected Telegram or keyboard payload");
+   var expectedExtensions=Set.of(
+       "extensions/facebook/facebook.mpe", "extensions/facebook/shared.mpe",
+       "extensions/instagram/instagram.mpe", "extensions/instagram/shared.mpe",
+       "extensions/tiktok/tiktok.mpe", "extensions/tiktok/shared.mpe",
+       "extensions/messenger/messenger.mpe");
+   var bundledExtensions=new TreeSet<String>();
+   jar.stream().filter(e->!e.isDirectory() && e.getName().startsWith("extensions/"))
+       .forEach(e->bundledExtensions.add(e.getName()));
+   if(!expectedExtensions.equals(bundledExtensions))
+    throw new IllegalStateException("Unexpected extension inventory: "+bundledExtensions);
    var entry=jar.getJarEntry("buwin/canonical-inputs.json");
    if(entry==null)throw new IllegalStateException("Missing build inputs");
    String json=new String(jar.getInputStream(entry).readAllBytes(),java.nio.charset.StandardCharsets.UTF_8);

@@ -1,6 +1,6 @@
 # Kiến trúc Ruslin Patch App
 
-Repo giữ năm dự án dưới `apps/`. Các thư mục là mã nguồn thật đã nhập vào Git, không phải submodule và không phụ thuộc vào thư mục Honor cũ khi build. `upstreams.lock.json` ghi URL và commit nhập; LICENSE/NOTICE của từng nguồn được giữ nguyên.
+Bundle chọn bốn dự án dưới `apps/`. Các thư mục là mã nguồn thật đã nhập vào Git, không phải submodule và không phụ thuộc vào thư mục Honor cũ khi build. `upstreams.lock.json` ghi URL và commit nhập; LICENSE/NOTICE của từng nguồn được giữ nguyên.
 
 ## Bundle chung
 
@@ -35,10 +35,10 @@ Outline tự vẽ dùng cùng canvas/aspect và bounding box nét với glyph đ
 - Chỉ capsule nhận thao tác đổi tab; vùng trong suốt ngoài capsule chuyển thao tác về content native. Sheet nằm phía trên vẫn giữ quyền nhận touch.
 - Pause Activity, detach hoặc tắt công tắc sẽ tháo host, khôi phục alpha/chiều cao/margin/padding và callback touch.
 
-## Instagram và Telegram
+## Facebook và Instagram
 
-Mục cài đặt đổi thành Ruslin; package, khóa cấu hình và thông tin ghi nhận nguồn giữ nguyên. Instagram dùng renderer Compose/Kyant của Facebook khi bật Liquid glass trên Android 12+; xem `instagram-liquid-glass.md`. Telegram chưa có kính.
+`scripts/selected-patches.pro` giữ các hàm mà Morphe gọi để nạp patch và các lớp chúng cần. R8 xử lý hai app trước khi D8 tạo DEX. Cả hai bản dùng chung danh sách tính năng. `scripts/CheckBundle.java` kiểm tra từng tên trong catalog sau build.
 
-Một lỗi hợp đồng upstream của Telegram được sửa: `ProxyPromotions.isSponsoredProxyDialog` phải public static, đúng như patch kiểm tra và viết lại. Bản build D8 giữ quyền truy cập Java thật nên package-private làm patch mặc định dừng.
+Hai extension đăng ký trực tiếp bộ vẽ thanh kính và nền AMOLED sau khi khởi tạo context. Cài đặt, shortcut và các hook thông báo của bản fork không được đăng ký. Các lớp tiện ích dùng chung vẫn nằm trong extension.
 
 Instagram yêu cầu build identity trong manifest. Bundle Ruslin ghi các digest nguồn, catalog và công cụ local theo schema hg1 mà runtime này hiểu. Đây là định danh build local của Ruslin, không phải chứng nhận phát hành HushGram. Chi tiết nằm trong `buwin/canonical-inputs.json` của MPP.
