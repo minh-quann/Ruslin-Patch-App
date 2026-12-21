@@ -39,6 +39,9 @@ public final class CheckBundle {
         || !versions.get(0).getVersionCodes().equals(Map.of(SupportedAbi.ARM64_V8A,fb?708120120:386514807)))
       throw new IllegalStateException("Unexpected target or default for "+pkg+": "+patch.getName());
     }
+    if(pkg.equals("com.facebook.orca") && (!patch.getOptions().isEmpty() || !patch.getDefault() || c.getTargets().size()!=1
+       || !"591.1.0.72.94".equals(c.getTargets().get(0).getVersion())))
+     throw new IllegalStateException("Unexpected Messenger options, version or default: "+patch.getName());
     if(pkg.equals("com.zhiliaoapp.musically") && (!patch.getOptions().isEmpty() || !patch.getDefault() || c.getTargets().size()!=1
        || !"48.3.3".equals(c.getTargets().get(0).getVersion())))
      throw new IllegalStateException("Unexpected TikTok options, version or default: "+patch.getName());
@@ -70,7 +73,7 @@ public final class CheckBundle {
    throw new IllegalStateException("Unexpected TikTok patches: "+names.get("com.zhiliaoapp.musically"));
   if(!names.get("com.instagram.android").equals(Set.of("Buwin Liquid Glass","AMOLED black theme","Hide ads")))
    throw new IllegalStateException("Unexpected Instagram patches: "+names.get("com.instagram.android"));
-  if(!names.getOrDefault("com.facebook.orca",Set.of()).contains("Buwin Liquid Glass"))throw new IllegalStateException("Missing Messenger glass patch");
+  if(!names.getOrDefault("com.facebook.orca",Set.of()).equals(Set.of("Buwin Liquid Glass","Hide Meta AI")))throw new IllegalStateException("Unexpected Messenger patches");
   System.out.println("Public patches: "+named.size());targets.forEach((pkg,count)->System.out.println(pkg+": "+count));
   System.out.println("Resolved extension streams: "+extensions);System.out.println("PASS: all patch classes loaded; package boundaries, unique names and extension resources verified");
  }

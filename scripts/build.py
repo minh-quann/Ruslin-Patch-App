@@ -51,6 +51,7 @@ def patch_sources(app, output):
 def select_features(classes, out, desktop, sdk):
     """Shrink the curated catalogs. D8 and desktop use the same result."""
     roots = [classes / 'app/buwin/bundle' / app for app in ('tiktok', 'facebook', 'instagram')]
+    roots.append(classes / 'app/hushmessenger/patches')
     programs = [root for root in roots if root.is_dir()]
     if not programs:
         return

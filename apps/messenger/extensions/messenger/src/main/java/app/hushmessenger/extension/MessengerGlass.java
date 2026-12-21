@@ -24,6 +24,7 @@ public final class MessengerGlass implements Application.ActivityLifecycleCallba
     public static Context context() { return Settings.appContext; }
     public static synchronized void register(Application app) {
         if (registered || app==null || Build.VERSION.SDK_INT<31) return;
+        Settings.appContext = app;
         app.registerActivityLifecycleCallbacks(new MessengerGlass()); registered=true;
     }
     @Override public void onActivityResumed(Activity activity) {
@@ -67,7 +68,7 @@ public final class MessengerGlass implements Application.ActivityLifecycleCallba
         boolean bottomHost = false;
         for (android.view.ViewParent parent = row.getParent(); parent instanceof View;
                 parent = parent.getParent()) {
-            if (((View) parent).getId() == 0x7f0b090f) {
+            if (((View) parent).getId() == 0x7f0b08f6) {
                 bottomHost = true;
                 break;
             }

@@ -182,6 +182,8 @@ def main():
         config.write_text('package app.hushmessenger.extension; public final class BuildConfig { public static final String VERSION_NAME = "0.1.0-local"; public static final boolean DEBUG = false; }')
         def compile_java(directories, destination, classpath):
             sources = sorted(p for directory in directories for p in (ROOT / directory if isinstance(directory, str) else directory).rglob('*.java'))
+            if destination == classes:
+                sources.append(ROOT / 'extensions/messenger/src/main/java/app/hushmessenger/extension/MessengerGlass.java')
             source_list = work / (destination.name + '.txt')
             source_list.write_text('\n'.join('"' + str(p) + '"' for p in sources))
             run(['javac', '-encoding', 'UTF-8', '-source', '17', '-target', '17',
@@ -194,7 +196,7 @@ def main():
             compile_java(['extensions/messenger/src/stubs/java'], stubs_dir, [android])
         kotlin_dependencies = compile_kotlin(android, classes)
         kotlin_classes = {p.relative_to(classes).as_posix() for p in classes.rglob('*.class')}
-        compile_java(['extensions/messenger/src/main/java', generated],
+        compile_java(['extensions/messenger/src/main/java/app/hushmessenger/extension/navigation', 'extensions/messenger/src/ruslin/java'],
                      classes, [android, classes, annotations[-1], stubs_dir, *kotlin_dependencies])
         jar_classes(classes, work / 'extension.jar')
         # Match the two-payload patcher layout. Shared classes are library

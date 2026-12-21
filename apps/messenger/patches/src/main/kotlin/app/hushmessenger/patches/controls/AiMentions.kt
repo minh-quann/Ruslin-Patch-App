@@ -78,7 +78,7 @@ internal fun Method.aiMentionGates(): List<Int> {
     if (sections.isEmpty()) mentionsChanged("no Meta AI section")
     if (sections.map { code[it].string() }.toSet().size != sections.size) mentionsChanged("a section repeats")
     val jumps = jumpTargets()
-    val sentinels = code.filter { it.opcode == Opcode.SGET_OBJECT && it.reference() == activeProfile.pluginSentinel }
+    val sentinels = code.filter { it.opcode == Opcode.SGET_OBJECT && it.reference() == "LX/1lZ;->A03:Ljava/lang/Object;" }
         .map { (it as OneRegisterInstruction).registerA }.toSet()
     return sections.map { at ->
         val skip = code.getOrNull(at - 2) as? TwoRegisterInstruction
@@ -88,7 +88,7 @@ internal fun Method.aiMentionGates(): List<Int> {
         var back = at - 3
         while (code.getOrNull(back)?.opcode in MOVE_OBJECTS && (code[back] as TwoRegisterInstruction).registerA !in setOf(state, disabled)) back--
         val localMarker = code.getOrNull(back)?.let {
-            it.opcode == Opcode.SGET_OBJECT && it.reference() == activeProfile.pluginSentinel && (it as OneRegisterInstruction).registerA == disabled
+            it.opcode == Opcode.SGET_OBJECT && it.reference() == "LX/1lZ;->A03:Ljava/lang/Object;" && (it as OneRegisterInstruction).registerA == disabled
         } == true
         if (localMarker) back--
         val read = code.getOrNull(back)

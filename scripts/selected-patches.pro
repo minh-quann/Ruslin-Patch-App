@@ -35,3 +35,8 @@
 -keep class app.buwin.bundle.tiktok.patches.tiktok.profile.ShowFollowStatusPatchKt { public static *** getShowFollowStatusPatch(); }
 -keep class app.buwin.bundle.tiktok.patches.tiktok.promobanners.HideFloatingPromotionsPatchKt { public static *** getHideFloatingPromotionsPatch(); }
 -keep class app.buwin.bundle.facebook.patches.facebook.menu.HideDatingPatchKt { public static *** getHideDatingPatch(); }
+-keep class app.hushmessenger.patches.controls.LiquidGlassPatchKt {
+    public static *** getLiquidGlassPatch();
+    public static *** getRuslinMetaAiPatch();
+}
+-keep class app.hushmessenger.patches.controls.LiquidGlassPatchKt$** { *; }

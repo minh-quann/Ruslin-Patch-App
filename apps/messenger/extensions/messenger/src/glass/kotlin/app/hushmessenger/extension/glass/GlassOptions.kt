@@ -8,8 +8,6 @@ internal object GlassOptions {
 }
 internal object MessengerTheme {
     @JvmStatic @JvmOverloads fun on(context: android.content.Context? = MessengerGlass.context()): Boolean {
-        if (app.hushmessenger.extension.MaterialYouTheme.hasDarkModeAnswer())
-            return app.hushmessenger.extension.MaterialYouTheme.isDarkMode()
         return context?.let { app.buwin.glass.HostGlassTheme.isDark(it) } ?: false
     }
 }

@@ -186,7 +186,7 @@ internal object NativeLiquidTabs {
         private fun findNavigationHost(row: View): View {
             var current: View? = row
             while (current != null) {
-                if (current.id == 0x7f0b090f) return current
+                if (current.id == 0x7f0b08f6) return current
                 current = current.parent as? View
             }
             return row
