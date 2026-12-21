@@ -11,12 +11,11 @@ import app.morphe.util.addInstructionsWithLabels
 import app.morphe.patcher.extensions.InstructionExtensions.getInstruction
 import app.morphe.patcher.patch.BytecodePatchContext
 import app.morphe.patcher.patch.PatchException
-import app.morphe.patches.tiktok.misc.settings.configurableBytecodePatch as bytecodePatch
+import app.morphe.patcher.patch.bytecodePatch
 import app.morphe.patcher.util.proxy.mutableTypes.MutableMethod
 import app.morphe.patcher.util.smali.ExternalLabel
 import app.morphe.patches.shared.compat.AppCompatibilities
 import app.morphe.patches.tiktok.misc.extension.sharedExtensionPatch
-import app.morphe.patches.tiktok.misc.navigation.forYouShowRepairPatch
 import app.morphe.patches.tiktok.shared.requireLocals
 import app.morphe.patches.tiktok.shared.requireRegisters
 import app.morphe.util.findFreeRegister
@@ -353,7 +352,7 @@ val settingsPatch = bytecodePatch(
     default = true,
 ) {
     category("Settings")
-    dependsOn(sharedExtensionPatch, forYouShowRepairPatch, managerQueryPatch)
+    dependsOn(sharedExtensionPatch)
 
     compatibleWith(*AppCompatibilities.tiktok())
 
@@ -663,9 +662,6 @@ val settingsPatch = bytecodePatch(
         }
 
         resolveOpenDebugFunction2Method().openMorpheSettingsAtStart("0")
-        // A long press on For You, TikTok's nearest thing to a logo on the feed, opens the page
-        // too. A build where it can't be found keeps everything above and leaves For You alone.
-        hookForYouLongPress()
         registerForBuildDetails("enableSettings")
     }
 }

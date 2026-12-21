@@ -135,7 +135,7 @@ public abstract class Setting<T> {
      * The preferences file every setting is saved to. A constant, so code that runs before
      * Hushfeed has a context can name the file without loading this class.
      */
-    public static final String PREFERENCES_NAME = "morphe_prefs";
+    public static final String PREFERENCES_NAME = "buwin_tiktok_prefs";
 
     /**
      * Preference all instances are saved to.

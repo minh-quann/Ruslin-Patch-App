@@ -160,8 +160,32 @@ def main():
         dex_directory.mkdir()
         kotlin_classpath = [part for dependency in kotlin_dependencies for part in ['--classpath', dependency]]
         rules = work / 'glass-r8.pro'
-        rules.write_text('''-keep class app.morphe.extension.** { *; }
--keep class de.sciss.jump3r.** { *; }
+        rules.write_text('''# Keep host entry points. Other extension code is retained only when reachable.
+-keep class app.morphe.extension.shared.Utils { *; }
+-keep class app.morphe.extension.tiktok.settings.SettingsStatus { *; }
+-keep class app.morphe.extension.tiktok.settings.TikTokActivityHook { *; }
+-keep class app.morphe.extension.tiktok.settings.LaunchCrashCleanup { *; }
+-keep class app.morphe.extension.tiktok.glass.** { *; }
+-keep class app.morphe.extension.tiktok.feed.Native* { *; }
+-keep class app.morphe.extension.tiktok.feed.VideoOverlayHider { *; }
+-keep class app.morphe.extension.tiktok.feedfilter.FeedItemsFilter {
+    public static *** filter(com.ss.android.ugc.aweme.feed.model.FeedItemList);
+    public static *** filterOnRead(...);
+    public static *** topViewPreloadInstalled(...);
+    public static *** dropTopViewPreload(...);
+}
+-keep class app.morphe.extension.tiktok.comment.CommentCopySanitizer { *; }
+-keep class app.morphe.extension.tiktok.featurecontrols.** { *; }
+-keep class app.morphe.extension.tiktok.font.** { *; }
+-keep class app.morphe.extension.tiktok.inbox.SuggestedVideoPushBlock { *; }
+-keep class app.morphe.extension.tiktok.interaction.ResumeVideoAfterScrollPatch { *; }
+-keep class app.morphe.extension.tiktok.misc.PerformanceSwitches { *; }
+-keep class app.morphe.extension.tiktok.profile.FollowStatus { *; }
+-keep class app.morphe.extension.tiktok.publishdate.AlwaysShowPublishDatePatch { *; }
+-keep class app.morphe.extension.tiktok.seekbar.** { *; }
+-keep class app.morphe.extension.tiktok.speed.** { *; }
+-keep class app.morphe.extension.tiktok.upload.HdUpload { *; }
+-keepnames class app.morphe.extension.** { *; }
 -dontwarn de.sciss.jump3r.**
 -keepattributes Signature,InnerClasses,EnclosingMethod,RuntimeVisibleAnnotations,AnnotationDefault
 -repackageclasses app.morphe.extension.tiktok.glass.runtime

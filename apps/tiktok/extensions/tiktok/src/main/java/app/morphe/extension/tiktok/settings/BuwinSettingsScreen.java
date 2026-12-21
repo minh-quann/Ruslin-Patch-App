@@ -26,9 +26,10 @@ final class BuwinSettingsScreen extends ScrollView {
         toggle("Thanh trạng thái trong suốt", SEE_THROUGH_STATUS_BAR);
         toggle("Dùng phông chữ hệ thống", SYSTEM_FONT);
         section("Chống lưu ảnh màn hình");
+        slider("Độ hiển thị khi làm mờ", FADE_CONTROLS_OPACITY, 0, 100, "%");
         Switch dim = control("Làm mờ khi không chạm", !"off".equals(BURN_IN_GUARD.get()));
         SeekBar timeout = slider("Thời gian chờ", BURN_IN_IDLE_TIMEOUT, 1, 10, " giây");
-        SeekBar opacity = slider("Độ hiển thị khi làm mờ", BURN_IN_IDLE_LEVEL, 0, 100, "%");
+        SeekBar opacity = slider("Độ hiển thị khi không chạm", BURN_IN_IDLE_LEVEL, 0, 100, "%");
         timeout.setEnabled(dim.isChecked());
         opacity.setEnabled(dim.isChecked());
         dim.setOnCheckedChangeListener((button, on) -> {

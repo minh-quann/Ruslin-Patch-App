@@ -41,7 +41,7 @@ public final class FeatureControls {
 
     /** Runs after TikTok has attached and configured its profile rewards icon. */
     public static void hideProfileRewardsShortcut(View shortcut) {
-        if (shortcut != null && Settings.HIDE_PROFILE_REWARDS_SHORTCUT.get()) {
+        if (shortcut != null && Settings.HIDE_HOMEPAGE_COIN.get()) {
             shortcut.setVisibility(View.GONE);
         }
     }

@@ -217,8 +217,7 @@ public final class FeedItemsFilter {
 
     /** The main feed's response, as fetchFeedList returns it. */
     public static void filter(FeedItemList feedItemList) {
-        markMainFeed(feedItemList);
-        filterList(feedItemList);
+        filterOnRead(feedItemList);
     }
 
     /**
@@ -294,7 +293,18 @@ public final class FeedItemsFilter {
     public static void filterOnRead(FeedItemList feedItemList) {
         try {
             HookStatus.bound("main feed", "FeedItemList.getItems");
-            filterList(feedItemList);
+            if (feedItemList == null || feedItemList.items == null || !ADS_FILTER.getEnabled()) return;
+            List<?> items = feedItemList.items;
+            List<Object> kept = null;
+            for (int i = 0; i < items.size(); i++) {
+                Object item = items.get(i);
+                if (item instanceof Aweme && ADS_FILTER.getFiltered((Aweme) item)) {
+                    if (kept == null) kept = new ArrayList<>(items.subList(0, i));
+                } else if (kept != null) {
+                    kept.add(item);
+                }
+            }
+            if (kept != null) feedItemList.items = kept;
         } catch (Throwable ex) {
             HookStatus.threw("main feed", "FeedItemList.getItems", ex);
             Logger.printException(() -> "Could not filter the main feed while reading it", ex);

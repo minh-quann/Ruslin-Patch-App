@@ -28,7 +28,6 @@ private const val MAIN_ACTIVITY_CLASS = "Lcom/ss/android/ugc/aweme/main/MainActi
 private const val HOST_APPLICATION_CLASS = "Lcom/ss/android/ugc/aweme/app/host/AwemeHostApplication;"
 private const val JATO_INIT_TASK_CLASS = "Lcom/ss/android/ugc/aweme/legoImp/task/JatoInitTask;"
 private const val STORE_REGION_INIT_TASK_CLASS = "Lcom/ss/android/ugc/aweme/legoImp/task/StoreRegionInitTask;"
-private const val MEDIA_CACHE_CLASS = "Lapp/morphe/extension/tiktok/download/MediaCache;"
 
 internal object MainActivityOnCreateFingerprint : Fingerprint(
     definingClass = MAIN_ACTIVITY_CLASS,
@@ -58,12 +57,8 @@ internal object StoreRegionInitTaskRunFingerprint : Fingerprint(
     parameters = listOf("Landroid/content/Context;"),
 )
 
-// The Home tab's long press into Hushfeed's settings follows the main activity from here; it
-// stays inert unless Feed tab navigation is in the bundle.
 private val initHook = ExtensionHook(
     fingerprint = MainActivityOnCreateFingerprint,
-    postContextClassDescriptor = "Lapp/morphe/extension/tiktok/navigation/HomeTabSettingsShortcut;",
-    postContextMethodName = "install",
 )
 
 private val hostApplicationInitHook = ExtensionHook(
@@ -78,8 +73,6 @@ private val hostApplicationInitHook = ExtensionHook(
         } + 1
     },
     contextRegisterResolver = { "p1" },
-    postContextClassDescriptor = MEDIA_CACHE_CLASS,
-    postContextMethodName = "reconcileAsync",
 )
 
 private val jatoInitHook = ExtensionHook(
