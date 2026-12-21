@@ -111,9 +111,7 @@ private fun BytecodePatchContext.dismissCall(type: String, name: String): String
 @Suppress("unused")
 val hideCaptchaPopupsPatch = bytecodePatch(
     name = "Hide CAPTCHA popups",
-    description = "Skips the puzzle TikTok shows while you're just browsing. A puzzle right after " +
-        "you like, follow, comment or repost still shows, and so do sign-in, SMS and two-step " +
-        "checks. Starts off. Turn it on in Hushfeed settings > Feed screen, then restart TikTok.",
+    description = "Ẩn cửa sổ CAPTCHA khi duyệt. Giữ xác minh đăng nhập và tương tác.",
     default = true,
 ) {
     category("Feed")

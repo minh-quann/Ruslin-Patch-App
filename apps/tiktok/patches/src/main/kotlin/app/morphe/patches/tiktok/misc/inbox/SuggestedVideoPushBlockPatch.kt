@@ -119,9 +119,7 @@ internal val notificationFilterPatch = bytecodePatch {
 @Suppress("unused")
 val suggestedVideoPushBlockPatch = bytecodePatch(
     name = "Block suggested video notifications",
-    description = "Stops TikTok's \"Videos you might like\" notifications about popular videos " +
-        "it picked for you. Messages, comments, likes and posts from people you follow still come " +
-        "through. On by default. Turn it off in Hushfeed settings > Inbox.",
+    description = "Tắt thông báo video đề xuất.",
     default = true,
 ) {
     category("Inbox")

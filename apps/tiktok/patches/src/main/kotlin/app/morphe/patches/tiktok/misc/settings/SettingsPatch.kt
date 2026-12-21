@@ -348,10 +348,8 @@ private fun BytecodePatchContext.settingsIconResourceId(): Int {
 
 @Suppress("unused")
 val settingsPatch = bytecodePatch(
-    name = "Settings",
-    description = "Adds the Hushfeed settings page to TikTok, at the top of Settings and " +
-        "privacy. Pressing and holding For You at the top of the feed opens it too. That's where " +
-        "you turn Hushfeed's features on and off. Works as soon as you patch it in, with no switch.",
+    name = "Buwin Settings",
+    description = "Màn hình cài đặt riêng trong Cài đặt và quyền riêng tư.",
     default = true,
 ) {
     category("Settings")
@@ -614,7 +612,7 @@ val settingsPatch = bytecodePatch(
         val moveResultIndex = getStringInvokeIndex + 1
         val titleStringRegister = compose.getInstruction<OneRegisterInstruction>(moveResultIndex).registerA
 
-        composeMutable.addInstruction(moveResultIndex + 1, "const-string v$titleStringRegister, \"Hushfeed\"")
+        composeMutable.addInstruction(moveResultIndex + 1, "const-string v$titleStringRegister, \"Buwin\"")
 
         OpenDebugCellVmDefaultStateFingerprint.methodOrNull?.let { defaultState ->
             defaultState.implementationOrPatchException("Settings")

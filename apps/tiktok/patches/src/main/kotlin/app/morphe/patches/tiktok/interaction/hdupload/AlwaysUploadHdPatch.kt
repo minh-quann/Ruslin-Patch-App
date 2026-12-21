@@ -80,9 +80,8 @@ internal fun hdChoiceReads(method: Method): List<Int> {
 @Suppress("unused")
 val alwaysUploadHdPatch = bytecodePatch(
     name = "Always upload in HD",
-    description = "Posts every video you upload in HD, as if you'd turned on TikTok's own HD " +
-        "upload setting each time. Videos TikTok doesn't count as high quality post as usual. " +
-        "Starts off. Turn it on in Hushfeed settings > App.",
+    description = "Bật tải lên HD.",
+    default = true,
 ) {
     category("Interaction")
     dependsOn(settingsPatch, sharedExtensionPatch)

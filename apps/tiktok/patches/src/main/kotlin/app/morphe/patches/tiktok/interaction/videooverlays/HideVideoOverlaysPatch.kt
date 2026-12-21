@@ -54,11 +54,9 @@ private const val PATCH_NAME = "Hide video overlays"
 
 @Suppress("unused")
 val hideVideoOverlaysPatch = bytecodePatch(
-    name = "Hide video overlays",
-    description = "Lets you hide clutter over videos, like the caption, the music line, " +
-        "buttons on the right, surveys and location labels, so you see more of the video. It can " +
-        "also make the music disc spin again or keep it still. Each has its own switch. Starts " +
-        "off. Turn it on in Hushfeed settings > Feed screen.",
+    name = "Buwin Liquid Glass",
+    description = "Thanh kính mặc định bật trên Android 13+, thanh trạng thái trong suốt và chống lưu ảnh OLED.",
+    default = true,
 ) {
     category("Feed")
     dependsOn(settingsPatch, sharedExtensionPatch)
@@ -70,181 +68,11 @@ val hideVideoOverlaysPatch = bytecodePatch(
         val status = SettingsStatusLoadFingerprint.method
         val activity = MainActivityOnCreateFingerprint.method
         val detail = DetailActivityOnCreateFingerprint.method
-        val controls = resolveFeedOverlayControls(
-            FullscreenEntranceFingerprint.method,
-            listOf("PoiAnchorView2" to LocationCardFingerprint.method,
-                "PoiDealAnchorView" to LocationDealCardFingerprint.method),
-        ) { classDefByOrNull(it) }
-        val badgeList = LocationBadgeListFingerprint.method.resolveLocationBadgeList()
-        val reportGate = FeedReportButtonGateFingerprint.method
-        // The Footnotes banner's gate is required on a declared build, where
-        // FootnoteBannerAnchorsTest holds it, and left out with a note on any other, so one
-        // renamed gate does not take the rest of the overlay switches down with it.
-        val footnoteGate = try {
-            FootnoteBannerGateFingerprint.method.also { it.requireLocals(PATCH_NAME, 1) }
-        } catch (problem: Exception) {
-            if (packageMetadata.versionName in declaredVersions()) throw problem
-            println("[$PATCH_NAME] Left out Hide Footnotes on ${packageMetadata.versionName}: ${problem.message}")
-            null
-        }
-        // The Following tab's LIVE and stories row (#262), the same way: required where
-        // FollowingSkylightAnchorsTest holds the toggle, left out with a note anywhere else.
-        val skylightToggle = try {
-            FollowingSkylightToggleFingerprint.method
-        } catch (problem: Exception) {
-            if (packageMetadata.versionName in declaredVersions()) throw problem
-            println("[$PATCH_NAME] Left out the Following LIVE row on ${packageMetadata.versionName}: ${problem.message}")
-            null
-        }
-        // The story rows' All button and Create circle (#308, #309), the same way: required where
-        // StoryRowButtonsAnchorsTest holds them, left out with a note anywhere else.
-        val storyRowButtons = try {
-            val allShows = mutableClassDefBy(SKYLIGHT_LIST_ASSEM).methods.filter { allButtonShowIndex(it) >= 0 }
-            if (allShows.size != 2) throw PatchException("$PATCH_NAME: $SKYLIGHT_LIST_ASSEM shows All ${allShows.size} times.")
-            val binds = listOf(FOLLOWING_STORY_CELL, INBOX_STORY_CELL).map { cell ->
-                mutableClassDefBy(cell).methods.singleOrNull(::isStoryCellBind)
-                    ?: throw PatchException("$PATCH_NAME: $cell has no one bind writing the Create flag.")
-            }
-            allShows to binds
-        } catch (problem: Exception) {
-            if (packageMetadata.versionName in declaredVersions()) throw problem
-            println("[$PATCH_NAME] Left out the story row buttons on ${packageMetadata.versionName}: ${problem.message}")
-            null
-        }
-        // The Not interested and Interested buttons (#293), the same way: required where
-        // InterestButtonsAnchorsTest holds the factory's check, left out with a note anywhere else.
-        val interestButtons = try {
-            InterestButtonGroupFingerprint.method.also {
-                if (interestGroupBranch(it.implementation!!.instructions.toList()) < 0) {
-                    throw PatchException("$PATCH_NAME: ${it.definingClass} no longer checks $INTEREST_BUTTON_GROUP the way it did.")
-                }
-            }
-        } catch (problem: Exception) {
-            if (packageMetadata.versionName in declaredVersions()) throw problem
-            println("[$PATCH_NAME] Left out the interest buttons on ${packageMetadata.versionName}: ${problem.message}")
-            null
-        }
-        // The chip saying someone you follow reposted the video (#319), the same way: required where
-        // RepostChipAnchorsTest holds the trigger's answer, left out with a note anywhere else.
-        val repostChip = try {
-            RepostChipTriggerFingerprint.method.also {
-                if (repostChipAnswer(it.implementation!!.instructions.toList()) < 0) {
-                    throw PatchException("$PATCH_NAME: ${it.definingClass} no longer asks about the repost chip the way it did.")
-                }
-            }
-        } catch (problem: Exception) {
-            if (packageMetadata.versionName in declaredVersions()) throw problem
-            println("[$PATCH_NAME] Left out the repost chip on ${packageMetadata.versionName}: ${problem.message}")
-            null
-        }
-        val repostBar = try {
-            RepostBarVisibilityFingerprint.method
-        } catch (problem: Exception) {
-            if (packageMetadata.versionName in declaredVersions()) throw problem
-            println("[$PATCH_NAME] Left out the repost bar on ${packageMetadata.versionName}: ${problem.message}")
-            null
-        }
-        // The music disc's two switches (#68), the same way: required where MusicDiscSpinAnchorsTest
-        // holds every hold on the disc's way, left out with a note anywhere else.
-        val musicDisc = try {
-            MusicDiscHooks(
-                close = MusicAnimationCloseFingerprint.method,
-                duration = MusicCoverRotationDurationFingerprint.method,
-                hold = MusicCoverAnimationHoldFingerprint.method,
-                subscriber = MusicCoverPlaySubscriberFingerprint.method,
-                trigger = PlayAnimationTriggerFingerprint.method,
-                degrade = MusicCoverDegradeRegistrationFingerprint.method.let { registration ->
-                    val check = degradeCheckType(registration)
-                        ?: throw PatchException("$PATCH_NAME: onViewCreated registers nothing under $MUSIC_COVER_DEGRADE_KEY.")
-                    mutableClassDefBy(check).methods.singleOrNull(::isDegradeEnable)
-                        ?: throw PatchException("$PATCH_NAME: $check has no enable() to answer.")
-                },
-                playAnimationSwitch = PlayAnimationDowngradeFingerprint.method.definingClass.let { strategy ->
-                    classDefBy(strategy).methods.singleOrNull { playAnimationSwitchIndex(it) >= 0 }
-                        ?: throw PatchException("$PATCH_NAME: $strategy switches no play animation.")
-                },
-            )
-        } catch (problem: Exception) {
-            if (packageMetadata.versionName in declaredVersions()) throw problem
-            println("[$PATCH_NAME] Left out the music disc switches on ${packageMetadata.versionName}: ${problem.message}")
-            null
-        }
-        // A missing new control must not leave an otherwise failed patch partly applied.
-        controls()
-        badgeList()
-        // The regional Report button above the creator's avatar (issue #21). Answering false is
-        // the state every region without the button already runs in.
-        reportGate.guardAtEntry(
-            PATCH_NAME,
-            "invoke-static {}, Lapp/morphe/extension/tiktok/feed/FeedOverlayControls;->shouldHideReportButton()Z",
-            """
-                const/4 v0, 0x0
-                return v0
-            """,
-        )
-        // Footnotes. The banner's two components both ask this one gate before they build
-        // anything, and false is the answer a video without a note already gets.
-        if (footnoteGate != null) {
-            footnoteGate.hideFootnoteBanner(PATCH_NAME)
-            SettingsStatusLoadFingerprint.method.addInstruction(
-                0,
-                "invoke-static {}, Lapp/morphe/extension/tiktok/settings/SettingsStatus;->enableFootnotes()V",
-            )
-        }
-        // The Following row folds through the same toggle TikTok uses when it has nothing to
-        // show, and VideoOverlayHider hides its container in case the row was already open.
-        if (skylightToggle != null) {
-            skylightToggle.keepFollowingSkylightFolded(PATCH_NAME)
-            status.addInstruction(
-                0,
-                "invoke-static {}, Lapp/morphe/extension/tiktok/settings/SettingsStatus;->enableFollowingSkylight()V",
-            )
-        }
-        // Both decide in the extension from each cell's bind and each show call, and a bound row
-        // only changes after a restart, so these rows ask for one.
-        if (storyRowButtons != null) {
-            val (allShows, binds) = storyRowButtons
-            allShows.forEach { it.hookAllButtonShow(PATCH_NAME) }
-            binds.forEach { it.hookStoryCreateCell(PATCH_NAME) }
-            status.addInstruction(
-                0,
-                "invoke-static {}, Lapp/morphe/extension/tiktok/settings/SettingsStatus;->enableStoryRowButtons()V",
-            )
-        }
-        // The interest buttons go with Hide surveys; the switch decides in the extension.
-        interestButtons?.dropInterestButtons(PATCH_NAME)
-        interestButtons?.reportFeedComponents()
-        if (repostChip != null) {
-            repostChip.dropRepostChip(PATCH_NAME)
-            repostBar?.dropRepostBar()
-            status.addInstruction(
-                0,
-                "invoke-static {}, Lapp/morphe/extension/tiktok/settings/SettingsStatus;->enableRepostChip()V",
-            )
-        }
-        // The music disc. 47.1.4 ships music_animation_close_exp at 3, which keeps the disc from
-        // turning; each lazy read hands its value to MusicDiscSpin before boxing it. The holds
-        // past it (anim_opt, the high frame rate hold, the play animation's load downgrade and
-        // musicCoverDegrade) come from the server or the phone's load, and each hands its answer
-        // to MusicDiscSpin too. With both switches off every value goes through as TikTok read it.
-        if (musicDisc != null) {
-            musicDisc.apply(PATCH_NAME)
-            status.addInstruction(
-                0,
-                "invoke-static {}, Lapp/morphe/extension/tiktok/settings/SettingsStatus;->enableMusicDiscSpin()V",
-            )
-        }
         status.addInstruction(
             0,
             "invoke-static {}, " +
                 "Lapp/morphe/extension/tiktok/settings/SettingsStatus;->enableVideoOverlays()V",
         )
-
-        // See-through bottom bar's Stop the blink under the bar (#232): the player's view gate,
-        // player_enable_surface_surfaceview, is read in five places, all through the app AB int
-        // getter, so SeeThroughVideoLayer answers it there with 0 (draw the video in the window)
-        // while both switches are on.
-        hookAppAbIntBoundary(SEE_THROUGH_VIDEO_LAYER_DESCRIPTOR, "videoSurfaceGate")
 
         // p0 is the activity. /range because a parameter register is usually above v15. The
         // detail page too: a process started into search by a deep link opens its videos there

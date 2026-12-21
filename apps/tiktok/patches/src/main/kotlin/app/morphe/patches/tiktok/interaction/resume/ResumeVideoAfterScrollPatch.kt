@@ -37,8 +37,7 @@ private val MOVE_RESULTS = setOf(Opcode.MOVE_RESULT, Opcode.MOVE_RESULT_WIDE, Op
 @Suppress("unused")
 val resumeVideoAfterScrollPatch = bytecodePatch(
     name = "Resume videos after scrolling",
-    description = "When you scroll back to a video, it picks up where you left off instead of " +
-        "starting over. On by default. Turn it off in Hushfeed settings > Playback.",
+    description = "Tiếp tục phát khi quay lại video.",
     default = true,
 ) {
     category("Interaction")

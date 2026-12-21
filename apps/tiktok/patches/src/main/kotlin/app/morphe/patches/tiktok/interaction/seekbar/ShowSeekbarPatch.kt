@@ -68,10 +68,7 @@ internal fun MutableMethod.hookSeekbarTypeRefresh() {
 @Suppress("unused")
 val showSeekbarPatch = bytecodePatch(
     name = "Show the progress bar",
-    description = "Shows the progress bar on videos where TikTok hides it, so you can see how " +
-        "long a video is and skip around. On by default. Turn it off in Hushfeed settings > " +
-        "Playback, where you can also show the time beside the bar or give it a bigger handle. " +
-        "Seek bars for video stories and sound previews are there too.",
+    description = "Hiện thanh tua video.",
     default = true,
 ) {
     category("Playback")
@@ -188,8 +185,7 @@ val showSeekbarPatch = bytecodePatch(
 @Suppress("unused")
 val showSeekbarThumbnailPatch = bytecodePatch(
     name = "Show the progress bar thumbnail",
-    description = "Shows a small preview picture while you drag the progress bar, so you can " +
-        "find the part you want. On by default. Turn it off in Hushfeed settings > Playback.",
+    description = "Hiện ảnh xem trước khi tua.",
     default = true,
 ) {
     category("Playback")

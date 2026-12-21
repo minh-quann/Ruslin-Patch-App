@@ -44,8 +44,8 @@ private const val UPDATE_CHECKS = "Skip update checks"
 @Suppress("unused")
 val instantLaunchSplashBlockerPatch = bytecodePatch(
     name = "Skip the splash ad",
-    description = "Lets you stop the full-screen ad TikTok can show while it starts up. Starts " +
-        "off. Turn it on in Hushfeed settings > App.",
+    description = "Bỏ quảng cáo lúc mở TikTok.",
+    default = true,
 ) {
     category("Performance")
     dependsOn(sharedExtensionPatch, settingsPatch)

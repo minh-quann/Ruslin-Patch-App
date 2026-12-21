@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the five-app Morphe bundle locally, without contacting GitHub or modifying app sources.
+"""Build the four-app Morphe bundle locally, without contacting GitHub or modifying app sources.
 
 Uses a locally installed Morphe Desktop API and cached Kotlin compiler. Patch namespaces and
 extension resource paths are isolated in generated sources; each app keeps its own runtime ABI.
@@ -9,7 +9,7 @@ from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = Path.home()/'.gradle/caches/modules-2/files-2.1'
-APPS = ('tiktok','facebook','instagram','messenger','telegram')
+APPS = ('tiktok','facebook','instagram','messenger')
 
 def artifact(group, name, version=None):
     root=CACHE/group/name
@@ -48,6 +48,30 @@ def patch_sources(app, output):
         target=generated/p.relative_to(source);target.parent.mkdir(parents=True,exist_ok=True);target.write_text(text);result.append(target)
     return result
 
+def select_features(classes, out, desktop, sdk):
+    """Shrink the curated catalogs. D8 and desktop use the same result."""
+    roots = [classes / 'app/buwin/bundle' / app for app in ('tiktok', 'facebook', 'instagram')]
+    programs = [root for root in roots if root.is_dir()]
+    if not programs:
+        return
+    source = out / 'feature-input.jar'
+    selected = out / 'feature-classes.jar'
+    with ZipFile(source, 'w', ZIP_DEFLATED) as archive:
+        for root in programs:
+            for file in sorted(root.rglob('*.class')):
+                archive.write(file, file.relative_to(classes).as_posix())
+    run(['java', '-Xmx3g', '-cp', sdk / 'build-tools/37.0.0/lib/d8.jar',
+         'com.android.tools.r8.R8', '--classfile', '--release', '--lib', desktop,
+         '--pg-conf', ROOT / 'scripts/selected-patches.pro', '--output', selected, source])
+    with ZipFile(selected) as archive:
+        for root in programs:
+            if not any(name.startswith(root.relative_to(classes).as_posix() + '/') for name in archive.namelist()):
+                raise RuntimeError('No selected patches for ' + root.name)
+            shutil.rmtree(root)
+        for name in archive.namelist():
+            if name.endswith('.class'):
+                archive.extract(name, classes)
+
 def compile_patches(apps, out, desktop, android):
     compiler=artifact('org.jetbrains.kotlin','kotlin-compiler-embeddable','2.4.10')
     annotations=artifact('org.jetbrains','annotations','26.1.0')
@@ -74,6 +98,7 @@ def compile_patches(apps, out, desktop, android):
              'org.jetbrains.kotlin.cli.jvm.K2JVMCompiler','-no-stdlib','-no-reflect','-jvm-target','17',
              '-module-name','buwin_'+app,'-classpath',os.pathsep.join(map(str,[android,kxml,desktop,gson,stub])),
              '-d',classes,'@'+str(args)])
+    select_features(classes, out, desktop, android.parents[2])
     with ZipFile(gson) as z:
         for name in z.namelist():
             if name.endswith('.class') and name.startswith('com/google/gson/'):
@@ -81,8 +106,8 @@ def compile_patches(apps, out, desktop, android):
     return classes
 
 def patch_fingerprint(apps):
-    import inspect
-    digest=hashlib.sha256(inspect.getsource(patch_sources).encode())
+    digest=hashlib.sha256(Path(__file__).read_bytes())
+    digest.update((ROOT/'scripts/selected-patches.pro').read_bytes())
     for app in apps:
         digest.update(app.encode()+b'\0')
         for p in sorted((ROOT/'apps'/app/'patches/src/main/kotlin').rglob('*.kt')):
@@ -101,6 +126,8 @@ def main():
     p.add_argument('--desktop-jar',type=Path,default=Path.home()/'.local/share/morphe-desktop/morphe-desktop.jar')
     p.add_argument('--patches-only',action='store_true')
     p.add_argument('--skip-patches',action='store_true')
+    p.add_argument('--reuse-extensions',nargs='+',choices=APPS,default=[],
+                   help='Carry unchanged runtime DEX from the installed local bundle')
     p.add_argument('--output',type=Path,default=ROOT/'build')
     args=p.parse_args();out=args.output.resolve();out.mkdir(parents=True,exist_ok=True)
     sdk=Path(os.environ.get('ANDROID_HOME',str(Path.home()/'Android/Sdk')))
@@ -118,30 +145,36 @@ def main():
             raise SystemExit('Patch sources/classes changed: rerun without --skip-patches')
     if args.patches_only:
         jar_tree(classes,out/'patches-program.jar');return
-    from extensions import compile_plain
     payloads={}
     for app in args.apps:
         project=ROOT/'apps'/app
-        if app == 'telegram':
-            target=compile_plain(app,sdk,out)
-            payloads[f'extensions/{app}/{app}.mpe']=(target/(app+'.mpe')).read_bytes()
-            payloads[f'extensions/{app}/shared.mpe']=(target/'shared.mpe').read_bytes()
-        else:
-            run([sys.executable,project/'scripts/build-local-extension.py','--android-platform','android-37.0'],cwd=project)
-            target=project/f'extensions/{app}/build/local-extension'
-            payloads[f'extensions/{app}/{app}.mpe']=(target/'classes.dex').read_bytes()
-            if app in ('facebook','instagram'):payloads[f'extensions/{app}/shared.mpe']=(target/'shared.dex').read_bytes()
-            if app=='tiktok':
-                # The TikTok local builder emits a self-contained runtime (including shared classes).
-                # Its shared extension dependency must still exist, so compile that same source alone.
-                shared=out/'tiktok-shared';shared.mkdir(exist_ok=True)
-                android=sdk/'platforms/android-37.0/android.jar'
-                sources=list((project/'extensions/shared/library/src/main/java').rglob('*.java'))
-                run(['javac','-encoding','UTF-8','-source','17','-target','17','-cp',os.pathsep.join(map(str,[android,artifact('androidx.annotation','annotation-jvm')])),'-d',shared,*sources])
-                jar_tree(shared,out/'tiktok-shared.jar')
-                dex=out/'tiktok-shared-dex';dex.mkdir(exist_ok=True)
-                run([sdk/'build-tools/37.0.0/d8','--release','--min-api','23','--lib',android,'--output',dex,out/'tiktok-shared.jar'])
-                payloads['extensions/tiktok/shared.mpe']=(dex/'classes.dex').read_bytes()
+        if app in args.reuse_extensions:
+            base = ROOT / 'dist/Buwin-Patch-App.mpp'
+            expected = base.with_suffix('.mpp.sha256').read_text().split()[0]
+            if hashlib.sha256(base.read_bytes()).hexdigest() != expected:
+                raise RuntimeError('Existing bundle checksum failed')
+            with ZipFile(base) as previous:
+                for part in ([app] if app == 'messenger' else [app, 'shared']):
+                    key = f'extensions/{app}/{part}.mpe'
+                    payloads[key] = previous.read(key)
+                    if not payloads[key].startswith(b'dex\n'):
+                        raise RuntimeError('Invalid extension: ' + key)
+            continue
+        run([sys.executable,project/'scripts/build-local-extension.py','--android-platform','android-37.0'],cwd=project)
+        target=project/f'extensions/{app}/build/local-extension'
+        payloads[f'extensions/{app}/{app}.mpe']=(target/'classes.dex').read_bytes()
+        if app in ('facebook','instagram'):payloads[f'extensions/{app}/shared.mpe']=(target/'shared.dex').read_bytes()
+        if app=='tiktok':
+            # The TikTok local builder emits a self-contained runtime (including shared classes).
+            # Its shared extension dependency must still exist, so compile that same source alone.
+            shared=out/'tiktok-shared';shared.mkdir(exist_ok=True)
+            android=sdk/'platforms/android-37.0/android.jar'
+            sources=list((project/'extensions/shared/library/src/main/java').rglob('*.java'))
+            run(['javac','-encoding','UTF-8','-source','17','-target','17','-cp',os.pathsep.join(map(str,[android,artifact('androidx.annotation','annotation-jvm')])),'-d',shared,*sources])
+            jar_tree(shared,out/'tiktok-shared.jar')
+            dex=out/'tiktok-shared-dex';dex.mkdir(exist_ok=True)
+            run([sdk/'build-tools/37.0.0/d8','--release','--min-api','23','--lib',android,'--output',dex,out/'tiktok-shared.jar'])
+            payloads['extensions/tiktok/shared.mpe']=(dex/'classes.dex').read_bytes()
     # Extension resources carry distinct upstream names; conflicting resources are an error.
     for app in args.apps:
         for resource in (ROOT/'apps'/app).rglob('src/main/resources'):
