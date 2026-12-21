@@ -10,6 +10,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.os.Bundle;
 import android.widget.FrameLayout;
+import app.morphe.extension.tiktok.settings.preference.SettingsUi;
 
 import java.util.List;
 
@@ -53,8 +54,9 @@ public class TikTokActivityHook {
             return false;
         }
 
+        SettingsUi.syncDarkMode(base);
         FrameLayout settingsSurface = new FrameLayout(base);
-        settingsSurface.setBackgroundColor(0xff101116);
+        settingsSurface.setBackgroundColor(SettingsUi.background());
         SystemBarInsets.applyTo(settingsSurface);
         settingsSurface.addView(new RuslinSettingsScreen(base));
         base.setContentView(settingsSurface);
@@ -72,6 +74,8 @@ public class TikTokActivityHook {
             return false;
         }
 
+        RuslinSettingsScreen screen = activity.getWindow().getDecorView().findViewWithTag(RuslinSettingsScreen.class);
+        if (screen != null && screen.backToMenu()) return true;
         activity.finish();
         return true;
     }

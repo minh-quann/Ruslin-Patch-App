@@ -37,9 +37,9 @@ public final class SettingsHeader extends Preference {
     /** The resource patch that gives TikTok Hushfeed's launcher icon. */
     static final String LAUNCHER_ICON_PATCH = "customLauncherIcon";
     /** The product name, which reads the same in every language and is not translated. */
-    private static final String NAME_TEXT = "Hushfeed";
+    private static final String NAME_TEXT = "Ruslin";
 
-    SettingsHeader(Context context) {
+    public SettingsHeader(Context context) {
         super(context);
         setKey(KEY);
         // What it shows, for anything that reads rows by their titles.
