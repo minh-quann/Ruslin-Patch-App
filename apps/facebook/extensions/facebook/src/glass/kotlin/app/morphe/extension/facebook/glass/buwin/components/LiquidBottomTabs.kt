@@ -71,7 +71,6 @@ import kotlin.math.sign
 fun LiquidBottomTabs(
     selectedTabIndex: () -> Int,
     onTabSelected: (index: Int) -> Unit,
-    onTabHeld: (index: Int) -> Boolean,
     backdrop: Backdrop,
     tabsCount: Int,
     isDark: Boolean = isSystemInDarkTheme(),
@@ -503,13 +502,6 @@ fun LiquidBottomTabs(
                                     val targetIndex = finalValue
                                         .fastRoundToInt()
                                         .fastCoerceIn(0, tabsCount - 1)
-                                    // A stationary hold opens native controls on release. A slide,
-                                    // even one that returns to its starting tab, still navigates.
-                                    gesture.move(change.position.x, change.position.y)
-                                    if (!gesture.dragging &&
-                                        change.uptimeMillis - down.uptimeMillis >= viewConfiguration.longPressTimeoutMillis &&
-                                        onTabHeld(targetIndex)
-                                    ) break
                                     submittedTabIndex = targetIndex
                                     dampedDragAnimation.endPointer(targetIndex.toFloat())
                                     committed = true

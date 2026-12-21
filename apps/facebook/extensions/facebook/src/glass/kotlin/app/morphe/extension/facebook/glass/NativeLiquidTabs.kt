@@ -351,9 +351,6 @@ internal object NativeLiquidTabs {
                     // Match the hit region: 56dp capsule, 8dp above and 16dp below.
                     LiquidBottomTabs(
                         selectedTabIndex = { selected },
-                        onTabHeld = { index ->
-                            tabs.getOrNull(index)?.let { NativeGlassTouchDispatcher.customizeTab(it) } == true
-                        },
                         onTabSelected = { index ->
                             selectTab(index)
                         },

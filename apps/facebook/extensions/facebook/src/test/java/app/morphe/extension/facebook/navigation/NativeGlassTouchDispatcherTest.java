@@ -173,31 +173,4 @@ public class NativeGlassTouchDispatcherTest {
         assertEquals(java.util.List.of(0, 2, 1), target.events);
         NativeGlassTouchDispatcher.detach(tab, target);
     }
-
-    @Test public void holdUsesFacebookListenerBeforeOpeningSettings() {
-        Activity activity = controller.get();
-        android.view.View tab = new android.view.View(activity);
-        activity.setContentView(tab);
-        controller.windowFocusChanged(true);
-        int[] calls = {0};
-        tab.setOnLongClickListener(view -> { calls[0]++; return true; });
-        assertTrue(NativeGlassTouchDispatcher.customizeTab(tab));
-        assertEquals(1, calls[0]);
-        assertNull(Shadows.shadowOf(activity).getNextStartedActivity());
-    }
-
-    @Test public void holdWithoutMenuRoutesToFacebookCustomization() {
-        Activity activity = controller.get();
-        android.view.View tab = new android.view.View(activity);
-        assertFalse(NativeGlassTouchDispatcher.customizeTab(tab));
-        activity.setContentView(tab);
-        controller.windowFocusChanged(true);
-        tab.setOnLongClickListener(view -> false);
-        assertTrue(NativeGlassTouchDispatcher.customizeTab(tab));
-        android.content.Intent intent = Shadows.shadowOf(activity).getNextStartedActivity();
-        assertEquals("com.facebook.navigation.tabbar.ui.tabcustomization.TabCustomizationSettingsActivity",
-                intent.getComponent().getClassName());
-        assertEquals("SETTINGS", intent.getStringExtra("tab_hiding_settings_source"));
-        assertEquals("fbinternal://tab_hiding_settings/", intent.getStringExtra("extra_launch_uri"));
-    }
 }
