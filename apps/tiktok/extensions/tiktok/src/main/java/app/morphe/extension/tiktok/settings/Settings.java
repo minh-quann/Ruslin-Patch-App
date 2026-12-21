@@ -123,7 +123,7 @@ public class Settings extends BaseSettings {
     /** The Accessibility page's Captions switch and the caption controls, where TikTok leaves them off (CaptionsAvailable). */
     public static final BooleanSetting KEEP_CAPTIONS_AVAILABLE = new BooleanSetting("keep_captions_available", FALSE, true);
     public static final BooleanSetting ALLOW_SCREEN_CAPTURE = new BooleanSetting("allow_screen_capture", FALSE, true);
-    public static final BooleanSetting SYSTEM_FONT = new BooleanSetting("system_font", FALSE, true);
+    public static final BooleanSetting SYSTEM_FONT = new BooleanSetting("system_font", TRUE, true);
     public static final BooleanSetting SYSTEM_EMOJI = new BooleanSetting("system_emoji", FALSE, true);
     // Use system font's hook draws TikTok's text in the imported font file while this is on and
     // the file loads; it wins over SYSTEM_FONT. The file itself lives in TikTok's files, not here.
@@ -344,7 +344,7 @@ public class Settings extends BaseSettings {
     // first. Off until the reader turns one on, and a paused build answers off. The splash, update
     // and traffic hooks act on TikTok's startup tasks, so they need a restart. The animated image
     // cache is read as each sticker or GIF is built, so it reaches the next one without one.
-    public static final BooleanSetting SKIP_SPLASH_AD = new BooleanSetting("skip_splash_ad", FALSE, true);
+    public static final BooleanSetting SKIP_SPLASH_AD = new BooleanSetting("skip_splash_ad", TRUE, true);
     public static final BooleanSetting SKIP_UPDATE_CHECKS = new BooleanSetting("skip_update_checks", FALSE, true);
     public static final BooleanSetting LIMIT_BACKGROUND_TRAFFIC =
             new BooleanSetting("limit_background_traffic", FALSE, true);
@@ -526,8 +526,8 @@ public class Settings extends BaseSettings {
      * Its own key, not the old hide_captcha_popups: that row was unavailable for several
      * releases, so a true saved under it was never a choice made for the browsing rule.
      */
-    public static final BooleanSetting HIDE_CAPTCHA_POPUPS = new BooleanSetting("hide_browsing_captcha_popups", FALSE, true);
-    public static final BooleanSetting HIDE_HOMEPAGE_COIN = new BooleanSetting("hide_homepage_coin", FALSE, true);
+    public static final BooleanSetting HIDE_CAPTCHA_POPUPS = new BooleanSetting("hide_browsing_captcha_popups", TRUE, true);
+    public static final BooleanSetting HIDE_HOMEPAGE_COIN = new BooleanSetting("hide_homepage_coin", TRUE, true);
     // A restart: the gift box is hidden when the profile header binds it, and a profile already
     // drawn keeps it until TikTok starts again.
     public static final BooleanSetting HIDE_PROFILE_REWARDS_SHORTCUT =
@@ -1143,7 +1143,7 @@ public class Settings extends BaseSettings {
      */
     public static final BooleanSetting SEE_THROUGH_VIDEO_IN_WINDOW = new BooleanSetting(
             "see_through_video_in_window", FALSE, true, Setting.parent(SEE_THROUGH_BOTTOM_BAR));
-    public static final BooleanSetting LIQUID_GLASS_BOTTOM_BAR = new BooleanSetting("liquid_glass_bottom_bar", FALSE, true);
+    public static final BooleanSetting LIQUID_GLASS_BOTTOM_BAR = new BooleanSetting("buwin_liquid_glass_bottom_bar", TRUE, true);
 
     /**
      * Lets the main feed's video draw up under the status bar, with the clock over it (#145).
@@ -1151,7 +1151,7 @@ public class Settings extends BaseSettings {
      * SeeThroughStatusBar clears the bar's color while the feed is in front; both go back when
      * this goes off or Hushfeed is paused. Read on each layout.
      */
-    public static final BooleanSetting SEE_THROUGH_STATUS_BAR = new BooleanSetting("see_through_status_bar", FALSE);
+    public static final BooleanSetting SEE_THROUGH_STATUS_BAR = new BooleanSetting("see_through_status_bar", TRUE);
     /**
      * Burn-in guard for OLED screens (BurnInGuard): "dim" draws the controls the fade covers at a
      * configured opacity after an idle delay, "dim_shift" also moves foreground controls a
@@ -1467,7 +1467,7 @@ public class Settings extends BaseSettings {
      * Has TikTok read its own HD upload choice as on; the Always upload in HD patch. Read as each
      * post is prepared, so no restart.
      */
-    public static final BooleanSetting ALWAYS_UPLOAD_HD = new BooleanSetting("always_upload_hd", FALSE);
+    public static final BooleanSetting ALWAYS_UPLOAD_HD = new BooleanSetting("always_upload_hd", TRUE);
     /**
      * Takes the AI Cast button (AI Self, AI Theater inside TikTok) off the camera's side toolbar;
      * the Feed filter patch. TikTok asks as the camera builds its toolbar, so the next camera
