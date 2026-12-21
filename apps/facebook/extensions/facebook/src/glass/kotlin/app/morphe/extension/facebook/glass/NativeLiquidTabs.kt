@@ -250,6 +250,25 @@ internal object NativeLiquidTabs {
             frameScheduled = false
             val root = barRef.get() ?: return@Runnable
             if (closed || !root.isAttachedToWindow || !root.isShown || root.windowVisibility != View.VISIBLE) return@Runnable
+            // Reels preloads adjacent players whose buffers are not the visible page.
+            // Never sample those surfaces, even while two pages overlap during a swipe.
+            if (isReels()) {
+                if (videoCopyPending || videoFrame != null || videoSource.get() != null) {
+                    videoGeneration++
+                    videoCopyPending = false
+                    videoSource.clear()
+                    videoProducer.clear()
+                    videoFrame = null
+                    videoFrameBounds.setEmpty()
+                    videoCopyFailures = 0
+                    lastVideoCopyAt = 0L
+                }
+                holdBackdropUntilVideoReady = false
+                videoProbeDirty = true
+                backdropDirty = true
+                if (backdropNode.hasDisplayList()) backdropNode.discardDisplayList()
+                return@Runnable
+            }
             val source = updateVideoSource(root)
             if (source is SurfaceView) requestVideoFrame(root, source)
             else if (source is TextureView) backdropDirty = true
@@ -308,7 +327,9 @@ internal object NativeLiquidTabs {
                     @Suppress("UNUSED_VARIABLE") val version = backdropVersion
                     drawIntoCanvas { canvas ->
                         val native = canvas.nativeCanvas
-                        if (backdropNode.hasDisplayList() && native.isHardwareAccelerated) {
+                        if (isReels()) {
+                            native.drawColor(android.graphics.Color.BLACK)
+                        } else if (backdropNode.hasDisplayList() && native.isHardwareAccelerated) {
                             native.drawRenderNode(backdropNode)
                         }
                     }
@@ -487,6 +508,7 @@ internal object NativeLiquidTabs {
             val nativeIndex = tabs.indexOfFirst { it.isSelected }
             selected = nativeSelection.request(index, nativeIndex, SystemClock.uptimeMillis())
             // Submit once; the pre-draw scanner may still see the old native tab.
+            wake()
             tabs[index].performClick()
         }
 
@@ -543,7 +565,7 @@ internal object NativeLiquidTabs {
             if (!matches(nativeTabs(bar))) { prepare(bar, 0, false); return true }
             layout()
             sync()
-            if (NativeGlassBackdrop.needsRefresh(bar.rootView, excludedContainer(bar))) wake()
+            if (!isReels() && NativeGlassBackdrop.needsRefresh(bar.rootView, excludedContainer(bar))) wake()
             if (themeDirty || darkPage != DarkMode.on()) {
                 darkPage = DarkMode.on()
                 themeDirty = false
