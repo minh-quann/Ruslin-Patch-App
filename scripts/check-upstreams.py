@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Check upstream updates from SysAdminDoc for Buwin-Patch-App.
+"""Check upstream updates from SysAdminDoc for Ruslin-Patch-App.
 
-Compares local versions declared in Buwin-Patch-App (apps/*/patches-bundle.json)
+Compares local versions declared in Ruslin-Patch-App (apps/*/patches-bundle.json)
 against the latest upstream releases on GitHub (https://github.com/SysAdminDoc).
 Lists all intermediate and latest releases with changelogs and target app versions.
 """
@@ -166,7 +166,7 @@ def parse_highlights(body: str, max_items: int = 5):
 
 
 def check_app_updates(workspace: Path, app_key: str):
-    """Check updates for a single app in Buwin-Patch-App."""
+    """Check updates for a single app in Ruslin-Patch-App."""
     app_info = UPSTREAM_MAP[app_key]
     local_ver = get_local_version(workspace, app_key)
     local_semver = parse_semver(local_ver)
@@ -240,7 +240,7 @@ def render_markdown_report(results: list, include_other: bool = False) -> str:
     md.append("\n---\n")
 
     if updates_found == 0:
-        md.append("🎉 **Tất cả các ứng dụng trong Buwin Patch App đều đang ở phiên bản mới nhất từ SysAdminDoc!**\n")
+        md.append("🎉 **Tất cả các ứng dụng trong Ruslin Patch App đều đang ở phiên bản mới nhất từ SysAdminDoc!**\n")
     else:
         md.append(f"⚠️ Phát hiện **{updates_found}** ứng dụng có bản cập nhật mới từ upstream `SysAdminDoc`.\n")
 
@@ -305,7 +305,7 @@ def main():
         '--workspace',
         type=Path,
         default=DEFAULT_WORKSPACE,
-        help='Đường dẫn thư mục Buwin-Patch-App (mặc định: auto detect)',
+        help='Đường dẫn thư mục Ruslin-Patch-App (mặc định: auto detect)',
     )
     parser.add_argument(
         '--app',

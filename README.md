@@ -1,4 +1,4 @@
-# Buwin Patch App
+# Ruslin Patch App
 
 Monorepo đóng gói một bundle Morphe (`.mpp`) duy nhất cho **TikTok**, **Facebook**, **Instagram**, **Messenger**, **Telegram** và **Buwin Keyboard**. Mỗi ứng dụng giữ ranh giới package/version, namespace runtime và thông tin bản quyền riêng, nhưng được biên dịch chung để cài đặt thuận tiện trong Morphe Desktop.
 
