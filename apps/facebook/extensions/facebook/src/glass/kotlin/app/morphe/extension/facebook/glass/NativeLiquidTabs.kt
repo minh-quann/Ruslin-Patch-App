@@ -74,6 +74,7 @@ import java.lang.ref.WeakReference
 import java.util.WeakHashMap
 
 internal object NativeLiquidTabs {
+    private const val REELS_TAB_ID = 0x7f0a2291
     private fun nativeTabs(bar: ViewGroup): List<View> =
         (0 until bar.childCount).map { bar.getChildAt(it) }
             .filter { it !is MirrorView && it.visibility == View.VISIBLE }
@@ -492,7 +493,6 @@ internal object NativeLiquidTabs {
         fun sync() {
             regularAppearance.followAppTheme(DarkMode.on())
             iconAccent = app.morphe.extension.facebook.theme.AccentColor.glassIconAccent(regularAppearance.targetDark)
-            if (!Settings.LIQUID_GLASS_COLLAPSE_ON_SCROLL.get()) compact(false)
             tabs.forEach { if (it.alpha != 0f) it.alpha = 0f }
             if (tabs.indices.any { shifts.getOrNull(it) != Offset(tabs[it].translationX, tabs[it].translationY) }) {
                 shifts = tabs.map { Offset(it.translationX, it.translationY) }
@@ -504,6 +504,7 @@ internal object NativeLiquidTabs {
                 themeDirty = true
                 wake()
             }
+            if (isReels() || !Settings.LIQUID_GLASS_COLLAPSE_ON_SCROLL.get()) compact(false)
             nativeBadges.forEach { it.refresh() }
             val nextBadges = nativeBadges.map { it.badgeText() }
             if (badges != nextBadges) badges = nextBadges
@@ -563,7 +564,11 @@ internal object NativeLiquidTabs {
             previousScrollOffset = offset
         }
 
-        private fun compact(value: Boolean) {
+        // Use the actual tab ID so reordering or hiding a tab cannot change the rule.
+        private fun isReels() = tabs.getOrNull(selected)?.id == REELS_TAB_ID
+
+        private fun compact(requested: Boolean) {
+            val value = requested && !isReels()
             if (compactTarget == value) return
             compactTarget = value
             compactAnimator?.cancel()

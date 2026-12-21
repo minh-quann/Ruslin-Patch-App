@@ -733,6 +733,7 @@ public final class TranslucentBars {
     static final class Screens implements Application.ActivityLifecycleCallbacks {
         @Override
         public void onActivityResumed(Activity activity) {
+            TabCustomization.watch(activity);
             if (!MAIN_SCREEN.equals(activity.getClass().getName()) || activity.getWindow() == null) return;
             NativeGlassTouchDispatcher.register(activity.getWindow());
             // The pill first, so the frost of a frame reads where the pill is that frame (#344).
