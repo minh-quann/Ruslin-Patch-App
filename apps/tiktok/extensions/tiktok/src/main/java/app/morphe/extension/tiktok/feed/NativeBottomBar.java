@@ -22,7 +22,7 @@ public final class NativeBottomBar {
         boolean active = reservesHomeSpace(bar);
         int reserved = active ? NativeGlassBar.reservedHeight(bar) : 0;
         int nativeHeight = active ? bar.getLayoutParams().height : 0;
-        View strip = find(mask, "47.7.3:col");
+        View strip = find(mask, "48.3.3:ee8");
         View pager = find(mask, "viewpager_container");
         if (strip != null && pager != null && strip.getParent() == pager) {
             ViewGroup.LayoutParams params = strip.getLayoutParams();
@@ -47,6 +47,7 @@ public final class NativeBottomBar {
             ViewGroup.MarginLayoutParams params = (ViewGroup.MarginLayoutParams) seek.getLayoutParams();
             int base = original(seek, params.bottomMargin);
             int height = params.height > 0 ? params.height : seek.getMeasuredHeight();
+            // Keep the native hit area and preview anchored to the top of the glass dock.
             int margin = reserved - height / 2 + 1;
             params.bottomMargin = owned(seek, base, margin, active);
         }
@@ -79,7 +80,7 @@ public final class NativeBottomBar {
 
     static View tabs(View mask) {
         if (!(mask instanceof ViewGroup)) return null;
-        View bar = find((ViewGroup) mask, "47.7.3:opn");
+        View bar = find((ViewGroup) mask, "48.3.3:q7i");
         return bar != null && bar.getParent() == mask ? bar : null;
     }
 

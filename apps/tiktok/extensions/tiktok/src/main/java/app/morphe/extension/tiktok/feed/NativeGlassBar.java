@@ -82,6 +82,10 @@ public final class NativeGlassBar {
     private static View homeTab(View bar) {
         if (!(bar instanceof ViewGroup)) return null;
         ViewGroup tabs = (ViewGroup) bar;
+        // The labels patch is optional. Prefer the Home tab ID on the verified 48.3.3 layout.
+        int homeId = FOOTER_IDS.resolve(bar.getResources(), bar.getContext().getPackageName(), "48.3.3:q7a", false);
+        View home = homeId == 0 ? null : tabs.findViewById(homeId);
+        if (home != null && home.getParent() == bar) return home;
         for (int index = 0; index < tabs.getChildCount(); index++) {
             View tab = tabs.getChildAt(index);
             if ("HOME".equals(BottomTabLabels.keyFor(tab))) return tab;
@@ -96,7 +100,7 @@ public final class NativeGlassBar {
         if (NativeBottomBar.tabs(parent) != bar || !bar.isShown()) return true;
         boolean changed = clearPageFooters(parent);
         int dividerId = FOOTER_IDS.resolve(parent.getResources(), parent.getContext().getPackageName(),
-                "47.7.3:cos", false);
+                "48.3.3:eed", false);
         View divider = dividerId == 0 ? null : parent.findViewById(dividerId);
         if (divider != null && divider.getParent() == parent) {
             if (isGlass() && !isHome(bar)) {
@@ -168,7 +172,7 @@ public final class NativeGlassBar {
         Integer pass = FOOTER_PASSES.get(mask);
         if (pass != null && pass == selectedIndex && !mask.isLayoutRequested()) return changed;
         FOOTER_PASSES.put(mask, selectedIndex);
-        int wrapper = FOOTER_IDS.resolve(mask.getResources(), mask.getContext().getPackageName(), "47.7.3:wr4", false);
+        int wrapper = FOOTER_IDS.resolve(mask.getResources(), mask.getContext().getPackageName(), "48.3.3:y9p", false);
         int slot = FOOTER_IDS.resolve(mask.getResources(), mask.getContext().getPackageName(), "47.7.3:ch4", false);
         if (wrapper == 0 && slot == 0) return changed;
         // Footer slots sit near page roots. Do not walk every feed cell or list item.
@@ -204,7 +208,7 @@ public final class NativeGlassBar {
         if (!clear && FRIEND_GAPS.isEmpty()) return false;
         View list = FRIEND_LISTS.containsKey(mask) ? FRIEND_LISTS.get(mask).get() : null;
         if (list == null || list.getRootView() != mask.getRootView() || list.getParent() == null) {
-            int id = FOOTER_IDS.resolve(mask.getResources(), mask.getContext().getPackageName(), "47.7.3:hj6", false);
+            int id = FOOTER_IDS.resolve(mask.getResources(), mask.getContext().getPackageName(), "48.3.3:j4s", false);
             list = id == 0 ? null : mask.findViewById(id);
             if (list != null) FRIEND_LISTS.put(mask, new WeakReference<>(list));
         }
@@ -229,9 +233,9 @@ public final class NativeGlassBar {
     /** Inbox's weighted list expands when its separate native footer collapses. */
     private static boolean clearInboxGap(View mask, boolean clear) {
         String packageName = mask.getContext().getPackageName();
-        int inbox = FOOTER_IDS.resolve(mask.getResources(), packageName, "47.7.3:l8i", false);
-        int column = FOOTER_IDS.resolve(mask.getResources(), packageName, "47.7.3:j0d", false);
-        int footer = FOOTER_IDS.resolve(mask.getResources(), packageName, "47.7.3:cid", false);
+        int inbox = FOOTER_IDS.resolve(mask.getResources(), packageName, "48.3.3:moe", false);
+        int column = FOOTER_IDS.resolve(mask.getResources(), packageName, "48.3.3:kk5", false);
+        int footer = FOOTER_IDS.resolve(mask.getResources(), packageName, "48.3.3:e99", false);
         View frame = inbox == 0 ? null : mask.findViewById(inbox);
         View spacer = footer == 0 ? null : mask.findViewById(footer);
         if (frame == null || spacer == null || !(frame.getParent() instanceof View)
@@ -270,7 +274,7 @@ public final class NativeGlassBar {
                 params.bottomMargin = 0; view.setLayoutParams(params); changed = true;
             }
         }
-        int id = FOOTER_IDS.resolve(mask.getResources(), mask.getContext().getPackageName(), "47.7.3:onl", false);
+        int id = FOOTER_IDS.resolve(mask.getResources(), mask.getContext().getPackageName(), "48.3.3:q5g", false);
         View page = id == 0 ? null : mask.findViewById(id);
         if (page == null || !(page.getLayoutParams() instanceof ViewGroup.MarginLayoutParams)) return changed;
         ViewGroup.MarginLayoutParams params = (ViewGroup.MarginLayoutParams) page.getLayoutParams();
