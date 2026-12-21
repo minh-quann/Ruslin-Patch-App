@@ -15,6 +15,7 @@ import com.android.tools.smali.dexlib2.iface.instruction.SwitchPayload
 import com.android.tools.smali.dexlib2.iface.reference.MethodReference
 
 private val reviewedSplashGateInstructionCounts = setOf(
+    listOf(2, 2, 30), // 48.3.3 uses two direct static Boolean reads.
     listOf(4, 4, 30),
     listOf(4, 4),
 )

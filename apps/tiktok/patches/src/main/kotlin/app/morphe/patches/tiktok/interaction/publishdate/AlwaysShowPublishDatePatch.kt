@@ -45,7 +45,7 @@ val alwaysShowPublishDatePatch = bytecodePatch(
 ) {
     category("Feed")
     // The grid cell's count comes with the grid patch, which Show engagement rate shares.
-    dependsOn(settingsPatch, sharedExtensionPatch, profileGridCountPatch)
+    dependsOn(settingsPatch, sharedExtensionPatch)
 
     compatibleWith(*AppCompatibilities.tiktok())
 
@@ -57,19 +57,8 @@ val alwaysShowPublishDatePatch = bytecodePatch(
         )
 
         VideoAuthorInfoStateFingerprint.method.apply {
-            // The post time text sits after the visibility gates, so it goes in first and the
-            // gates' indices still hold.
-            val site = postTimeSite()
-            addInstructions(
-                site.insertAt,
-                """
-                    invoke-static { v${site.textRegister}, v${site.itemRegister} }, $EXTENSION_CLASS_DESCRIPTOR->postTime(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
-                    move-result-object v${site.textRegister}
-                """,
-            )
             showPostTimeForMainFeeds()
         }
-        hookGridSortOn(packageMetadata.versionName)
     }
 }
 

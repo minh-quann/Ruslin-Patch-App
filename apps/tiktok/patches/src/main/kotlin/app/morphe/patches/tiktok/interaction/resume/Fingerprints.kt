@@ -55,6 +55,6 @@ internal object FeedPlayProgressFingerprint : Fingerprint(
 // rather than binding to something else.
 internal object FeedProgressResumePositionFingerprint : Fingerprint(
     returnType = "J",
-    parameters = listOf("Lcom/ss/android/ugc/aweme/feed/model/Aweme;", "Ljava/lang/String;"),
-    strings = listOf("landscape_change_keep_tag"),
+    parameters = listOf("Lcom/ss/android/ugc/aweme/feed/model/Aweme;", "Ljava/lang/String;", "Ljava/lang/String;"),
+    filters = listOf(fieldAccess(definingClass = CONTINUE_CONFIG, name = "event_type_list")),
 )

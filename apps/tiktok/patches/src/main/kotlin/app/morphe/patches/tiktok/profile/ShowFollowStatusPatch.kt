@@ -124,7 +124,5 @@ val showFollowStatusPatch = bytecodePatch(
                 """,
             )
         }
-        hookLocalProfileCounts()
-        hookLocalProfileAppearance()
     }
 }
