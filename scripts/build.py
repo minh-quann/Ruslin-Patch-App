@@ -210,8 +210,8 @@ def main():
         'Manifest-Version':'1.0','Name':'Ruslin','Version':'0.1.1-local','Timestamp':'0',
         'Description':'Ruslin patches for ' + ', '.join(app.capitalize() for app in args.apps),
         'Author':'Ruslin and upstream contributors','License':'GPL-3.0; see bundled notices',
-        'Patcher-Version':'2.0.1','Buwin-Source-Commit':commit,
-        'HushGram-Build-Identity':identity['id'],'Buwin-Build-Kind':'local-monorepo'})
+        'Patcher-Version':'2.0.1','Ruslin-Source-Commit':commit,
+        'HushGram-Build-Identity':identity['id'],'Ruslin-Build-Kind':'local-monorepo'})
     dist=ROOT/'dist'
     dist.mkdir(exist_ok=True)
     published=dist/'Buwin-Patch-App.mpp'

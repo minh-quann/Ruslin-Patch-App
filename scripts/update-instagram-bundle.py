@@ -41,13 +41,13 @@ def main():
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with ZipFile(args.base) as original:
         headers = manifest(original.read('META-INF/MANIFEST.MF'))
-        if headers.get('Buwin-Source-Commit') not in (commit, parent):
+        if headers.get('Ruslin-Source-Commit') not in (commit, parent):
             raise ValueError('Base source commit does not match this incremental source revision')
         if len(original.namelist()) != len(set(original.namelist())) or original.testzip():
             raise ValueError('Invalid base ZIP')
-        headers.update({'Buwin-Source-Commit': commit, 'HushGram-Build-Identity': identity['id'],
-                        'Buwin-Instagram-Renderer': 'facebook-liquid-glass',
-                        'Buwin-Instagram-Scroll-Default': 'SHRINK'})
+        headers.update({'Ruslin-Source-Commit': commit, 'HushGram-Build-Identity': identity['id'],
+                        'Ruslin-Instagram-Renderer': 'facebook-liquid-glass',
+                        'Ruslin-Instagram-Scroll-Default': 'SHRINK'})
         replacements['META-INF/MANIFEST.MF'] = manifest_bytes(headers)
         for entry in ('LICENSE', 'README.md', 'sources.sha256.json', 'mebieco.sha256.json'):
             path = ROOT/'apps/instagram/third-party/kyant0-backdrop'/entry

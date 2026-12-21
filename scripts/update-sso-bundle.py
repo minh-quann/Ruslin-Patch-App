@@ -28,7 +28,7 @@ def main():
     with ZipFile(args.base) as base:
         headers = dict(line.split(': ', 1) for line in base.read('META-INF/MANIFEST.MF')
             .decode().replace('\r\n ', '').splitlines() if ': ' in line)
-        base_commit = headers.get('Buwin-Source-Commit', '')
+        base_commit = headers.get('Ruslin-Source-Commit', '')
         if not base_commit or subprocess.run(['git', '-C', str(ROOT), 'merge-base', '--is-ancestor', base_commit, commit],
                 stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode != 0:
             raise ValueError('Base source revision is not an ancestor of this build')
@@ -64,8 +64,8 @@ def main():
                 payloads[f'extensions/{app}/{name}'] = data
         identity = canonical_inputs()
         payloads['buwin/canonical-inputs.json'] = (json.dumps(identity, sort_keys=True, indent=2)+'\n').encode()
-        headers.update({'Buwin-Source-Commit':commit, 'HushGram-Build-Identity':identity['id'],
-                        'Buwin-SSO-Fix':'same-key-facebook-instagram-first-party'})
+        headers.update({'Ruslin-Source-Commit':commit, 'HushGram-Build-Identity':identity['id'],
+                        'Ruslin-SSO-Fix':'same-key-facebook-instagram-first-party'})
         payloads['META-INF/MANIFEST.MF'] = manifest_bytes(headers)
         verified = 0
         for name in base.namelist():
