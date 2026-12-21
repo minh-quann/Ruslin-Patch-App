@@ -27,7 +27,7 @@ Monorepo đóng gói một bundle Morphe (`.mpp`) duy nhất cho **TikTok**, **F
 ### 1. TikTok (`apps/tiktok`)
 - **Công nghệ**: Morphe Bytecode/Resource Patches (Kotlin) + Java Extension (`app.morphe.extension.tiktok`), giữ cấu trúc fill dưới thanh trạng thái (`SeeThroughStatusBar`) của HushFeed.
 - **Tùy biến**:
-  - TikTok 48.3.3 mở màn hình Ruslin riêng. Chống burn-in mặc định giảm độ hiển thị của các nút xuống 25% sau 5 giây không chạm. Cài đặt đã lưu được giữ nguyên.
+  - TikTok 48.3.3 mở màn hình Ruslin riêng. Chống burn-in mặc định giảm độ hiển thị của các nút xuống 0% sau 2 giây không chạm. Cài đặt đã lưu được giữ nguyên.
   - Thay renderer kính cũ bằng thanh **Ruslin Liquid Glass nền đen**, tối ưu hiệu năng cuộn đen, khoảng đệm dưới, kéo chuyển tab, bảo vệ **burn-in** và điều chỉnh vị trí các nút/overlay feed.
   - Chi tiết quy trình nhập cập nhật từ HushFeed xem tại [docs/tiktok-upstream.md](docs/tiktok-upstream.md).
 

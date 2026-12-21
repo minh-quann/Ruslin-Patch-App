@@ -1158,8 +1158,10 @@ public class Settings extends BaseSettings {
      * couple of dp every two minutes. Over the feed and an opened video only.
      */
     public static final StringSetting BURN_IN_GUARD = new StringSetting("burn_in_guard", "dim");
-    public static final IntegerSetting BURN_IN_IDLE_TIMEOUT = new IntegerSetting("burn_in_idle_timeout", 5).withRange(1, 10);
-    public static final IntegerSetting BURN_IN_IDLE_LEVEL = new IntegerSetting("burn_in_idle_level", 25).withRange(0, 100);
+    public static final int DEFAULT_IDLE_SECONDS = 2;
+    public static final int DEFAULT_IDLE_OPACITY = 0;
+    public static final IntegerSetting BURN_IN_IDLE_TIMEOUT = new IntegerSetting("burn_in_idle_timeout", DEFAULT_IDLE_SECONDS).withRange(1, 10);
+    public static final IntegerSetting BURN_IN_IDLE_LEVEL = new IntegerSetting("burn_in_idle_level", DEFAULT_IDLE_OPACITY).withRange(0, 100);
     public static final BooleanSetting HIDE_SHARE_GUIDE = new BooleanSetting("hide_share_guide", FALSE);
     public static final BooleanSetting HIDE_RAIL_FOLLOW = new BooleanSetting("hide_rail_follow", FALSE);
     public static final BooleanSetting HIDE_RAIL_LIKE = new BooleanSetting("hide_rail_like", FALSE);

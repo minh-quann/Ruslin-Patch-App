@@ -54,7 +54,7 @@ public final class BurnInGuard {
     public static final String DIM_AND_SHIFT = "dim_shift";
 
     /** Default opacity the controls dim to, as a percentage of what TikTok draws. */
-    static final int IDLE_LEVEL = 25;
+    static final int IDLE_LEVEL = Settings.DEFAULT_IDLE_OPACITY;
     static final long FADE_OUT_MS = 600L;
     static final long FADE_IN_MS = 250L;
     private static final long FADE_FRAME_MS = 16L;
@@ -103,7 +103,7 @@ public final class BurnInGuard {
     /** How long the screen goes untouched before controls dim, in milliseconds. */
     static long idleAfterMs() {
         int seconds = Settings.BURN_IN_IDLE_TIMEOUT.get();
-        if (seconds < 1 || seconds > 10) seconds = 5;
+        if (seconds < 1 || seconds > 10) seconds = Settings.DEFAULT_IDLE_SECONDS;
         return seconds * 1000L;
     }
 
