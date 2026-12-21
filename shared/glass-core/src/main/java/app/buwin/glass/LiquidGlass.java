@@ -60,7 +60,7 @@ public final class LiquidGlass extends View {
         lens = shaders == null ? null : shaders[0];
         dispersedLens = shaders == null ? null : shaders[1];
         highlight = shaders == null ? null : shaders[2];
-        backdropNode = lens == null ? null : new RenderNode("Buwin Kyant backdrop");
+        backdropNode = lens == null ? null : new RenderNode("Ruslin Kyant backdrop");
         edgePaint.setStyle(Paint.Style.STROKE);
         setImportantForAccessibility(IMPORTANT_FOR_ACCESSIBILITY_NO);
     }
@@ -70,7 +70,7 @@ public final class LiquidGlass extends View {
             return new RuntimeShader[]{new RuntimeShader(KyantLensShaders.LENS),
                 new RuntimeShader(KyantLensShaders.DISPERSION), new RuntimeShader(KyantLensShaders.HIGHLIGHT)};
         } catch (IllegalArgumentException error) {
-            android.util.Log.e("BuwinGlass", "Cannot compile Kyant liquid lens", error);
+            android.util.Log.e("RuslinGlass", "Cannot compile Kyant liquid lens", error);
             return null;
         }
     }

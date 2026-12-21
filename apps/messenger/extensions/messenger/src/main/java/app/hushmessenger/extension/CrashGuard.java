@@ -132,7 +132,7 @@ final class CrashGuard {
                 try {
                     if (prefs.edit().putBoolean("safe_mode", true).commit()) {
                         streak = 0;
-                        Log.w("Buwin", "CrashGuard: safe mode activated after " + THRESHOLD + " crashes");
+                        Log.w("Ruslin", "CrashGuard: safe mode activated after " + THRESHOLD + " crashes");
                     } else persistenceFailure("saving safe mode", null);
                 } catch (RuntimeException failure) { persistenceFailure("saving safe mode", failure); }
             }
@@ -229,7 +229,7 @@ final class CrashGuard {
     }
 
     private static void persistenceFailure(String operation, Throwable failure) {
-        Log.e("Buwin", "CrashGuard: persistence failed while " + operation +
+        Log.e("Ruslin", "CrashGuard: persistence failed while " + operation +
             (failure == null ? "" : " (" + failure.getClass().getName() + ")"));
     }
 

@@ -166,7 +166,7 @@ final class ProblemReport {
     /** "HushMessenger 0.23.0 on Messenger 582.0.0.33.110 (346415686)". */
     static String versionsLine(Facts facts) {
         String code = facts.messengerCode > 0 ? " (" + facts.messengerCode + ")" : "";
-        return "Buwin " + orUnknown(facts.hushVersion) + " on Messenger " + orUnknown(facts.messengerVersion) + code;
+        return "Ruslin " + orUnknown(facts.hushVersion) + " on Messenger " + orUnknown(facts.messengerVersion) + code;
     }
 
     /** "samsung SM-S901U, Android 16 (SDK 36)". The maker is left out when the model already starts with it. */

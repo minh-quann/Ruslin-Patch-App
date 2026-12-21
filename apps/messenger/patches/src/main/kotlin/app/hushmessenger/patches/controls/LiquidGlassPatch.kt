@@ -13,7 +13,7 @@ private val messengerRuntime = bytecodePatch {
 }
 
 val liquidGlassPatch = bytecodePatch(
-    name = "Buwin Liquid Glass",
+    name = "Ruslin Liquid Glass",
     description = "Floating Messenger tabs with live blur and refraction on Android 12 or newer.",
     default = true,
 ) {

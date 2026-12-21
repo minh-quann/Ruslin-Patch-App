@@ -1,6 +1,6 @@
 """Record real monorepo inputs using the identity schema expected by Instagram's runtime.
 
-This is a Buwin local build record, not an upstream HushGram release attestation.
+This is a Ruslin local build record, not an upstream HushGram release attestation.
 """
 import hashlib,json,subprocess
 from pathlib import Path

@@ -84,7 +84,7 @@ private const val STRING = "Ljava/lang/String;"
 val hidePaidPartnershipReelsPatch = bytecodePatch(
     name = "Hide paid partnership Reels",
     description = "Leaves out reels with a Paid partnership label, and reels Instagram marks as boosted. Ads have " +
-        "their own switch. Starts off. Turn it on in Buwin settings > Reels.",
+        "their own switch. Starts off. Turn it on in Ruslin settings > Reels.",
 ) {
     category("Ads")
     dependsOn(settingsPatch, instagramExtensionPatch)

@@ -83,7 +83,7 @@ val hideProfileSuggestionsPatch = bytecodePatch(
         "More switches take Suggested for you off the follow lists, their Suggested tab and the Follow requests screen, " +
         "Suggested subscriptions and the Discover people button off your own follow lists, the Complete your profile " +
         "cards off your own profile, and People you don't follow back, suggested threads and people, and the " +
-        "Featured section off your notifications. Starts off. Turn it on in Buwin settings > Profiles.",
+        "Featured section off your notifications. Starts off. Turn it on in Ruslin settings > Profiles.",
 ) {
     category("Profiles")
     dependsOn(settingsPatch, instagramExtensionPatch)

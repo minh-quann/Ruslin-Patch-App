@@ -489,7 +489,7 @@ public final class ResumePlayback {
         Runnable forget = () -> forgetPoints(prefix, now);
         if (Utils.runOnBackgroundThread(forget)) return;
         // The queue is full. The points still go, on a thread of their own.
-        Thread worker = new Thread(forget, "Buwin resume sign-out");
+        Thread worker = new Thread(forget, "Ruslin resume sign-out");
         worker.setDaemon(true);
         worker.start();
     }

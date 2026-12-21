@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Buwin contributors
+ * Copyright 2026 Ruslin contributors
  * https://github.com/SysAdminDoc/Buwin
  */
 package app.hushgram.extension.instagram.direct;
@@ -111,7 +111,7 @@ public final class MessagesLock {
     static final String CHAT_ROOT = "thread_view_root";
     /** Every screen's content, for Lock all of Instagram. */
     static final String APP = "app";
-    /** The Buwin settings' content, in their own window over an activity. */
+    /** The Ruslin settings' content, in their own window over an activity. */
     static final String SETTINGS = "settings";
     /** Every screen's content while Saved shows, for Lock Saved. */
     static final String SAVED = "saved";
@@ -405,7 +405,7 @@ public final class MessagesLock {
     }
 
     /**
-     * Runs [then] after the Buwin PIN is entered, every time, when a PIN is what unlocks the
+     * Runs [then] after the Ruslin PIN is entered, every time, when a PIN is what unlocks the
      * messages: a setting that weakens a lock (switching a lock off, changing the PIN or how to
      * unlock) never takes the shortcut of an open session, and never the phone's lock. With no PIN
      * in play it is {@link #confirmThen}, exactly as before.
@@ -458,7 +458,7 @@ public final class MessagesLock {
         ask(activity, then);
     }
 
-    /** A lock is on. The switches keep their value while Buwin is paused or in safe mode. */
+    /** A lock is on. The switches keep their value while Ruslin is paused or in safe mode. */
     private static boolean switchedOn() {
         return messagesOn() || savedOn();
     }
@@ -496,7 +496,7 @@ public final class MessagesLock {
     /**
      * Lock all of Instagram is on: every screen gets the cover, not just the messages. Paused or in
      * safe mode, a lock that's on covers every screen too, since it needs none of Instagram's view
-     * ids and nothing of Buwin's but this class.
+     * ids and nothing of Ruslin's but this class.
      */
     private static boolean wholeApp() {
         try {
@@ -864,7 +864,7 @@ public final class MessagesLock {
     }
 
     /**
-     * The Buwin settings in [dialog], a window of their own over [activity], asked before each of
+     * The Ruslin settings in [dialog], a window of their own over [activity], asked before each of
      * its frames and when it gets the focus. Kept open across a leave, they'd still work after the
      * lock came back, since the activity's covers are in the activity's window, under them. While a
      * lock is on and locked, they get a cover of their own, the lock is asked once while their window
@@ -1187,7 +1187,7 @@ public final class MessagesLock {
         column.addView(icon, new LinearLayout.LayoutParams(size, size));
 
         TextView title = new TextView(activity);
-        title.setText(SETTINGS.equals(screen) ? L10n.t("Buwin settings are locked")
+        title.setText(SETTINGS.equals(screen) ? L10n.t("Ruslin settings are locked")
                 : wholeApp ? L10n.t("Instagram is locked")
                 : SAVED.equals(screen) ? L10n.t("Saved is locked") : L10n.t("Your messages are locked"));
         ShimmerTitle.wear(title);
@@ -1306,7 +1306,7 @@ public final class MessagesLock {
     }
 
     /**
-     * The one place every lock path asks through: the Buwin PIN while Unlock with says PIN and a
+     * The one place every lock path asks through: the Ruslin PIN while Unlock with says PIN and a
      * PIN is set, else the phone's lock, exactly as before there was a choice.
      */
     private static void askConfigured(Activity activity, Runnable confirmed, Runnable notConfirmed) {
@@ -1335,9 +1335,9 @@ public final class MessagesLock {
         if (keyguard == null || !keyguard.isDeviceSecure()) {
             HookStatus.counted(FamilyNames.MESSAGES_LOCK, NO_PHONE_LOCK);
             Utils.showToastLong(wholeApp()
-                    ? L10n.t("Set a phone screen lock so Buwin can lock Instagram.")
-                    : askingForSaved() ? L10n.t("Set a phone screen lock so Buwin can lock Saved.")
-                    : L10n.t("Set a phone screen lock so Buwin can lock messages."));
+                    ? L10n.t("Set a phone screen lock so Ruslin can lock Instagram.")
+                    : askingForSaved() ? L10n.t("Set a phone screen lock so Ruslin can lock Saved.")
+                    : L10n.t("Set a phone screen lock so Ruslin can lock messages."));
             confirmed.run();
             return;
         }

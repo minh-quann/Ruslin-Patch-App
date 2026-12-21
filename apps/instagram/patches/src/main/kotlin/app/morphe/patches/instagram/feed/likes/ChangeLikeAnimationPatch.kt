@@ -90,7 +90,7 @@ private const val PLAY_REACH = 3
 val changeLikeAnimationPatch = bytecodePatch(
     name = "Change the like animation",
     description = "Lets you pick the animation that plays when you double tap a post to like it. The choices are " +
-        "animations Instagram made for its Rings creators. Starts off. Turn it on in Buwin settings > Reels.",
+        "animations Instagram made for its Rings creators. Starts off. Turn it on in Ruslin settings > Reels.",
     default = true,
 ) {
     category("Interaction")

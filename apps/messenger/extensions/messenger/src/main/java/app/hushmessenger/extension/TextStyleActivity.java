@@ -278,7 +278,7 @@ public final class TextStyleActivity extends Activity {
             try {
                 set(context, PackageManager.COMPONENT_ENABLED_STATE_DEFAULT);
             } catch (RuntimeException error) {
-                android.util.Log.w("Buwin", "Can't take the Bold and Italic menu entries out", error);
+                android.util.Log.w("Ruslin", "Can't take the Bold and Italic menu entries out", error);
             }
         });
     }

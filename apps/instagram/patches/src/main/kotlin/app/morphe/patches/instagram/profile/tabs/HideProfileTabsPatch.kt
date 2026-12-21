@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Buwin contributors
+ * Copyright 2026 Ruslin contributors
  * https://github.com/SysAdminDoc/Buwin
  */
 package app.morphe.patches.instagram.profile.tabs
@@ -62,7 +62,7 @@ internal val PROFILE_TAB_KEYS = listOf(
 val hideProfileTabsPatch = bytecodePatch(
     name = "Hide profile tabs",
     description = "Lets you take the Subscriptions, Reels, Reposts and Tagged tabs off profiles, yours and other people's, and keep " +
-        "the grid. Starts with every tab showing. Pick which to hide in Buwin settings > Profiles.",
+        "the grid. Starts with every tab showing. Pick which to hide in Ruslin settings > Profiles.",
     default = true,
 ) {
     category("Profiles")

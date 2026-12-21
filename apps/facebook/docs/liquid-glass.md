@@ -1,6 +1,6 @@
 # Facebook liquid glass
 
-The Facebook integration uses the same embedded Kyant/Buwin capsule and spring
+The Facebook integration uses the same embedded Kyant/Ruslin capsule and spring
 lens as the TikTok patch. Enable **Liquid Glass bottom bar** in Appearance and
 restart Facebook. Android 12/API 31 or newer is required. The switch is always visible at the top of Appearance (Hiển thị), even when the
 bottom-tab patch status is unavailable in an extension-only updated bundle.

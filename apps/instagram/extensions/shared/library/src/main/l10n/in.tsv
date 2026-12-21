@@ -1,4 +1,4 @@
-# Indonesian for Buwin: the English key, a tab, the translation. One row per string.
+# Indonesian for Ruslin: the English key, a tab, the translation. One row per string.
 # After editing, run python scripts/gen-l10n.py from the repository root.
 %1$d of them because storage is low.	%1$d di antaranya karena penyimpanan hampir penuh.
 %1$s of %2$s	%1$s dari %2$s
@@ -6,7 +6,7 @@
 %1$s. It was set when you patched, so Pause can't turn it off. To rule it out, patch again and leave out that patch.	%1$s. Ini diatur saat Anda menambal, jadi Jeda tidak dapat mematikannya. Untuk memastikan bukan ini penyebabnya, tambal ulang tanpa tambalan yang tertera dalam kurung setelahnya.
 %1$s. They were set when you patched, so Pause can't turn them off. To rule one out, patch again and leave out the patch in brackets after it.	%1$s. Ini diatur saat Anda menambal, jadi Jeda tidak dapat mematikannya. Untuk memastikan bukan ini penyebabnya, tambal ulang tanpa tambalan yang tertera dalam kurung setelahnya.
 A diagnostic report is already being saved.	Sudah ada laporan diagnostik yang sedang disimpan.
-A file named %1$s in %2$s paused Buwin.	File bernama %1$s di %2$s menjeda Buwin.
+A file named %1$s in %2$s paused Ruslin.	File bernama %1$s di %2$s menjeda Ruslin.
 About	Tentang
 Add the source to saved photos and videos	Tambahkan sumber ke foto dan video tersimpan
 Ads and privacy	Iklan dan privasi
@@ -14,7 +14,7 @@ Asks Android to run Instagram at your screen's fastest refresh rate, at the same
 Back	Kembali
 Before you sign in	Sebelum Anda masuk
 Cancel	Batal
-Chat saved in Downloads/Buwin.	Obrolan disimpan di Download/Buwin.
+Chat saved in Downloads/Ruslin.	Obrolan disimpan di Download/Ruslin.
 Chat saved in the app's Download folder.	Obrolan disimpan di folder Download aplikasi.
 Clear diagnostic data	Hapus data diagnostik
 Copy a quick report or save the full one to %1$s. Links, IDs, cookies and sign-in details are left out. Check it for other private text before you share it.	Salin laporan singkat atau simpan laporan lengkap ke %1$s. Tautan, ID, cookie, dan data masuk tidak disertakan. Periksa apakah ada teks pribadi lain sebelum membagikannya.
@@ -25,7 +25,7 @@ Couldn't find this chat's messages.	Pesan obrolan tak ditemukan.
 Couldn't put back the diagnostic data. Try again.	Data diagnostik tidak dapat dikembalikan. Coba lagi.
 Couldn't save the chat.	Obrolan tidak tersimpan.
 Couldn't start the report export. Try again shortly.	Ekspor laporan gagal dimulai. Coba lagi nanti.
-Couldn't turn Buwin back on. Try again.	Buwin tidak dapat diaktifkan lagi. Coba lagi.
+Couldn't turn Ruslin back on. Try again.	Ruslin tidak dapat diaktifkan lagi. Coba lagi.
 Debug logging	Pencatatan debug
 Diagnostic data cleared. Tap again to put it back.	Data diagnostik dihapus. Ketuk lagi untuk memulihkan.
 Diagnostic data put back.	Data diagnostik dikembalikan.
@@ -77,16 +77,16 @@ GPL-3.0, with the notices of the projects this is built on	GPL-3.0, beserta pemb
 Gray out stories you've watched	Abu-abukan cerita yang sudah ditonton
 Hide ads	Sembunyikan iklan
 How far a photo or video you're saving has got, with a button to cancel it	Progres foto atau video yang sedang Anda simpan, dengan tombol untuk membatalkannya
-Buwin %1$s on Instagram %2$s	Buwin %1$s di Instagram %2$s
-Buwin is on	Buwin aktif
-Buwin is paused	Buwin dijeda
-Buwin pauses when Instagram restarts.	Buwin dijeda saat Instagram dimulai ulang.
-Buwin saves	Penyimpanan Buwin
-Buwin settings	Pengaturan Buwin
-Buwin settings couldn't open	Pengaturan Buwin tidak dapat dibuka
-Buwin settings are locked	Pengaturan Buwin terkunci
-Buwin turns back on when Instagram restarts.	Buwin aktif lagi saat Instagram dimulai ulang.
-Instagram crashed or froze within a minute of starting three times in a row, so Buwin paused itself.	Instagram berhenti mendadak atau macet dalam satu menit setelah dibuka, tiga kali berturut-turut, jadi Buwin menjeda dirinya sendiri.
+Ruslin %1$s on Instagram %2$s	Ruslin %1$s di Instagram %2$s
+Ruslin is on	Ruslin aktif
+Ruslin is paused	Ruslin dijeda
+Ruslin pauses when Instagram restarts.	Ruslin dijeda saat Instagram dimulai ulang.
+Ruslin saves	Penyimpanan Ruslin
+Ruslin settings	Pengaturan Ruslin
+Ruslin settings couldn't open	Pengaturan Ruslin tidak dapat dibuka
+Ruslin settings are locked	Pengaturan Ruslin terkunci
+Ruslin turns back on when Instagram restarts.	Ruslin aktif lagi saat Instagram dimulai ulang.
+Instagram crashed or froze within a minute of starting three times in a row, so Ruslin paused itself.	Instagram berhenti mendadak atau macet dalam satu menit setelah dibuka, tiga kali berturut-turut, jadi Ruslin menjeda dirinya sendiri.
 Instagram stops showing the screen that says this version is too old. A patched build doesn't update on its own, so this keeps it usable.	Instagram berhenti menampilkan layar yang menyatakan versi ini terlalu lama. Build yang ditambal tidak memperbarui dirinya sendiri, jadi ini membuatnya tetap bisa dipakai.
 Instagram's own checks of who signed the app keep passing on this patched build.	Pemeriksaan Instagram sendiri tentang siapa yang menandatangani aplikasi tetap lolos pada build yang di-patch ini.
 Joining the picture and sound	Menggabungkan gambar dan suara
@@ -100,7 +100,7 @@ No app can open the bug report.	Tidak ada aplikasi untuk membuka laporan bug.
 Not saved: that isn't an Instagram photo or video	Tidak disimpan: itu bukan foto atau video Instagram
 Not saved: the file is over 512 MB	Tidak disimpan: file lebih dari 512 MB
 OK	Oke
-Pause Buwin	Jeda Buwin
+Pause Ruslin	Jeda Ruslin
 Pause and diagnostics	Jeda dan diagnostik
 Instagram accepts this build	Instagram menerima build ini
 Record patch activity and show errors for a bug report. Leave off during normal use.	Catat aktivitas patch dan tampilkan kesalahan untuk laporan bug. Matikan saat penggunaan biasa.
@@ -118,7 +118,7 @@ Saved. Restart Instagram to apply this change.	Tersimpan. Mulai ulang Instagram 
 Saving a photo	Menyimpan foto
 Saving a video	Menyimpan video
 Saving...	Menyimpan...
-Saving... You can cancel from Downloads in Buwin settings.	Menyimpan... Kamu bisa membatalkan dari Unduhan di pengaturan Buwin.
+Saving... You can cancel from Downloads in Ruslin settings.	Menyimpan... Kamu bisa membatalkan dari Unduhan di pengaturan Ruslin.
 Set when you patched	Diatur saat Anda menambal
 Settings couldn't open	Pengaturan tidak dapat dibuka
 Settings couldn't refresh completely. Reopen settings and try again.	Pengaturan tidak dapat dimuat ulang sepenuhnya. Buka kembali pengaturan lalu coba lagi.
@@ -130,10 +130,10 @@ Stays in while paused	Tetap aktif saat dijeda
 Removes tracking tags from links you copy or share, and opens bio links without Instagram's click tracker. The link still opens the same post, reel or profile.	Menghapus tag pelacak dari tautan yang kamu salin atau bagikan, dan membuka tautan di bio tanpa pelacak klik Instagram. Tautan tetap membuka postingan, reel, atau profil yang sama.
 Tap to hide this.	Ketuk untuk menyembunyikan ini.
 Couldn't hide this notice. Try again.	Pemberitahuan gagal disembunyikan. Coba lagi.
-Tap to turn it back on.	Ketuk untuk mengaktifkan Buwin lagi.
+Tap to turn it back on.	Ketuk untuk mengaktifkan Ruslin lagi.
 The report isn't saved yet. Try again in a moment.	Laporan belum tersimpan. Coba lagi sebentar lagi.
 Couldn't save the diagnostic report. Try again.	Laporan diagnostik tidak dapat disimpan. Coba lagi.
-The file %1$s couldn't be removed. Delete it from %2$s to turn Buwin back on.	File %1$s tidak dapat dihapus. Hapus file itu dari %2$s untuk mengaktifkan Buwin lagi.
+The file %1$s couldn't be removed. Delete it from %2$s to turn Ruslin back on.	File %1$s tidak dapat dihapus. Hapus file itu dari %2$s untuk mengaktifkan Ruslin lagi.
 Couldn't finish that change. Showing what's saved.	Perubahan gagal selesai. Menampilkan yang tersimpan.
 There's no diagnostic data to clear.	Tidak ada data diagnostik yang dapat dihapus.
 There's no diagnostic data to put back.	Tidak ada data diagnostik yang dapat dikembalikan.
@@ -144,7 +144,7 @@ Version %1$s for Instagram %2$s	Versi %1$s untuk Instagram %2$s
 While you view anonymously, a story you've watched turns gray and moves to the end of the row, on this phone only. Instagram still isn't told you watched it.	Saat kamu melihat secara anonim, cerita yang sudah kamu tonton berubah abu-abu dan pindah ke ujung baris, hanya di ponsel ini. Instagram tetap tidak diberi tahu bahwa kamu menontonnya.
 Writes the account that posted, the post date and a link to the post into a saved photo or video, in the EXIF or MP4 tags a gallery or exiftool reads. JPEG photos and MP4 videos only, and only what the save knows. The picture and the sound are unchanged.	Menulis akun yang memosting, tanggal postingan, dan tautan ke postingan ke dalam foto atau video tersimpan, yaitu tag EXIF atau MP4 yang dibaca galeri atau exiftool. Hanya foto JPEG dan video MP4, dan hanya yang diketahui saat menyimpan. Gambar dan suaranya tidak berubah.
 You	Kamu
-You paused Buwin.	Anda menjeda Buwin.
+You paused Ruslin.	Anda menjeda Ruslin.
 the re-signed build fix	perbaikan build yang ditandatangani ulang
 Don't send reel watch history	Jangan kirim riwayat tontonan reel
 Stops telling Instagram which reels you watched or how far you got. Instagram uses that to pick your Reels. Watched reels may come back.	Instagram tidak lagi diberi tahu reel mana yang kamu tonton dan sampai mana. Instagram memakainya untuk memilih Reels kamu. Reel yang sudah ditonton bisa muncul lagi.
@@ -390,7 +390,7 @@ Pure black dark mode isn't in this build	Mode gelap hitam pekat tidak ada di bui
 To make dark mode pure black instead of dark gray, which can save battery on an OLED screen, pick Pure black dark mode in Morphe Manager the next time you patch Instagram.	Agar mode gelap hitam pekat, bukan abu-abu gelap, yang bisa menghemat baterai di layar OLED, pilih Mode gelap hitam pekat di Morphe Manager saat Anda menambal Instagram berikutnya.
 the pure black dark mode	mode gelap hitam pekat
 No Play Store updates	Tanpa pembaruan Play Store
-Google Play won't offer Meta's updates over this build. To go back to the normal Instagram, uninstall this one first, which deletes Instagram's data on this phone. Later Buwin builds need Change version code too, or they won't install over this one.	Google Play tidak akan menawarkan pembaruan Meta untuk build ini. Untuk kembali ke Instagram biasa, copot dulu yang ini, yang menghapus data Instagram di ponsel ini. Build Buwin berikutnya juga perlu Change version code, kalau tidak tidak bisa dipasang di atas yang ini.
+Google Play won't offer Meta's updates over this build. To go back to the normal Instagram, uninstall this one first, which deletes Instagram's data on this phone. Later Ruslin builds need Change version code too, or they won't install over this one.	Google Play tidak akan menawarkan pembaruan Meta untuk build ini. Untuk kembali ke Instagram biasa, copot dulu yang ini, yang menghapus data Instagram di ponsel ini. Build Ruslin berikutnya juga perlu Change version code, kalau tidak tidak bisa dipasang di atas yang ini.
 the raised version code	kode versi yang dinaikkan
 Sharing	Berbagi
 Hide group buttons	Sembunyikan tombol grup
@@ -472,23 +472,23 @@ Updating remembered positions...	Memperbarui posisi tersimpan...
 Undo cleared positions	Pulihkan posisi yang dihapus
 Clear remembered positions	Hapus posisi tersimpan
 Undo is available until %1$s.	Pembatalan tersedia hingga %1$s.
-Buwin remembers where you stopped in up to 200 videos for 30 days. Tap to clear them from this device.	Buwin mengingat di mana kamu berhenti pada hingga 200 video selama 30 hari. Ketuk untuk menghapusnya dari perangkat ini.
+Ruslin remembers where you stopped in up to 200 videos for 30 days. Tap to clear them from this device.	Ruslin mengingat di mana kamu berhenti pada hingga 200 video selama 30 hari. Ketuk untuk menghapusnya dari perangkat ini.
 Remembered playback positions restored.	Posisi pemutaran tersimpan dipulihkan.
 Undo has expired.	Waktu untuk memulihkan telah habis.
 You cleared the remembered playback positions.	Kamu menghapus posisi pemutaran tersimpan.
 Couldn't update remembered playback positions.	Tidak dapat memperbarui posisi pemutaran tersimpan.
 Settings backup	Cadangan pengaturan
-Export Buwin settings	Ekspor pengaturan Buwin
+Export Ruslin settings	Ekspor pengaturan Ruslin
 Choose a file for your installed patches' settings. Accounts and history stay on this device.	Pilih file untuk pengaturan patch yang terpasang. Akun dan riwayat tetap di perangkat ini.
-Import Buwin settings	Impor pengaturan Buwin
+Import Ruslin settings	Impor pengaturan Ruslin
 Choose a settings file. All valid choices apply together, and ones this version doesn't know are skipped. The Undo row shows how long you can undo.	Pilih file pengaturan. Semua pilihan yang valid diterapkan bersama, dan yang tidak dikenal versi ini dilewati. Baris Urungkan menunjukkan berapa lama kamu bisa mengurungkan.
 Undo settings import	Batalkan impor pengaturan
 Undo is available until %1$s. Restarting Instagram discards Undo.	Pembatalan tersedia hingga %1$s. Memulai ulang Instagram menghapus opsi pembatalan.
 No settings import to undo.	Tidak ada impor pengaturan yang dapat dibatalkan.
 There's no file picker. Your settings haven't changed.	Tidak ada pemilih file. Pengaturan tidak berubah.
 Couldn't use that file. Your settings haven't changed.	File itu tidak bisa dipakai. Pengaturan tidak berubah.
-Buwin settings exported.	Pengaturan Buwin diekspor.
-Couldn't export Buwin settings. Try another file.	Gagal mengekspor pengaturan. Coba file lain.
+Ruslin settings exported.	Pengaturan Ruslin diekspor.
+Couldn't export Ruslin settings. Try another file.	Gagal mengekspor pengaturan. Coba file lain.
 Settings restored.	Pengaturan dipulihkan.
 Imported %1$d settings. Skipped %2$d that this version doesn't know.	%1$d pengaturan diimpor. %2$d dilewati karena tidak dikenal versi ini.
 Imported %1$d settings.	%1$d pengaturan diimpor.
@@ -551,7 +551,7 @@ Preparing diagnostic report...	Menyiapkan laporan diagnostik...
 Saving diagnostic report...	Menyimpan laporan diagnostik...
 Diagnostic report saved.	Laporan diagnostik disimpan.
 Choose a file for the settings export.	Pilih file untuk mengekspor pengaturan.
-Exporting Buwin settings...	Mengekspor pengaturan Buwin...
+Exporting Ruslin settings...	Mengekspor pengaturan Ruslin...
 Settings export canceled.	Ekspor pengaturan dibatalkan.
 Round handle on the seek bar	Tampilkan pegangan penggeser Reel
 Adds a white round handle to the seek bar that you can drag. Ads keep their own bar.	Menambahkan gagang bundar putih pada bilah geser yang bisa kamu seret. Iklan tetap memakai bilahnya sendiri.
@@ -579,8 +579,8 @@ Creator tools	Alat kreator
 Home feed picker	Pemilih beranda
 Custom tab	Tab khusus
 Off	Nonaktif
-Tab long presses keep Instagram's own action. Choose one to open Buwin instead.	Menekan lama tab tetap menjalankan tindakan Instagram. Pilih satu tab untuk membuka Buwin sebagai gantinya.
-Long press %1$s to open Buwin instead of that tab's usual action. Normal taps and other tabs stay the same. Only tabs your account shows can be used.	Tekan lama %1$s untuk membuka Buwin menggantikan tindakan biasa tab itu. Ketukan biasa dan tab lainnya tetap sama. Hanya tab yang ditampilkan akunmu yang dapat digunakan.
+Tab long presses keep Instagram's own action. Choose one to open Ruslin instead.	Menekan lama tab tetap menjalankan tindakan Instagram. Pilih satu tab untuk membuka Ruslin sebagai gantinya.
+Long press %1$s to open Ruslin instead of that tab's usual action. Normal taps and other tabs stay the same. Only tabs your account shows can be used.	Tekan lama %1$s untuk membuka Ruslin menggantikan tindakan biasa tab itu. Ketukan biasa dan tab lainnya tetap sama. Hanya tab yang ditampilkan akunmu yang dapat digunakan.
 A sideways swipe no longer moves you between Home, Reels and the other main tabs. Tap the tab bar instead. Stop swipe to create covers the camera.	Geser ke samping tidak lagi memindahkan Anda antara Beranda, Reels, dan tab utama lainnya. Ketuk bilah tab sebagai gantinya. Kamera ditangani oleh Hentikan geser untuk membuat.
 Ask for larger photos	Minta foto yang lebih besar
 Empties Home on purpose, so you see the stories row and nothing under it. Profiles, Explore and Reels still show posts. Pull down on Home to refresh after changing it.	Sengaja mengosongkan Beranda, jadi kamu melihat baris cerita dan tidak ada apa pun di bawahnya. Profil, Jelajahi, dan Reels tetap menampilkan postingan. Tarik Beranda ke bawah untuk menyegarkan setelah mengubahnya.
@@ -621,9 +621,9 @@ New message	Pesan baru
 Notifications	Notifikasi
 Puts every notification from Instagram in one group that shows how many it holds, so they don't fill your notification shade. Tapping one still opens it.	Memasukkan setiap notifikasi dari Instagram ke satu grup yang menunjukkan jumlah isinya, agar tidak memenuhi panel notifikasi Anda. Mengetuk salah satunya tetap membukanya.
 Right away	Langsung
-Set a phone screen lock so Buwin can lock Instagram.	Pasang kunci layar agar Buwin mengunci Instagram.
-Set a phone screen lock so Buwin can lock messages.	Pasang kunci layar agar Buwin mengunci pesan.
-Set a phone screen lock so Buwin can lock Saved.	Pasang kunci layar agar Buwin mengunci Tersimpan.
+Set a phone screen lock so Ruslin can lock Instagram.	Pasang kunci layar agar Ruslin mengunci Instagram.
+Set a phone screen lock so Ruslin can lock messages.	Pasang kunci layar agar Ruslin mengunci pesan.
+Set a phone screen lock so Ruslin can lock Saved.	Pasang kunci layar agar Ruslin mengunci Tersimpan.
 Hides the cards between posts that ask you to rate what you saw.	Menyembunyikan kartu di antara postingan yang meminta kamu menilai apa yang kamu lihat.
 Hides the rows of products to shop and live shopping that Instagram puts between posts, and the shop tiles in Explore. Posts with tagged products don't show the shopping bag.	Menyembunyikan baris produk untuk dibeli dan belanja langsung yang ditaruh Instagram di antara postingan, serta ubin toko di Jelajahi. Postingan dengan produk yang ditandai tidak menampilkan tas belanja.
 Unlock	Buka kunci
@@ -633,7 +633,7 @@ Your inbox and chats stay covered until your fingerprint, face or screen lock sa
 Your messages are locked	Pesan Anda terkunci
 Allow screenshots	Izinkan tangkapan layar
 Ghost mode partly changed. Check the switches below.	Mode hantu berubah sebagian. Cek sakelar di bawah.
-Ghost mode partly changed. Check Buwin settings.	Mode hantu berubah sebagian. Cek Pengaturan Buwin.
+Ghost mode partly changed. Check Ruslin settings.	Mode hantu berubah sebagian. Cek Pengaturan Ruslin.
 Don't report screenshots	Jangan laporkan tangkapan layar
 Ghost mode	Mode hantu
 Ghost mode is off, and so is each of its switches.	Mode hantu nonaktif, begitu pula setiap sakelarnya.
@@ -725,14 +725,14 @@ Descriptions behind an info button	Deskripsi di balik tombol info
 Shows each switch by its name alone. Tap the i next to a name to read what it does.	Menampilkan setiap sakelar dengan namanya saja. Ketuk i di samping nama untuk membaca fungsinya.
 Expanded	Diperluas
 Collapsed	Diciutkan
-Hide the Buwin row in Instagram's menu	Sembunyikan baris Buwin di menu Instagram
+Hide the Ruslin row in Instagram's menu	Sembunyikan baris Ruslin di menu Instagram
 Settings shortcut on the app icon	Pintasan pengaturan di ikon aplikasi
 Open settings from the logo	Buka pengaturan dari logo
-Puts Buwin settings in the menu you get by holding Instagram's icon. Off, it leaves that menu.	Menaruh Pengaturan Buwin di menu yang muncul saat ikon Instagram ditekan lama. Jika dimatikan, pintasan itu hilang dari menu tersebut.
+Puts Ruslin settings in the menu you get by holding Instagram's icon. Off, it leaves that menu.	Menaruh Pengaturan Ruslin di menu yang muncul saat ikon Instagram ditekan lama. Jika dimatikan, pintasan itu hilang dari menu tersebut.
 A long press on the Instagram logo at the top of Home opens these settings. Off, the long press goes back to Instagram.	Menekan lama logo Instagram di bagian atas Beranda membuka pengaturan ini. Jika dimatikan, tekan lama itu kembali menjadi milik Instagram.
 The last way into these settings stays on.	Cara terakhir untuk membuka pengaturan ini tetap menyala.
-No other way into Buwin is on, so the row stays in Instagram's menu.	Tidak ada cara lain untuk membuka Buwin yang menyala, jadi barisnya tetap ada di menu Instagram.
-Instagram's Settings and activity screen leaves out the Buwin row while another way here opens Buwin. With every other way off, the row comes back.	Selama cara lain ke sini membuka Buwin, layar Pengaturan dan aktivitas Instagram tidak menampilkan baris Buwin. Jika semua cara lain dimatikan, barisnya kembali.
+No other way into Ruslin is on, so the row stays in Instagram's menu.	Tidak ada cara lain untuk membuka Ruslin yang menyala, jadi barisnya tetap ada di menu Instagram.
+Instagram's Settings and activity screen leaves out the Ruslin row while another way here opens Ruslin. With every other way off, the row comes back.	Selama cara lain ke sini membuka Ruslin, layar Pengaturan dan aktivitas Instagram tidak menampilkan baris Ruslin. Jika semua cara lain dimatikan, barisnya kembali.
 Stop loading stories and highlights	Berhenti memuat cerita dan sorotan
 Takes the Comment button and the comment count off the posts in your feed.	Menghapus tombol Komentar dan jumlah komentar dari postingan di feed Anda.
 # context: Comments: a second Hide comments switch that takes the Reply button off each comment in a comment sheet (#619). Reply and View more replies are Instagram's own labels under a comment; use this language's Instagram words for them.
@@ -867,8 +867,8 @@ Bio copied	Bio disalin
 Copy bio	Salin bio
 Copy username and bio	Salin nama pengguna dan bio
 Profile extras button	Tombol tambahan profil
-Puts a button next to the three dots on profiles that opens Buwin's profile actions. Needs Save profile picture, View profile picture or Copy username and bio on. The rows in the three-dot menu stay too.	Menaruh tombol di samping tiga titik pada profil yang membuka tindakan profil Buwin. Perlu Simpan foto profil, Lihat foto profil, atau Salin nama pengguna dan bio. Baris di menu tiga titik tetap ada.
-Buwin profile actions	Tindakan profil Buwin
+Puts a button next to the three dots on profiles that opens Ruslin's profile actions. Needs Save profile picture, View profile picture or Copy username and bio on. The rows in the three-dot menu stay too.	Menaruh tombol di samping tiga titik pada profil yang membuka tindakan profil Ruslin. Perlu Simpan foto profil, Lihat foto profil, atau Salin nama pengguna dan bio. Baris di menu tiga titik tetap ada.
+Ruslin profile actions	Tindakan profil Ruslin
 Nothing to do for this profile	Tidak ada aksi untuk profil ini
 Couldn't copy the bio	Tidak dapat menyalin bio
 Couldn't open the picture	Tidak dapat membuka foto
@@ -929,9 +929,9 @@ Green	Hijau
 Teal	Hijau kebiruan
 Material You	Material You
 Material You needs Android 12 or newer, so Instagram's blue stays.	Material You butuh Android 12 atau yang lebih baru, jadi biru Instagram tetap dipakai.
-# context: Layout switch; it puts Buwin's logo on the screen Android shows while Instagram starts
-Buwin launch screen	Layar pembuka Buwin
-Shows Buwin's logo instead of Instagram's on the screen you see while Instagram starts, on Android 13 and newer. It shows from the next start.	Menampilkan logo Buwin, bukan logo Instagram, di layar yang kamu lihat saat Instagram dimulai, di Android 13 dan yang lebih baru. Logo ini muncul mulai dari pembukaan berikutnya.
+# context: Layout switch; it puts Ruslin's logo on the screen Android shows while Instagram starts
+Ruslin launch screen	Layar pembuka Ruslin
+Shows Ruslin's logo instead of Instagram's on the screen you see while Instagram starts, on Android 13 and newer. It shows from the next start.	Menampilkan logo Ruslin, bukan logo Instagram, di layar yang kamu lihat saat Instagram dimulai, di Android 13 dan yang lebih baru. Logo ini muncul mulai dari pembukaan berikutnya.
 # context: Downloads switch under Download feed videos; it adds Download cover to a feed video post's menu
 Download video covers	Unduh sampul video
 Adds Download cover to the menu of a feed post with a video, and of a carousel showing one. It saves the still picture shown before the video plays, at its largest size.	Menambahkan Unduh sampul ke menu postingan feed berisi video, dan ke carousel yang sedang menampilkan video. Ini menyimpan gambar diam yang tampil sebelum video diputar, dalam ukuran terbesarnya.
@@ -1029,10 +1029,10 @@ Open a chat in Instagram, then come back here to pin it.	Buka chat di Instagram,
 %1$s is shown again	%1$s ditampilkan lagi
 Pick the playback quality with a tab long press	Pilih kualitas pemutaran dengan menekan lama tab
 Tab long presses keep Instagram's own action. Choose one to pick the playback quality instead.	Menekan lama tab tetap menjalankan tindakan Instagram. Pilih satu tab untuk memilih kualitas pemutaran sebagai gantinya.
-Long press %1$s to pick the playback quality instead of that tab's usual action. Normal taps and other tabs stay the same. Needs Default playback quality on. If the same tab opens Buwin, that comes first.	Tekan lama %1$s untuk memilih kualitas pemutaran menggantikan tindakan biasa tab itu. Ketukan biasa dan tab lain tetap sama. Kualitas pemutaran default harus aktif. Jika tab yang sama membuka Buwin, itu yang didahulukan.
+Long press %1$s to pick the playback quality instead of that tab's usual action. Normal taps and other tabs stay the same. Needs Default playback quality on. If the same tab opens Ruslin, that comes first.	Tekan lama %1$s untuk memilih kualitas pemutaran menggantikan tindakan biasa tab itu. Ketukan biasa dan tab lain tetap sama. Kualitas pemutaran default harus aktif. Jika tab yang sama membuka Ruslin, itu yang didahulukan.
 Playback quality: %1$s. The next video uses it.	Kualitas: %1$s. Berlaku di video berikutnya.
-Couldn't save the quality. Set it in Buwin settings.	Kualitas tidak tersimpan. Atur di Pengaturan Buwin.
-Support Buwin	Dukung Buwin
+Couldn't save the quality. Set it in Ruslin settings.	Kualitas tidak tersimpan. Atur di Pengaturan Ruslin.
+Support Ruslin	Dukung Ruslin
 Hide the Home tab	Sembunyikan tab Beranda
 Takes Home off the tab bar. Your Start tab opens wherever Home would, so pick one other than Home that's on the bar, or Home stays. Restart Instagram to see the change.	Menghapus Beranda dari bilah tab. Tab awal kamu terbuka di mana pun Beranda biasanya terbuka, jadi pilih tab awal selain Beranda yang ada di bilah, atau Beranda tetap ada. Mulai ulang Instagram untuk melihat perubahannya.
 Hide the Search tab	Sembunyikan tab Cari
@@ -1177,8 +1177,8 @@ Full screen Messages	Pesan layar penuh
 Hides the status bar and the navigation bar while your messages or a chat shows. Swipe in from the edge to bring them back for a moment. Back and the keyboard work as usual.	Menyembunyikan bilah status dan bilah navigasi saat pesanmu atau sebuah chat ditampilkan. Geser dari tepi untuk menampilkannya kembali sebentar. Tombol Kembali dan keyboard tetap berfungsi seperti biasa.
 Hide Notes on profile pictures	Sembunyikan Catatan di foto profil
 Takes the Notes bubble off profile pictures, yours included. Notes in Messages stay as they are.	Menghapus gelembung Catatan dari foto profil, termasuk milik Anda. Catatan di Pesan tetap seperti semula.
-# context: the line that opens a category's page in Buwin settings, under the page title
-How you open Buwin and lay out settings.	Cara membuka Buwin dan menata pengaturan.
+# context: the line that opens a category's page in Ruslin settings, under the page title
+How you open Ruslin and lay out settings.	Cara membuka Ruslin dan menata pengaturan.
 Hide ads and share less with Instagram.	Sembunyikan iklan dan kurangi berbagi dengan Instagram.
 Choose what Home shows and how it behaves.	Pilih apa yang ditampilkan Beranda dan bagaimana perilakunya.
 Control where Meta AI appears.	Atur tempat Meta AI muncul.
@@ -1198,10 +1198,10 @@ Save photos, videos and more, and choose where they go.	Simpan foto, video, dan 
 Stop background work Instagram doesn't need.	Hentikan kerja latar belakang yang tidak dibutuhkan Instagram.
 Stop Instagram from saying this version is too old.	Cegah Instagram menyebut versi ini terlalu lama.
 Chosen when you patched, so Pause leaves them on. Patch again to change them.	Dipilih saat kamu menambal, jadi Jeda tidak mematikannya. Tambal ulang untuk mengubahnya.
-Save your Buwin choices to a file, or bring them back.	Simpan pilihan Buwin kamu ke file, atau pulihkan kembali.
+Save your Ruslin choices to a file, or bring them back.	Simpan pilihan Ruslin kamu ke file, atau pulihkan kembali.
 Your version, the source code and licenses.	Versimu, kode sumber, dan lisensi.
 Open settings with a long press on your profile's menu	Buka pengaturan dengan menekan lama menu profilmu
-A long press on the menu button, the three lines at the top right of your own profile, opens Buwin. A tap still opens Instagram's menu, and other profiles stay the same.	Menekan lama tombol menu, tiga garis di kanan atas profilmu sendiri, membuka Buwin. Mengetuknya tetap membuka menu Instagram, dan profil lain tetap sama.
+A long press on the menu button, the three lines at the top right of your own profile, opens Ruslin. A tap still opens Instagram's menu, and other profiles stay the same.	Menekan lama tombol menu, tiga garis di kanan atas profilmu sendiri, membuka Ruslin. Mengetuknya tetap membuka menu Instagram, dan profil lain tetap sama.
 Hide the top bar on the Reels tab	Sembunyikan bilah atas di tab Reels
 Takes away the row at the top of the Reels tab, with the Reels title, the camera button and anything else Instagram puts there. Reels you open from a profile, a post or a chat keep theirs. The camera still opens from Home.	Menghapus baris di bagian atas tab Reels, berisi judul Reels, tombol kamera, dan apa pun yang ditaruh Instagram di sana. Reels yang kamu buka dari profil, postingan, atau chat tetap memilikinya. Kamera tetap bisa dibuka dari Beranda.
 Hide the top bar on other reels	Sembunyikan bilah atas di reels lain
@@ -1252,10 +1252,10 @@ Hide the pause icon on reels	Sembunyikan ikon jeda di reel
 A paused reel shows just its frame, without the big pause icon and the sound button over it. Tap the reel to play it again.	Reel yang dijeda hanya menampilkan gambarnya, tanpa ikon jeda besar dan tombol suara di atasnya. Ketuk reel untuk memutarnya lagi.
 Keep clear mode on	Tetap aktifkan mode bersih
 Turn on Instagram's clear mode on a reel and the next reels open in it too. Leave clear mode yourself and the next reels show their buttons again.	Aktifkan mode bersih Instagram di sebuah reel dan reels berikutnya juga terbuka dalam mode itu. Keluar sendiri dari mode bersih dan reels berikutnya menampilkan tombolnya lagi.
-# context: Reels settings: a switch under Keep clear mode on (#138). Clear mode is the name used for Instagram's own mode that hides a reel's buttons; Allow screenshots is Buwin's switch of that name
+# context: Reels settings: a switch under Keep clear mode on (#138). Clear mode is the name used for Instagram's own mode that hides a reel's buttons; Allow screenshots is Ruslin's switch of that name
 Start every reel in clear mode	Mulai setiap reel dalam mode bersih
 Reels open in clear mode from the first one, with no tap. Leave it yourself and the next reels show their buttons again. Instagram blocks screenshots in clear mode unless Allow screenshots is on.	Reels terbuka dalam mode bersih sejak yang pertama, tanpa ketukan. Keluar sendiri dan reels berikutnya menampilkan tombolnya lagi. Instagram memblokir tangkapan layar dalam mode bersih kecuali Izinkan tangkapan layar aktif.
-# context: Reels settings: a switch under Start every reel in clear mode (#480). It stops the short vibration Instagram plays when a reel opens in clear mode; Keep clear mode on is Buwin's switch of that name, so use the same words as that row
+# context: Reels settings: a switch under Start every reel in clear mode (#480). It stops the short vibration Instagram plays when a reel opens in clear mode; Keep clear mode on is Ruslin's switch of that name, so use the same words as that row
 Don't vibrate in clear mode	Jangan bergetar dalam mode bersih
 Stops the short buzz Instagram plays when a reel opens in clear mode. With Keep clear mode on, that's every swipe.	Menghentikan getaran singkat yang diputar Instagram saat reel terbuka dalam mode bersih. Dengan Tetap aktifkan mode bersih, itu terjadi setiap kali menggeser.
 # context: Reels settings: a switch under Don't vibrate in clear mode (#480). It keeps the seek bar on screen in clear mode; seek bar and clear mode use the same words as Keep a seek bar and Keep clear mode on
@@ -1263,14 +1263,14 @@ Always show seek bar in clear mode	Selalu tampilkan bilah putar di mode bersih
 Keeps the seek bar on a reel in clear mode, and you can still drag it, while the other buttons stay hidden. Short reels get a bar too, in clear mode or not.	Bilah putar tetap ada di reel dalam mode bersih, dan masih bisa kamu geser, sementara tombol lain tetap tersembunyi. Reel pendek juga mendapat bilah, dalam mode bersih atau tidak.
 Unlock with	Buka kunci dengan
 Phone lock	Kunci ponsel
-Buwin PIN	PIN Buwin
+Ruslin PIN	PIN Ruslin
 A PIN you set here unlocks your messages, in place of your screen lock. It can't be recovered, only cleared by clearing Instagram's storage.	PIN yang kamu atur di sini membuka kunci pesanmu, menggantikan kunci layar. PIN tidak bisa dipulihkan, hanya bisa dihapus dengan menghapus penyimpanan Instagram.
 Your fingerprint, face or screen lock unlocks your messages.	Sidik jari, wajah, atau kunci layar ponselmu membuka kunci pesanmu.
 Fingerprint or face only	Hanya sidik jari atau wajah
 Only your fingerprint or face unlocks your messages. If the phone has none set up, your screen lock does.	Hanya sidik jari atau wajahmu yang membuka kunci pesanmu. Jika ponsel belum menyiapkan keduanya, kunci layarmu yang membukanya.
 Add a fingerprint or face in your phone's settings first.	Tambahkan sidik jari atau wajah di pengaturan ponselmu dulu.
 This phone has no fingerprint or face unlock to use.	Ponsel ini tidak punya buka kunci sidik jari atau wajah yang bisa dipakai.
-Your phone won't let Buwin use your fingerprint or face right now. Check its fingerprint and face settings.	Ponselmu belum mengizinkan Buwin memakai sidik jari atau wajahmu sekarang. Periksa pengaturan sidik jari dan wajahnya.
+Your phone won't let Ruslin use your fingerprint or face right now. Check its fingerprint and face settings.	Ponselmu belum mengizinkan Ruslin memakai sidik jari atau wajahmu sekarang. Periksa pengaturan sidik jari dan wajahnya.
 Set or change the 4 to 8 digit PIN. It stays on this phone and isn't in a backup.	Atur atau ubah PIN 4 sampai 8 angka. PIN tetap di ponsel ini dan tidak ikut dalam cadangan.
 PIN saved.	PIN disimpan.
 PIN	PIN
@@ -1284,7 +1284,7 @@ Set a PIN	Atur PIN
 Use 4 to 8 digits.	Pakai 4 sampai 8 angka.
 The PINs don't match.	PIN tidak sama.
 Couldn't save the PIN.	PIN tidak bisa disimpan.
-The PIN can't be recovered. To remove it, clear Instagram's storage in Android's app settings. That signs you out and resets Buwin's settings. A saved settings backup brings the rest back, but not the PIN.	PIN tidak bisa dipulihkan. Untuk menghapusnya, hapus penyimpanan Instagram di pengaturan aplikasi Android. Kamu akan keluar dari akun dan pengaturan Buwin kembali ke awal. Cadangan pengaturan yang tersimpan mengembalikan sisanya, tapi tidak dengan PIN.
+The PIN can't be recovered. To remove it, clear Instagram's storage in Android's app settings. That signs you out and resets Ruslin's settings. A saved settings backup brings the rest back, but not the PIN.	PIN tidak bisa dipulihkan. Untuk menghapusnya, hapus penyimpanan Instagram di pengaturan aplikasi Android. Kamu akan keluar dari akun dan pengaturan Ruslin kembali ke awal. Cadangan pengaturan yang tersimpan mengembalikan sisanya, tapi tidak dengan PIN.
 Open app info	Buka info aplikasi
 Hide 'Are you interested?' bubbles	Sembunyikan pertanyaan 'Apakah kamu tertarik'
 Hides the bubble under a post that asks 'Are you interested in this post?' with Not interested and Interested buttons. Nothing is answered for you.	Menyembunyikan gelembung di bawah postingan yang bertanya 'Apakah kamu tertarik dengan postingan ini?' dengan tombol Tidak tertarik dan Tertarik. Tidak ada yang dijawab untukmu.
@@ -1316,10 +1316,10 @@ Peek at the next carousel page	Intip halaman carousel berikutnya
 A carousel post's page sits a little in from the edges, with the start of the next page showing at the right.	Halaman postingan carousel sedikit menjorok dari tepi, dengan awal halaman berikutnya terlihat di kanan.
 Large	Besar
 Small	Kecil
-# context: a toast shown once when safe mode has paused Buwin on its own after crashes at start
-Instagram kept crashing, so Buwin paused itself.	Instagram terus mogok, jadi Buwin menjeda dirinya.
-# context: the second toast after safe mode paused Buwin, saying where to turn it back on
-Turn it back on in Buwin settings.	Aktifkan lagi di Pengaturan Buwin.
+# context: a toast shown once when safe mode has paused Ruslin on its own after crashes at start
+Instagram kept crashing, so Ruslin paused itself.	Instagram terus mogok, jadi Ruslin menjeda dirinya.
+# context: the second toast after safe mode paused Ruslin, saying where to turn it back on
+Turn it back on in Ruslin settings.	Aktifkan lagi di Pengaturan Ruslin.
 # context: a toast when a save couldn't reach Instagram's servers or the connection dropped
 Download failed. Check your connection and try again.	Unduhan gagal. Periksa koneksi lalu coba lagi.
 # context: a toast when a save arrived incomplete or couldn't be written to the phone
@@ -1336,7 +1336,7 @@ Forgets everything Skip what's already saved remembers, for all your accounts. Y
 Download history cleared.	Riwayat unduhan dihapus.
 Couldn't clear the download history. Try again.	Tidak bisa menghapus riwayat unduhan. Coba lagi.
 Loading the picture...	Memuat gambar...
-# context: the settings row right above Support Buwin that opens a new bug report on GitHub
+# context: the settings row right above Support Ruslin that opens a new bug report on GitHub
 Report a problem	Laporkan masalah
 Opens a GitHub report with your versions and settings filled in. Add what happened.	Membuka laporan GitHub yang sudah berisi versi dan pengaturanmu. Tambahkan apa yang terjadi.
 Hide the reply bar on reels from chats	Sembunyikan bilah balasan di reel dari chat
@@ -1454,18 +1454,18 @@ Ghost mode needs at least one switch to turn.	Mode hantu perlu setidaknya satu s
 # context: Ghost mode: turning it on or off with a long press on a tab (#255). %1$s is a tab's name
 Turn Ghost mode on or off with a tab long press	Nyalakan atau matikan Mode hantu dengan menekan lama tab
 Tab long presses keep Instagram's own action. Choose one to turn Ghost mode on or off instead.	Menekan lama tab tetap menjalankan tindakan Instagram. Pilih satu tab untuk menyalakan atau mematikan Mode hantu sebagai gantinya.
-Long press %1$s to turn Ghost mode on or off instead of that tab's usual action, and a toast says which way it went. Normal taps and other tabs stay the same. If the same tab opens Buwin or picks the playback quality, that comes first.	Tekan lama %1$s untuk menyalakan atau mematikan Mode hantu menggantikan tindakan biasa tab itu, dan pesan singkat memberi tahu hasilnya. Ketukan biasa dan tab lain tetap sama. Jika tab yang sama membuka Buwin atau memilih kualitas pemutaran, itu yang didahulukan.
-# context: Profiles: opening Your saved profiles with a long press on a tab (#629). %1$s is a tab's name; Saved profiles is Buwin's switch of that name
+Long press %1$s to turn Ghost mode on or off instead of that tab's usual action, and a toast says which way it went. Normal taps and other tabs stay the same. If the same tab opens Ruslin or picks the playback quality, that comes first.	Tekan lama %1$s untuk menyalakan atau mematikan Mode hantu menggantikan tindakan biasa tab itu, dan pesan singkat memberi tahu hasilnya. Ketukan biasa dan tab lain tetap sama. Jika tab yang sama membuka Ruslin atau memilih kualitas pemutaran, itu yang didahulukan.
+# context: Profiles: opening Your saved profiles with a long press on a tab (#629). %1$s is a tab's name; Saved profiles is Ruslin's switch of that name
 Open Saved profiles with a tab long press	Buka Profil tersimpan dengan menekan lama tab
 Tab long presses keep Instagram's own action. Choose one to open Saved profiles instead.	Menekan lama tab tetap menjalankan tindakan Instagram. Pilih satu tab untuk membuka Profil tersimpan sebagai gantinya.
-Long press %1$s to open Your saved profiles instead of that tab's usual action. Normal taps and other tabs stay the same. Needs Saved profiles on. If the same tab opens Buwin, picks the playback quality or turns Ghost mode, that comes first.	Tekan lama %1$s untuk membuka Profil tersimpanmu menggantikan tindakan biasa tab itu. Ketukan biasa dan tab lain tetap sama. Perlu Profil tersimpan dinyalakan. Jika tab yang sama membuka Buwin, memilih kualitas pemutaran, atau mengubah Mode hantu, itu yang didahulukan.
+Long press %1$s to open Your saved profiles instead of that tab's usual action. Normal taps and other tabs stay the same. Needs Saved profiles on. If the same tab opens Ruslin, picks the playback quality or turns Ghost mode, that comes first.	Tekan lama %1$s untuk membuka Profil tersimpanmu menggantikan tindakan biasa tab itu. Ketukan biasa dan tab lain tetap sama. Perlu Profil tersimpan dinyalakan. Jika tab yang sama membuka Ruslin, memilih kualitas pemutaran, atau mengubah Mode hantu, itu yang didahulukan.
 # context: Feed > switch and its summary under Start Home on Following; Favorites is Instagram's Home feed choice of that name, Search and Messages are Instagram's tabs (#643)
 Keep the tab bar on Favorites	Tetap tampilkan bilah tab di Favorit
 Instagram hides the tab bar when Favorites opens from the top of Home. This keeps it, so Search and Messages stay a tap away.	Instagram menyembunyikan bilah tab saat Favorit dibuka dari bagian atas Beranda. Ini membuatnya tetap ada, jadi Cari dan Pesan tetap sekali ketuk.
-# context: Feed: opening Instagram's Favorites feed with a long press on a tab (#643). %1$s is a tab's name; Saved profiles is Buwin's switch of that name
+# context: Feed: opening Instagram's Favorites feed with a long press on a tab (#643). %1$s is a tab's name; Saved profiles is Ruslin's switch of that name
 Open Favorites with a tab long press	Buka Favorit dengan menekan lama tab
 Tab long presses keep Instagram's own action. Choose one to open Favorites instead.	Menekan lama tab tetap menjalankan tindakan Instagram. Pilih satu tab untuk membuka Favorit sebagai gantinya.
-Long press %1$s to open Favorites instead of that tab's usual action. Normal taps and other tabs stay the same. If the same tab opens Buwin, picks the playback quality, turns Ghost mode or opens Saved profiles, that comes first.	Tekan lama %1$s untuk membuka Favorit menggantikan tindakan biasa tab itu. Ketukan biasa dan tab lain tetap sama. Jika tab yang sama membuka Buwin, memilih kualitas pemutaran, mengubah Mode hantu, atau membuka Profil tersimpan, itu yang didahulukan.
+Long press %1$s to open Favorites instead of that tab's usual action. Normal taps and other tabs stay the same. If the same tab opens Ruslin, picks the playback quality, turns Ghost mode or opens Saved profiles, that comes first.	Tekan lama %1$s untuk membuka Favorit menggantikan tindakan biasa tab itu. Ketukan biasa dan tab lain tetap sama. Jika tab yang sama membuka Ruslin, memilih kualitas pemutaran, mengubah Mode hantu, atau membuka Profil tersimpan, itu yang didahulukan.
 Buttons on the share sheet	Tombol di lembar bagikan
 Every button under the people on the share sheet shows. Untick the ones you don't use.	Semua tombol di bawah daftar orang pada lembar bagikan ditampilkan. Hapus centang yang tidak kamu pakai.
 Left off the share sheet: %1$s.	Disembunyikan dari lembar bagikan: %1$s.
@@ -1573,7 +1573,7 @@ Every row of Instagram's Settings and activity shows. Untick the ones you don't 
 %1$d rows are left off Instagram's Settings and activity.	%1$d baris dihapus dari Pengaturan dan aktivitas Instagram.
 Open Settings and activity in Instagram once, then come back here. Its rows show up in this list to untick.	Buka Pengaturan dan aktivitas di Instagram sekali, lalu kembali ke sini. Barisnya akan muncul di daftar ini untuk dihapus centangnya.
 Date in backup file names	Tanggal pada nama file cadangan
-Add the current date and time when exporting settings. Off keeps Buwin-settings.json.	Tambahkan tanggal dan waktu saat ini saat mengekspor pengaturan. Jika mati, nama tetap Buwin-settings.json.
+Add the current date and time when exporting settings. Off keeps Ruslin-settings.json.	Tambahkan tanggal dan waktu saat ini saat mengekspor pengaturan. Jika mati, nama tetap Ruslin-settings.json.
 %1$s is the post's shortcode. Stories and unknown posts leave it out. Using it also names photos.	%1$s adalah kode singkat postingan. Cerita dan postingan yang tidak diketahui mengosongkannya. Jika dipakai, templat ini juga menamai foto.
 Videos and photos use %1$s. Unknown codes are left out.	Video dan foto memakai %1$s. Kode yang tidak diketahui dihilangkan.
 Tab bar layout	Tata letak bilah tab
@@ -1586,11 +1586,11 @@ Instagram picks the tab bar for your account, and it can switch between the two 
 Group or mute Instagram's notifications, and take suggestions off the Notifications page.	Kelompokkan atau bisukan notifikasi Instagram, dan hapus saran dari halaman Notifikasi.
 Take suggestions and Featured off the Notifications page.	Hapus saran dan Unggulan dari halaman Notifikasi.
 Version warnings	Peringatan versi
-Pause Buwin, lock these settings, or make a report when something breaks.	Jeda Buwin, kunci pengaturan ini, atau buat laporan saat ada yang rusak.
+Pause Ruslin, lock these settings, or make a report when something breaks.	Jeda Ruslin, kunci pengaturan ini, atau buat laporan saat ada yang rusak.
 Choose a folder	Pilih folder
 Saves go to Movies and Pictures. Pick any folder instead, a hidden one too, and every photo and video goes there.	Simpanan masuk ke Movies dan Pictures. Pilih folder mana saja sebagai gantinya, termasuk folder tersembunyi, dan setiap foto serta video akan masuk ke sana.
 Photos and videos go to %1$s. Tap to pick another folder.	Foto dan video masuk ke %1$s. Ketuk untuk memilih folder lain.
-Buwin can't reach %1$s anymore, so saves go to Movies and Pictures. Pick the folder again.	Buwin tidak bisa lagi menjangkau %1$s, jadi simpanan masuk ke Movies dan Pictures. Pilih foldernya lagi.
+Ruslin can't reach %1$s anymore, so saves go to Movies and Pictures. Pick the folder again.	Ruslin tidak bisa lagi menjangkau %1$s, jadi simpanan masuk ke Movies dan Pictures. Pilih foldernya lagi.
 Use Movies and Pictures	Gunakan Movies dan Pictures
 Stop using the folder you picked. Saves go back to Movies and Pictures.	Berhenti memakai folder yang kamu pilih. Simpanan kembali masuk ke Movies dan Pictures.
 Couldn't use that folder. Saves go where they did.	Folder tidak bisa dipakai. Lokasi simpan tidak berubah.
@@ -1620,7 +1620,7 @@ Stops the notification types you tick, even ones Instagram's own notification se
 Instagram hasn't set up its notification types on this phone yet. Open Instagram once, then come back here.	Instagram belum menyiapkan jenis notifikasinya di ponsel ini. Buka Instagram sekali, lalu kembali ke sini.
 Unmute all	Batal bisukan semua
 Settings button on Home's header	Tombol Pengaturan di header Beranda
-Adds a gear at the top of Home that opens Buwin settings. Restart Instagram to see the change.	Menambahkan roda gigi di bagian atas Beranda yang membuka pengaturan Buwin. Mulai ulang Instagram untuk melihat perubahannya.
+Adds a gear at the top of Home that opens Ruslin settings. Restart Instagram to see the change.	Menambahkan roda gigi di bagian atas Beranda yang membuka pengaturan Ruslin. Mulai ulang Instagram untuk melihat perubahannya.
 Download button on stories	Tombol Unduh di cerita
 Puts a Download button at the top of a story, beside the three dots. One tap saves the photo or video in front, the same as Download in the menu.	Menaruh tombol Unduh di bagian atas cerita, di samping tiga titik. Satu ketukan menyimpan foto atau video yang sedang tampil, sama seperti Unduh di menu.
 Start reels muted	Mulai reel tanpa suara
@@ -1748,7 +1748,7 @@ Stop videos looping	Jangan ulangi video
 Feed videos and reels stop at their last frame instead of playing again. Reels still loop while auto scroll is on, so it can move on.	Video di feed dan reel berhenti di bingkai terakhirnya, tidak diputar lagi. Reel tetap diulang selama gulir otomatis aktif, agar bisa lanjut ke berikutnya.
 Not used while you've picked a folder. Saves go there.	Tidak dipakai selama kamu sudah memilih folder. Semua disimpan di sana.
 All	Semua
-# context: names of the groups the settings categories fall into, shown over each group on the list of categories and on the chips above it next to All (#642): privacy, what the app shows, media and storage, how the app looks, and App for Buwin's own updates, backup, pause and about
+# context: names of the groups the settings categories fall into, shown over each group on the list of categories and on the chips above it next to All (#642): privacy, what the app shows, media and storage, how the app looks, and App for Ruslin's own updates, backup, pause and about
 Privacy	Privasi
 Content	Konten
 Media and storage	Media dan penyimpanan
@@ -1761,10 +1761,10 @@ Tap to see all %1$d, by kind or by search.	Ketuk untuk melihat semua %1$d, per j
 Instagram gradient on dark	Gradien Instagram di atas gelap
 Retro Instagram	Instagram retro
 Menu button on Home's header	Tombol menu di header Beranda
-Adds a menu button at the top of Home with your viewing history, Ghost mode and Buwin settings. Restart Instagram to see the change.	Menambahkan tombol menu di bagian atas Beranda dengan riwayat tontonan, mode hantu, dan pengaturan Buwin. Mulai ulang Instagram untuk melihat perubahannya.
+Adds a menu button at the top of Home with your viewing history, Ghost mode and Ruslin settings. Restart Instagram to see the change.	Menambahkan tombol menu di bagian atas Beranda dengan riwayat tontonan, mode hantu, dan pengaturan Ruslin. Mulai ulang Instagram untuk melihat perubahannya.
 History button on Home's header	Tombol riwayat di header Beranda
 Adds a clock at the top of Home that opens your viewing history in one tap. Restart Instagram to see the change.	Menambahkan jam di bagian atas Beranda yang membuka riwayat tontonan dengan satu ketukan. Mulai ulang Instagram untuk melihat perubahannya.
-Buwin menu	Menu Buwin
+Ruslin menu	Menu Ruslin
 Seek bar button on feed videos	Tombol bilah geser di video feed
 Adds a small button at the bottom left of a feed video that shows or hides its seek bar. It works with Seek bar on feed videos on or off.	Menambahkan tombol kecil di kiri bawah video feed yang menampilkan atau menyembunyikan bilah gesernya. Berfungsi saat Bilah geser di video feed aktif maupun mati.
 Seek bar	Bilah geser
@@ -1819,7 +1819,7 @@ Remove from Stories priority	Hapus dari Prioritas cerita
 Added to Stories priority	Ditambahkan ke Prioritas cerita
 Removed from Stories priority	Dihapus dari Prioritas cerita
 Stories priority didn't change	Prioritas cerita tidak berubah
-# context: last sentence of the Stories priority summary in Buwin settings > Stories; names the menu row Add to Stories priority (#641)
+# context: last sentence of the Stories priority summary in Ruslin settings > Stories; names the menu row Add to Stories priority (#641)
 To add someone, tap Add to Stories priority in their story's menu.	Untuk menambahkan seseorang, ketuk Tambahkan ke Prioritas cerita di menu ceritanya.
 # context: Stories switch Stories priority, its summary, the Priority accounts row, its dialog message and the row's summaries (none, one account, several accounts) (#451)
 Stories priority	Prioritas cerita
@@ -1861,10 +1861,10 @@ That isn't a picture.	Itu bukan gambar.
 That picture is over %1$d MB.	Gambar itu lebih dari %1$d MB.
 Couldn't save the picture.	Gambar tidak bisa disimpan.
 Open a chat, tap the clock button next to the call buttons at the top, or long press the chat's name, and pick Jump to the first message or Jump to a date. The chat loads its older messages on its own, with a count and a Cancel button.	Buka obrolan, ketuk tombol jam di samping tombol panggilan di bagian atas, atau tekan lama nama obrolan, lalu pilih Lompat ke pesan pertama atau Lompat ke tanggal. Obrolan memuat pesan lamanya sendiri, dengan hitungan dan tombol Batal.
-Open a chat, tap the clock button next to the call buttons at the top, or long press the chat's name, and pick Export chat. The whole chat is saved as a text file in Downloads, Buwin folder, one line per message.	Buka obrolan, ketuk tombol jam di samping tombol panggilan di bagian atas, atau tekan lama nama obrolan, lalu pilih Ekspor obrolan. Seluruh obrolan disimpan sebagai berkas teks di Download, folder Buwin, satu baris per pesan.
+Open a chat, tap the clock button next to the call buttons at the top, or long press the chat's name, and pick Export chat. The whole chat is saved as a text file in Downloads, Ruslin folder, one line per message.	Buka obrolan, ketuk tombol jam di samping tombol panggilan di bagian atas, atau tekan lama nama obrolan, lalu pilih Ekspor obrolan. Seluruh obrolan disimpan sebagai berkas teks di Download, folder Ruslin, satu baris per pesan.
 Instagram stopped loading older messages.	Instagram berhenti memuat pesan lama.
 Black settings page	Halaman pengaturan hitam
-Black rows and dialogs, with Buwin's name at the top.	Baris dan dialog hitam, dengan nama Buwin di atas.
+Black rows and dialogs, with Ruslin's name at the top.	Baris dan dialog hitam, dengan nama Ruslin di atas.
 Mark as read	Tandai sudah dibaca
 Nothing to mark as read	Tidak ada yang perlu ditandai
 Mark as read button in chats	Tombol Tandai sudah dibaca di chat
@@ -1872,7 +1872,7 @@ A check mark shows at the top of a chat while it hasn't told the other person yo
 # context: a switch on the Messages page and the eye it adds to a chat's header (#13). "Seen" is Instagram's own read receipt label in a chat. A tap on the eye opens a menu with the three rows after the summary; the toasts and the eye's spoken label say what the chat does now.
 Choose Seen in each chat	Pilih Dilihat di tiap chat
 An eye at the top of each chat holds or sends Seen in that chat alone, whatever Read messages without the seen receipt says. Changing it doesn't send anything by itself.	Ikon mata di bagian atas setiap chat menahan atau mengirim Dilihat hanya di chat itu, apa pun pengaturan Baca pesan tanpa tanda dilihat. Mengubahnya tidak mengirim apa pun dengan sendirinya.
-Use the Buwin setting	Gunakan pengaturan Buwin
+Use the Ruslin setting	Gunakan pengaturan Ruslin
 Hold Seen in this chat	Tahan Dilihat di chat ini
 Send Seen in this chat	Kirim Dilihat di chat ini
 Seen held in this chat	Dilihat ditahan di chat ini
@@ -1967,12 +1967,12 @@ Attachment	Lampiran
 Send	Kirim
 Dim stories too	Redupkan cerita juga
 Burn-in guard also fades the top and bottom of a story while you watch without touching, the eye button too. Any tap brings them back.	Pelindung burn-in juga meredupkan bagian atas dan bawah cerita saat Anda menonton tanpa menyentuh, termasuk tombol mata. Ketukan apa pun mengembalikannya.
-# context: Reels settings: a switch for a speed icon beside each reel that opens a list of speeds, after Copy text button on reels (#480). Keep the reel speed is Buwin's switch of that name
+# context: Reels settings: a switch for a speed icon beside each reel that opens a list of speeds, after Copy text button on reels (#480). Keep the reel speed is Ruslin's switch of that name
 Speed button on reels	Tombol kecepatan di reel
 Puts a speed icon beside a reel. Tap it to pick a speed from 0.5x to 3x. With Keep the reel speed on, the next reels play at it too.	Menaruh ikon kecepatan di samping reel. Ketuk untuk memilih kecepatan dari 0,5x hingga 3x. Jika Pertahankan kecepatan reel aktif, reel berikutnya juga diputar dengan kecepatan itu.
 Speed in the reel menu	Kecepatan di menu reel
 Adds Playback speed to the menu a reel's three dots open. Pick a speed there from 0.5x to 3x. With Keep the reel speed on, the next reels play at it too.	Menambahkan Kecepatan pemutaran ke menu yang dibuka tiga titik reel. Pilih kecepatan di sana dari 0,5x hingga 3x. Jika Pertahankan kecepatan reel aktif, reel berikutnya juga diputar dengan kecepatan itu.
-# context: Reels settings: a switch for an icon beside each reel that does what Instagram's own Full screen row in the reel's menu does (#480). Full screen is Instagram's term for it (bundled 453 string packs: Vollbild, pantalla completa, layar penuh, schermo intero, 전체 화면, tela cheia, tam ekran, toàn màn hình, 全螢幕); Start every reel in clear mode is Buwin's switch of that name
+# context: Reels settings: a switch for an icon beside each reel that does what Instagram's own Full screen row in the reel's menu does (#480). Full screen is Instagram's term for it (bundled 453 string packs: Vollbild, pantalla completa, layar penuh, schermo intero, 전체 화면, tela cheia, tam ekran, toàn màn hình, 全螢幕); Start every reel in clear mode is Ruslin's switch of that name
 Full screen button on reels	Tombol layar penuh di reel
 Puts a Full screen icon beside a reel, so one tap does what Full screen in its menu does. Start every reel in clear mode opens every reel that way.	Menaruh ikon Layar penuh di samping reel, jadi satu ketukan sama dengan Layar penuh di menunya. Mulai setiap reel dalam mode bersih membuka setiap reel seperti itu.
 # context: TalkBack label of the speed icon beside a reel (#480)
@@ -2055,7 +2055,7 @@ Custom	Kustom
 # context: a row under Accent color where a color is typed as hex
 Custom color	Warna kustom
 # context: the Custom color dialog's message
-A color as six hex digits, like #4A6B82. Buwin makes it darker or lighter where text needs it. Restart Instagram to see it.	Warna dalam enam digit heksa, seperti #4A6B82. Buwin membuatnya lebih gelap atau terang jika teks membutuhkannya. Mulai ulang Instagram untuk melihatnya.
+A color as six hex digits, like #4A6B82. Ruslin makes it darker or lighter where text needs it. Restart Instagram to see it.	Warna dalam enam digit heksa, seperti #4A6B82. Ruslin membuatnya lebih gelap atau terang jika teks membutuhkannya. Mulai ulang Instagram untuk melihatnya.
 # context: the Custom color row's summary when nothing is typed yet
 None yet. Custom stays Instagram's blue until you type one.	Belum ada. Kustom tetap biru Instagram sampai kamu mengetik warna.
 # context: shown under the Custom color field when what's typed isn't a color
@@ -2158,7 +2158,7 @@ Stop looping this video	Berhenti mengulangi video ini
 Looping this video	Video ini diulang
 This video plays once	Video ini tidak diulang
 Loop didn't change	Pengulangan tidak berubah
-# context: second sentence of the Stop videos looping summary in Buwin settings > Playback; names the menu row Loop this video (#610)
+# context: second sentence of the Stop videos looping summary in Ruslin settings > Playback; names the menu row Loop this video (#610)
 To loop one video anyway, tap Loop this video in its menu.	Untuk tetap mengulang satu video, ketuk Ulangi video ini di menunya.
 # context: row in a story's three-dot menu while Loop a story is off; makes only the story on screen play again from the start when it ends (#610)
 Loop this story	Ulangi cerita ini
@@ -2166,17 +2166,17 @@ Stop looping this story	Berhenti mengulangi cerita ini
 # context: toasts after tapping Loop this story or Stop looping this story (#610)
 Looping this story	Cerita ini diulang
 This story plays once	Cerita ini tidak diulang
-# context: last sentence of the Loop a story summary in Buwin settings > Stories; names the menu row Loop this story (#610)
+# context: last sentence of the Loop a story summary in Ruslin settings > Stories; names the menu row Loop this story (#610)
 To loop one story, tap Loop this story in its menu.	Untuk mengulang satu cerita, ketuk Ulangi cerita ini di menunya.
-# context: switch in Buwin settings > Feed; removes posts whose author is a business or creator (professional) Instagram account from Home (#579)
+# context: switch in Ruslin settings > Feed; removes posts whose author is a business or creator (professional) Instagram account from Home (#579)
 Hide posts from business and creator accounts	Sembunyikan postingan dari akun bisnis dan kreator
 Removes posts by business and creator accounts from Home and Following, friends who use one included. Pull down on Home to refresh after changing it.	Menghapus postingan dari akun bisnis dan kreator dari Beranda dan Mengikuti, termasuk teman yang memakainya. Tarik Beranda ke bawah untuk menyegarkan setelah mengubahnya.
 # context: added after the summary of Hide posts from business and creator accounts; Favorites is the feed of accounts you picked at the top of Home (#579)
 Favorites still shows them.	Favorit tetap menampilkannya.
-# context: switch in Buwin settings > Profiles; keeps the username, bio and profile picture of each profile opened, on the phone, and says when one changed (#611)
+# context: switch in Ruslin settings > Profiles; keeps the username, bio and profile picture of each profile opened, on the phone, and says when one changed (#611)
 Keep profile history	Simpan riwayat profil
 Remembers the username, bio and profile picture of each profile you open, on this phone only, and tells you when one changed since your last visit. Pictures are copied from Instagram's image servers. Turn it off and it stops at once.	Mengingat nama pengguna, bio, dan foto profil setiap profil yang kamu buka, hanya di ponsel ini, dan memberi tahu saat ada yang berubah sejak kunjungan terakhirmu. Foto disalin dari server gambar Instagram. Matikan dan pencatatan langsung berhenti.
-# context: row and page title in Buwin settings > Profiles listing the old usernames, bios and profile pictures Keep profile history saw replaced (#611)
+# context: row and page title in Ruslin settings > Profiles listing the old usernames, bios and profile pictures Keep profile history saw replaced (#611)
 Profile changes	Perubahan profil
 Nothing here yet. With Keep profile history on, the old usernames, bios and pictures of profiles you open show up here.	Belum ada apa pun. Dengan Simpan riwayat profil aktif, nama pengguna, bio, dan foto lama dari profil yang kamu buka muncul di sini.
 # context: last line of the Profile changes row; %1$d is how many old values are listed (#611)
@@ -2197,10 +2197,10 @@ Clear profile history	Hapus riwayat profil
 Forgets every username, bio and picture on the list, for all your accounts. The switch stays as it is.	Melupakan semua nama pengguna, bio, dan foto di daftar, untuk semua akunmu. Pengaturan sakelar tidak berubah.
 Profile history cleared.	Riwayat profil dihapus.
 Couldn't clear the profile history. Try again.	Riwayat profil tidak bisa dihapus. Coba lagi.
-# context: switch in Buwin settings > Profiles; notes, on this phone, when people in your messages come online and go offline, from the active status Instagram already shows (#590)
+# context: switch in Ruslin settings > Profiles; notes, on this phone, when people in your messages come online and go offline, from the active status Instagram already shows (#590)
 Keep online history	Simpan riwayat online
 Notes when people in your messages come online and go offline, from the active status Instagram already shows, on this phone only. Turn it off and it stops at once.	Mencatat kapan orang di pesanmu online dan offline, dari status aktif yang sudah ditampilkan Instagram, hanya di ponsel ini. Matikan dan pencatatan langsung berhenti.
-# context: row and page title in Buwin settings > Profiles listing when people came online and went offline (#590)
+# context: row and page title in Ruslin settings > Profiles listing when people came online and went offline (#590)
 Online history	Riwayat online
 Nothing here yet. With Keep online history on, the times people in your messages come online and go offline show up here.	Belum ada apa pun. Dengan Simpan riwayat online aktif, waktu orang di pesanmu online dan offline muncul di sini.
 # context: a row on the Online history page; %s is Android's relative time of the change, like 5 minutes ago (#590)
@@ -2250,7 +2250,7 @@ Takes the rest of the banners under the bio off other people's profiles, like ev
 Hide links	Sembunyikan tautan
 # context: Profiles > summary of Hide links (#627)
 Takes the row of links, like a website or a business's links, from under the bio on other people's profiles. Yours keeps it.	Menghapus baris tautan, seperti situs web atau tautan bisnis, dari bawah bio di profil orang lain. Profilmu tetap memilikinya.
-# context: the row Buwin adds to the menu on someone's profile; it puts the account on the Saved profiles list (#629)
+# context: the row Ruslin adds to the menu on someone's profile; it puts the account on the Saved profiles list (#629)
 Save profile	Simpan profil
 # context: toast after Save profile; %s is the account's username (#629)
 Saved @%s	@%s disimpan
@@ -2286,7 +2286,7 @@ Saved profiles is full.	Daftar profil tersimpan sudah penuh.
 Saved profiles	Profil tersimpan
 # context: Profiles > summary of Saved profiles; Favorites and Following are Instagram's own lists of accounts (#629)
 Adds Save profile to the menu on someone's profile, even one you don't follow. The list stays on this phone, apart from Instagram's Favorites and Following.	Menambahkan Simpan profil ke menu di profil orang lain, bahkan akun yang tidak kamu ikuti. Daftarnya tetap di ponsel ini, terpisah dari Favorit dan Mengikuti di Instagram.
-# context: row in Buwin settings > Profiles that opens the page of saved accounts (#629)
+# context: row in Ruslin settings > Profiles that opens the page of saved accounts (#629)
 Your saved profiles	Profil tersimpanmu
 # context: summary of Your saved profiles, and the Saved profiles page's text, when nothing is saved (#629)
 Nothing saved yet. With Saved profiles on, tap Save profile in the menu on someone's profile and it shows up here.	Belum ada yang disimpan. Dengan Profil tersimpan aktif, ketuk Simpan profil di menu pada profil seseorang dan profil itu muncul di sini.
@@ -2294,7 +2294,7 @@ Nothing saved yet. With Saved profiles on, tap Save profile in the menu on someo
 Remove @%s from saved	Hapus @%s dari tersimpan
 # context: sentence an import of a settings file adds to its receipt; %d is how many saved profiles it put on the list (#629)
 Saved profiles added: %d.	Profil tersimpan ditambahkan: %d.
-# context: summary under Export Buwin settings in a build with Saved profiles; the file holds the settings and the saved list, never the Instagram sign-in or any history (#629)
+# context: summary under Export Ruslin settings in a build with Saved profiles; the file holds the settings and the saved list, never the Instagram sign-in or any history (#629)
 Choose a file for your installed patches' settings and saved profiles. Your login and history stay on this device.	Pilih file untuk pengaturan patch yang terpasang dan profil tersimpan. Info masuk dan riwayat tetap di perangkat ini.
 # context: Profiles > title of the switch that asks before a Follow or Follow back button follows someone (#631)
 Ask before a follow	Tanya sebelum mengikuti
@@ -2324,11 +2324,11 @@ Sent requests cleared.	Permintaan terkirim dihapus.
 Couldn't clear the sent requests. Try again.	Permintaan gagal dihapus. Coba lagi.
 # context: Hint at the top of the Sent follow requests page; Instagram's Requested button cancels a request and asks first (#690)
 Tap an account to open its profile, where its follow button cancels the request. Instagram asks before it does.	Ketuk akun untuk membuka profilnya, tempat tombol ikutinya membatalkan permintaan. Instagram bertanya dulu sebelum melakukannya.
-# context: Long-press menu item on the Sent follow requests page; takes the account off Buwin's list only (#690)
+# context: Long-press menu item on the Sent follow requests page; takes the account off Ruslin's list only (#690)
 Remove from the list	Hapus dari daftar
 # context: Toast after Remove from the list; %s is the account's username; two lines of 28 characters at most (#690)
 Removed @%s from the list	@%s dihapus dari daftar
-# context: switch in Buwin settings > Reels; a reel link opened from outside Instagram plays the linked reel first instead of a reel Instagram kept on the phone (#606)
+# context: switch in Ruslin settings > Reels; a reel link opened from outside Instagram plays the linked reel first instead of a reel Instagram kept on the phone (#606)
 Open reel links on that reel	Buka tautan reel di reel itu
 A reel link opens on the reel it points to. Instagram doesn't play another reel it kept on your phone while that one loads.	Tautan reel membuka reel yang dituju. Instagram tidak memutar reel lain yang disimpan di ponselmu selama reel itu dimuat.
 # context: Stories settings: moves the story speed button into a video story's three-dot menu as a Playback speed row (#621)
@@ -2348,7 +2348,7 @@ Below the Send message box	Di bawah kotak Kirim pesan
 The bar sits just above the Send message box at the bottom of a story.	Bilah berada tepat di atas kotak Kirim pesan di bagian bawah cerita.
 # context: Summary of the Below choice of Seek bar position; when there's too little space under the box, the bar stays above it (#636)
 The bar sits in the space under the Send message box. Where there's no room under it, the bar stays above it.	Bilah berada di ruang di bawah kotak Kirim pesan. Jika tidak ada ruang di bawahnya, bilah tetap di atasnya.
-# context: Layout switch right under Buwin launch screen; it fills the screen Android shows while Instagram starts with the accent color. Accent color is that Layout switch's own label, Custom the accent list's choice for a typed color (#528)
+# context: Layout switch right under Ruslin launch screen; it fills the screen Android shows while Instagram starts with the accent color. Accent color is that Layout switch's own label, Custom the accent list's choice for a typed color (#528)
 Launch screen in the accent color	Layar pembuka dengan warna aksen
 Fills that screen with the accent color, or Instagram's blue while Accent color is off. A custom color shows as the closest one in the list. It shows from the next start.	Mengisi layar itu dengan warna aksen, atau biru Instagram selama Warna aksen nonaktif. Warna kustom ditampilkan sebagai warna terdekat di daftar. Muncul mulai dari pembukaan berikutnya.
 Haptic strength	Kekuatan haptik
@@ -2523,7 +2523,7 @@ Matches: %1$d of the %2$d account that loaded. Instagram didn't send the rest.	C
 Matches: %1$d of the %2$d accounts that loaded. Instagram didn't send the rest.	Cocok: %1$d dari %2$d akun yang dimuat. Instagram tidak mengirim sisanya.
 Matches: %1$d of %2$d blocked account	Cocok: %1$d dari %2$d akun yang diblokir
 Matches: %1$d of %2$d blocked accounts	Cocok: %1$d dari %2$d akun yang diblokir
-# context: Profiles settings: switch that makes a long press on the picture at the top of a profile open Buwin's full size viewer with a Save button, in place of Instagram's own enlarged picture (#737)
+# context: Profiles settings: switch that makes a long press on the picture at the top of a profile open Ruslin's full size viewer with a Save button, in place of Instagram's own enlarged picture (#737)
 Long press a profile picture to view it	Tekan lama foto profil untuk melihatnya
 # context: that switch summary (#737)
 Long press the picture at the top of a profile to open the whole square picture at full size, with Save under it, instead of Instagram's own preview. A tap works as before.	Tekan lama foto di bagian atas profil untuk membuka seluruh foto persegi dalam ukuran penuh, dengan Simpan di bawahnya, menggantikan pratinjau Instagram sendiri. Ketukan tetap berfungsi seperti biasa.

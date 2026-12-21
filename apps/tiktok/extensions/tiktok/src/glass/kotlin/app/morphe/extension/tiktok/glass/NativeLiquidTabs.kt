@@ -1,4 +1,4 @@
-/* Native component bridge. Original Kyant/Buwin effects and gesture bodies. */
+/* Native component bridge. Original Kyant/Ruslin effects and gesture bodies. */
 package app.morphe.extension.tiktok.glass
 
 import app.buwin.glass.NativeTabSelection
@@ -123,7 +123,7 @@ internal object NativeLiquidTabs {
             (barRef.get()?.parent as? View)?.requestLayout()
         }
         private var darkPage by mutableStateOf(initialHome)
-        private val backdropNode = RenderNode("BuwinTikTokTabBackdrop")
+        private val backdropNode = RenderNode("RuslinTikTokTabBackdrop")
         private var backdropDirty = true
         private val backdropBounds = Rect()
         private val backdropLocation = IntArray(2)

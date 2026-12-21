@@ -78,7 +78,7 @@ public final class CameraActivity extends Activity {
                 if (Manifest.permission.CAMERA.equals(name)) return true;
             }
         } catch (PackageManager.NameNotFoundException error) {
-            Log.w("Buwin", "Can't read Messenger's permissions", error);
+            Log.w("Ruslin", "Can't read Messenger's permissions", error);
         }
         return false;
     }
@@ -118,7 +118,7 @@ public final class CameraActivity extends Activity {
             handedBack = taken.getName();
             setResult(RESULT_OK, new Intent().setDataAndType(uri, "image/jpeg").addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION));
         } else {
-            if (taken != null && !taken.delete() && taken.exists()) Log.w("Buwin", "Can't remove an empty camera photo");
+            if (taken != null && !taken.delete() && taken.exists()) Log.w("Ruslin", "Can't remove an empty camera photo");
             setResult(RESULT_CANCELED);
         }
         photo = null;
@@ -133,7 +133,7 @@ public final class CameraActivity extends Activity {
     /** Ends with no photo, so the chat stays as it was. */
     private void give(String message) {
         File unused = photo;
-        if (unused != null && !unused.delete() && unused.exists()) Log.w("Buwin", "Can't remove an unused camera photo");
+        if (unused != null && !unused.delete() && unused.exists()) Log.w("Ruslin", "Can't remove an unused camera photo");
         photo = null;
         Toast.makeText(this, new SettingsText(this).get(message), Toast.LENGTH_LONG).show();
         setResult(RESULT_CANCELED);
@@ -144,7 +144,7 @@ public final class CameraActivity extends Activity {
         File[] files = folder.listFiles();
         if (files == null) return;
         for (File file : files) {
-            if (now - file.lastModified() > KEEP_MS && !file.delete() && file.exists()) Log.w("Buwin", "Can't remove an old camera photo");
+            if (now - file.lastModified() > KEEP_MS && !file.delete() && file.exists()) Log.w("Ruslin", "Can't remove an old camera photo");
         }
     }
 }

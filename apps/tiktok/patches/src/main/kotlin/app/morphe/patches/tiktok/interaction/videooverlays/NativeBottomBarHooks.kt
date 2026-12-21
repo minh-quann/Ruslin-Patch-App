@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Buwin contributors
+ * Copyright 2026 Ruslin contributors
  * https://github.com/minh-quann/buwin-tiktok-patches
  */
 package app.morphe.patches.tiktok.interaction.videooverlays

@@ -1781,7 +1781,7 @@ public class Settings extends BaseSettings {
     /**
      * Instants, Instagram's no-edit camera for friends, everywhere Instagram offers it
      * ({@link app.hushgram.extension.instagram.direct.Instants}). Instagram settles what it shows when
-     * it starts, so a change takes a restart. Enabled by default in Buwin.
+     * it starts, so a change takes a restart. Enabled by default in Ruslin.
      */
     public static final BooleanSetting HIDE_INSTANTS =
             new BooleanSetting("hushgram_hide_instants", FALSE, true);
@@ -1844,7 +1844,7 @@ public class Settings extends BaseSettings {
     /**
      * Instagram's tab bar is drawn as a floating, rounded glass pill
      * ({@link app.hushgram.extension.instagram.misc.GlassTabBar}). Instagram builds the bar as it
-     * starts, so a change takes a restart. Enabled by default in Buwin.
+     * starts, so a change takes a restart. Enabled by default in Ruslin.
      */
     public static final BooleanSetting GLASS_TAB_BAR =
             new BooleanSetting("hushgram_glass_tab_bar", TRUE, true);
@@ -3496,7 +3496,7 @@ public class Settings extends BaseSettings {
 
     /**
      * Reels is off the tab bar, and a start or a switch meant for it lands on Home. Instagram builds
-     * its tab list as it starts, so a change takes a restart. Enabled by default in Buwin.
+     * its tab list as it starts, so a change takes a restart. Enabled by default in Ruslin.
      */
     public static final BooleanSetting HIDE_REELS_TAB =
             new BooleanSetting("hushgram_hide_reels_tab", FALSE, true);
@@ -3537,7 +3537,7 @@ public class Settings extends BaseSettings {
     /**
      * Activity (Instagram's notifications screen, the one the heart on Home's header opens) is put on
      * the tab bar, before Profile, when Instagram's tab list leaves it out (#156). Tab order can move
-     * it like any tab. The list is built as Instagram starts, so a change takes a restart. Enabled by default in Buwin.
+     * it like any tab. The list is built as Instagram starts, so a change takes a restart. Enabled by default in Ruslin.
      */
     public static final BooleanSetting SHOW_ACTIVITY_TAB =
             new BooleanSetting("hushgram_show_activity_tab", FALSE, true);

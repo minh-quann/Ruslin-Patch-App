@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Buwin contributors
+ * Copyright 2026 Ruslin contributors
  * https://github.com/SysAdminDoc/Buwin
  */
 package app.morphe.patches.instagram.misc.glass
@@ -55,7 +55,7 @@ val glassTabBarPatch = bytecodePatch(
         "(Android 12 and newer), with a highlight on the tab you're on. Content can optionally run down behind it. " +
         "With the liquid look off, `Shrink the pill as you scroll` makes the pill smaller while you scroll down, " +
         "and `Material look` makes it a solid pill in your phone's colors. " +
-        "Starts off. Turn it on in Buwin settings > Tab bar, then restart Instagram.",
+        "Starts off. Turn it on in Ruslin settings > Tab bar, then restart Instagram.",
 ) {
     category("Interface")
     dependsOn(settingsPatch, instagramExtensionPatch, barHeightsPatch, videoSurfacePatch)

@@ -71,7 +71,7 @@ public final class OriginalPhoto {
         File[] copies = folder == null ? null : folder.listFiles((dir, name) -> name.startsWith("hush-photo") && name.endsWith(".jpg"));
         if (copies == null) return;
         for (File copy : copies) {
-            if (now - copy.lastModified() > KEEP_COPIES_MS && !copy.delete() && copy.exists()) Log.w("Buwin", "Can't remove an old photo copy");
+            if (now - copy.lastModified() > KEEP_COPIES_MS && !copy.delete() && copy.exists()) Log.w("Ruslin", "Can't remove an old photo copy");
         }
     }
     interface InputOpener { FileInputStream open(File file) throws IOException; }
@@ -163,7 +163,7 @@ public final class OriginalPhoto {
             Prepared prepared = prepare(url, maxWidth, maxHeight, extras);
             if (prepared == null) return null;
             try {
-                Log.i("Buwin", "Original photo: " + prepared.describe());
+                Log.i("Ruslin", "Original photo: " + prepared.describe());
                 try (LimitedInput in = new LimitedInput(prepared.copy);
                      ByteArrayOutputStream bytes = new ByteArrayOutputStream((int) Math.min(prepared.copy.length(), MAX_BYTES))) {
                     byte[] buffer = new byte[8192];
@@ -194,7 +194,7 @@ public final class OriginalPhoto {
             prepared = prepare(url, maxWidth, maxHeight, extras);
             if (prepared == null) return false;
             Prepared sent = prepared;
-            Log.i("Buwin", "Original photo: " + sent.describe());
+            Log.i("Ruslin", "Original photo: " + sent.describe());
             completion.execute(() -> report(callback, success, failure, sent));
             return true;
         } catch (IOException | ReflectiveOperationException | RuntimeException | OutOfMemoryError error) {
@@ -224,7 +224,7 @@ public final class OriginalPhoto {
             sent.copy.delete();
             Settings.hookFailedPrivately(KEY, "Original photo couldn't hand over its copy", error);
             try {
-                failure.invoke(callback, width, height, new IOException("Buwin couldn't hand over the original photo"));
+                failure.invoke(callback, width, height, new IOException("Ruslin couldn't hand over the original photo"));
             } catch (ReflectiveOperationException | RuntimeException ignored) {
                 // Messenger's own failure path threw too; the error above is already recorded.
             }
@@ -325,7 +325,7 @@ public final class OriginalPhoto {
             if (bytes > budget) continue;
             // Recorded only when the send really changes, so "Used" on the settings screen means a larger photo.
             if (!Settings.enabled(KEY)) return null;
-            Log.i("Buwin", "Original photo: " + bounds[0] + "x" + bounds[1] + (sample == 1 ? " sent whole" : " sent at 1/" + sample));
+            Log.i("Ruslin", "Original photo: " + bounds[0] + "x" + bounds[1] + (sample == 1 ? " sent whole" : " sent at 1/" + sample));
             return new Decode(side, side, sample);
         }
         return skip("not enough memory for " + bounds[0] + "x" + bounds[1]);
@@ -450,7 +450,7 @@ public final class OriginalPhoto {
 
     /** Says why an HD photo keeps Messenger's transcode; the reason never includes the file's name or contents. */
     static <T> T skip(String reason) {
-        Log.i("Buwin", "Original photo skipped: " + reason);
+        Log.i("Ruslin", "Original photo skipped: " + reason);
         return null;
     }
 

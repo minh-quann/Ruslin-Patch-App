@@ -44,7 +44,7 @@ public final class CameraProvider extends ContentProvider {
 
     @Override public ParcelFileDescriptor openFile(Uri uri, String mode) throws FileNotFoundException {
         File photo = fileFor(getContext(), uri);
-        if (photo == null) throw new FileNotFoundException("Not a Buwin camera photo");
+        if (photo == null) throw new FileNotFoundException("Not a Ruslin camera photo");
         // Only the camera app writes, and only to a file the capture screen already created.
         if (!photo.isFile()) throw new FileNotFoundException("The photo is gone");
         return ParcelFileDescriptor.open(photo, ParcelFileDescriptor.parseMode(mode));

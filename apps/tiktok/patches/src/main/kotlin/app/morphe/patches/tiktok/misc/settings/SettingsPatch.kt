@@ -347,7 +347,7 @@ private fun BytecodePatchContext.settingsIconResourceId(): Int {
 
 @Suppress("unused")
 val settingsPatch = bytecodePatch(
-    name = "Buwin Settings",
+    name = "Ruslin Settings",
     description = "Màn hình cài đặt riêng trong Cài đặt và quyền riêng tư.",
     default = true,
 ) {
@@ -611,7 +611,7 @@ val settingsPatch = bytecodePatch(
         val moveResultIndex = getStringInvokeIndex + 1
         val titleStringRegister = compose.getInstruction<OneRegisterInstruction>(moveResultIndex).registerA
 
-        composeMutable.addInstruction(moveResultIndex + 1, "const-string v$titleStringRegister, \"Buwin\"")
+        composeMutable.addInstruction(moveResultIndex + 1, "const-string v$titleStringRegister, \"Ruslin\"")
 
         OpenDebugCellVmDefaultStateFingerprint.methodOrNull?.let { defaultState ->
             defaultState.implementationOrPatchException("Settings")

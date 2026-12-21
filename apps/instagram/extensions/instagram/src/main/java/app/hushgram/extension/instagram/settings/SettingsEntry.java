@@ -215,7 +215,7 @@ public final class SettingsEntry {
      */
     static void relabelIfStale(Context context) {
         try {
-            if (!L10n.t(context, "Buwin settings").equals(publishedLabel)) publishShortcut(context);
+            if (!L10n.t(context, "Ruslin settings").equals(publishedLabel)) publishShortcut(context);
         } catch (Exception ex) {
             Logger.printException(() -> "Settings entry: could not check the shortcut's label", ex);
         }
@@ -232,7 +232,7 @@ public final class SettingsEntry {
             if (!Utils.settingsReady()) return;
             ShortcutManager manager = app.getSystemService(ShortcutManager.class);
             if (manager == null) return;
-            String longLabel = L10n.t(app, "Buwin settings");
+            String longLabel = L10n.t(app, "Ruslin settings");
             // Set before the attempt, so a shortcut that can't be pushed isn't tried on every screen.
             publishedLabel = longLabel;
             if (!Settings.SETTINGS_SHORTCUT.get()) {
@@ -276,7 +276,7 @@ public final class SettingsEntry {
             final int rank = existing.getRank();
             if (rank == 0) return;
             CharSequence label = existing.getLongLabel();
-            push(manager, shortcut(app, label != null ? label : L10n.t(app, "Buwin settings")));
+            push(manager, shortcut(app, label != null ? label : L10n.t(app, "Ruslin settings")));
             Logger.printInfo(() -> "Settings entry: launcher shortcut moved back in front from rank " + rank);
         } catch (Exception ex) {
             Logger.printException(() -> "Settings entry: could not put the shortcut back in front", ex);
@@ -333,7 +333,7 @@ public final class SettingsEntry {
                 .putExtra(EXTRA_OPEN_SETTINGS, true)
                 .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
         return new ShortcutInfo.Builder(app, SHORTCUT_ID)
-                .setShortLabel("Buwin")
+                .setShortLabel("Ruslin")
                 .setLongLabel(longLabel)
                 .setIcon(Icon.createWithAdaptiveBitmap(shortcutIcon()))
                 .setIntent(intent)
@@ -464,10 +464,10 @@ public final class SettingsEntry {
     static void sayWhyPaused() {
         try {
             if (HushgramPause.reason() != HushgramPause.Reason.CRASH_LOOP || !pauseSaid.compareAndSet(false, true)) return;
-                Utils.showToastLong(L10n.t("Instagram kept crashing, so Buwin paused itself."));
-                Utils.showToastLong(L10n.t("Turn it back on in Buwin settings."));
+                Utils.showToastLong(L10n.t("Instagram kept crashing, so Ruslin paused itself."));
+                Utils.showToastLong(L10n.t("Turn it back on in Ruslin settings."));
         } catch (Throwable failure) {
-            Logger.printException(() -> "Settings entry: could not say why Buwin is paused", failure);
+            Logger.printException(() -> "Settings entry: could not say why Ruslin is paused", failure);
         }
     }
 
@@ -664,7 +664,7 @@ public final class SettingsEntry {
             Logger.printInfo(() -> "Settings opened over " + name);
             return true;
         } catch (Exception ex) {
-            Logger.printException(() -> "Could not open the Buwin settings over " + name, ex);
+            Logger.printException(() -> "Could not open the Ruslin settings over " + name, ex);
             return false;
         }
     }
@@ -833,7 +833,7 @@ public final class SettingsEntry {
         try {
             if (screen == null || !SettingsScreenRow.isMainScreen(arguments)) return screen;
             if (menuRowLeftOut()) {
-                Logger.printInfo(() -> "Settings entry: menu row left out, another way opens Buwin");
+                Logger.printInfo(() -> "Settings entry: menu row left out, another way opens Ruslin");
                 return screen;
             }
             return SettingsScreenRow.above(screen);

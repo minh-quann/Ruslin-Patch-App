@@ -27,7 +27,7 @@ final class LogOut {
             method.setAccessible(true);
             return method;
         } catch (ReflectiveOperationException | LinkageError | SecurityException error) {
-            Log.w("Buwin", "Messenger's log out route doesn't resolve", error);
+            Log.w("Ruslin", "Messenger's log out route doesn't resolve", error);
             return null;
         }
     }
@@ -45,7 +45,7 @@ final class LogOut {
             method.invoke(null, context);
             return true;
         } catch (InvocationTargetException | IllegalAccessException | RuntimeException error) {
-            Log.e("Buwin", "Can't start Messenger's log out", error);
+            Log.e("Ruslin", "Can't start Messenger's log out", error);
             return false;
         }
     }

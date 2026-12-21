@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Buwin contributors
+ * Copyright 2026 Ruslin contributors
  * https://github.com/SysAdminDoc/Buwin
  */
 package app.morphe.patches.instagram.stories.loop
@@ -55,7 +55,7 @@ val loopStoryPatch = bytecodePatch(
     name = "Loop a story",
     description = "Plays a story again from the start when it ends, instead of moving on to the next one. Tap or " +
         "swipe to move on. With it off, Loop this story in a story's menu loops just that one. Starts off. " +
-        "Turn it on in Buwin settings > Stories.",
+        "Turn it on in Ruslin settings > Stories.",
 ) {
     category("Stories")
     dependsOn(settingsPatch, instagramExtensionPatch)

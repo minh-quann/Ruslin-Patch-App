@@ -155,7 +155,7 @@ public final class AutoReply {
             if (seen(thread, id, now) || !answerable(prefs, kept, thread, now)) return;
             if (PENDING.incrementAndGet() > MAX_PENDING) {
                 PENDING.decrementAndGet();
-                android.util.Log.w("Buwin", "auto_reply: too many messages waiting, one was skipped");
+                android.util.Log.w("Ruslin", "auto_reply: too many messages waiting, one was skipped");
                 return;
             }
             long generation = GENERATION.get();
@@ -269,12 +269,12 @@ public final class AutoReply {
                 // Nothing went out: Messenger canceled the token, usually by replacing the notification. Only this
                 // attempt's own reservation is released, and the one retry can answer through the new notification.
                 lastReply.remove(thread, now);
-                android.util.Log.w("Buwin", "auto_reply: the chat's Reply action was canceled before it was sent");
+                android.util.Log.w("Ruslin", "auto_reply: the chat's Reply action was canceled before it was sent");
                 return Outcome.NO_NOTIFICATION;
             }
             if (!sent) {
                 lastReply.remove(thread, now);
-                android.util.Log.w("Buwin", "auto_reply: the chat's notification has no Reply action");
+                android.util.Log.w("Ruslin", "auto_reply: the chat's notification has no Reply action");
                 return Outcome.SKIPPED;
             }
             Settings.enabled(KEY);
@@ -301,7 +301,7 @@ public final class AutoReply {
             java.util.function.BooleanSupplier wanted = () -> generation == GENERATION.get() && Settings.wouldUse(KEY);
             if (!wanted.getAsBoolean()) return;
             String why = AutoReplyPicture.send(context, thread, picture, wanted);
-            if (why != null) android.util.Log.w("Buwin", "auto_reply: sent the text without the picture, " + why);
+            if (why != null) android.util.Log.w("Ruslin", "auto_reply: sent the text without the picture, " + why);
         } catch (Throwable failure) {
             Settings.hookFailedPrivately(KEY, "Can't send the auto reply picture", failure);
         }

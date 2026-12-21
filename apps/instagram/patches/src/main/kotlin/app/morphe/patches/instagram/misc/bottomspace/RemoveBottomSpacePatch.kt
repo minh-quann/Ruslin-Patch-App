@@ -48,7 +48,7 @@ private const val CONTEXT = "Landroid/content/Context;"
 val removeBottomSpacePatch = bytecodePatch(
     name = "Remove the empty space at the bottom",
     description = "Takes away the empty gap Instagram leaves under its tab bar for a navigation bar that isn't " +
-        "there. Restart Instagram to see the change. Starts off. Turn it on in Buwin settings > Layout.",
+        "there. Restart Instagram to see the change. Starts off. Turn it on in Ruslin settings > Layout.",
 ) {
     category("Interface")
     dependsOn(settingsPatch, instagramExtensionPatch)

@@ -239,7 +239,7 @@ public final class SettingsActivity extends Activity {
                     : PackageManager.COMPONENT_ENABLED_STATE_DEFAULT, PackageManager.DONT_KILL_APP);
             }
         } catch (IllegalArgumentException | SecurityException missing) {
-            android.util.Log.w("Buwin", "Can't change the app drawer icon", missing);
+            android.util.Log.w("Ruslin", "Can't change the app drawer icon", missing);
         }
     }
 
@@ -656,7 +656,7 @@ public final class SettingsActivity extends Activity {
         backSpace.setMarginEnd(ui.dp(8));
         bar.addView(back, backSpace);
         LinearLayout wordmarkColumn = ui.column();
-        TextView title = ui.title("Buwin", 20);
+        TextView title = ui.title("Ruslin", 20);
         title.setTag("wordmark");
         title.setAccessibilityHeading(true);
         // Linear font scaling on Android 13 and older could otherwise split the wordmark mid-word.
@@ -1731,7 +1731,7 @@ public final class SettingsActivity extends Activity {
             clipboard.setPrimaryClip(clip);
             if (Build.VERSION.SDK_INT < 33) feedback(text.get("copied"), Toast.LENGTH_SHORT);
         } catch (PackageManager.NameNotFoundException | SecurityException | IllegalStateException error) {
-            android.util.Log.e("Buwin", "Can't copy setup", error);
+            android.util.Log.e("Ruslin", "Can't copy setup", error);
             feedback(text.get("copy_failed"), Toast.LENGTH_LONG);
         }
     }
@@ -2052,7 +2052,7 @@ public final class SettingsActivity extends Activity {
                     .setComponent(new ComponentName(getPackageName(), activity.name)));
                 return;
             } catch (android.content.ActivityNotFoundException | SecurityException error) {
-                android.util.Log.e("Buwin", "Messenger launcher is unavailable", error);
+                android.util.Log.e("Ruslin", "Messenger launcher is unavailable", error);
             }
         }
         feedback(text.get("open_help"), Toast.LENGTH_LONG);
@@ -2064,7 +2064,7 @@ public final class SettingsActivity extends Activity {
         catch (android.content.ActivityNotFoundException error) { feedback(text.get("no_browser"), Toast.LENGTH_LONG); }
         catch (SecurityException denied) {
             // Android can refuse a launch it would otherwise resolve. The page and the platform's message stay out of the log.
-            android.util.Log.w("Buwin", "The phone refused to open a web page from settings");
+            android.util.Log.w("Ruslin", "The phone refused to open a web page from settings");
             feedback(text.get("page_blocked"), Toast.LENGTH_LONG);
         }
     }

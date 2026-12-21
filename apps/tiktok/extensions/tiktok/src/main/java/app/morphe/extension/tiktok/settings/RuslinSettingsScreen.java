@@ -7,20 +7,20 @@ import app.morphe.extension.shared.settings.BooleanSetting;
 import app.morphe.extension.shared.settings.IntegerSetting;
 import static app.morphe.extension.tiktok.settings.Settings.*;
 
-final class BuwinSettingsScreen extends ScrollView {
+final class RuslinSettingsScreen extends ScrollView {
     private final LinearLayout rows;
 
-    BuwinSettingsScreen(Activity host) {
+    RuslinSettingsScreen(Activity host) {
         super(host);
         rows = new LinearLayout(host);
         rows.setOrientation(LinearLayout.VERTICAL);
         rows.setPadding(dp(20), dp(12), dp(20), dp(28));
         addView(rows);
         label("‹   Quay lại", 16, 0xff80e6db).setOnClickListener(v -> host.finish());
-        label("Buwin", 28, 0xffffffff);
+        label("Ruslin", 28, 0xffffffff);
         label("Thay đổi được lưu tự động. Mở lại TikTok để áp dụng đầy đủ.", 14, 0xffbec1cc);
         section("Giao diện");
-        toggle("Buwin Liquid Glass", LIQUID_GLASS_BOTTOM_BAR)
+        toggle("Ruslin Liquid Glass", LIQUID_GLASS_BOTTOM_BAR)
                 .setEnabled(android.os.Build.VERSION.SDK_INT >= 33);
         if (android.os.Build.VERSION.SDK_INT < 33) label("Liquid Glass cần Android 13 trở lên.", 14, 0xffbec1cc);
         toggle("Thanh trạng thái trong suốt", SEE_THROUGH_STATUS_BAR);

@@ -117,7 +117,7 @@ public class RestartActivity extends Activity {
         message.setGravity(Gravity.CENTER);
         message.setPadding(ui.dp(24), ui.dp(32), ui.dp(24), ui.dp(32));
         message.setBackground(ui.cardShape());
-        TextView brand = ui.heading("Buwin");
+        TextView brand = ui.heading("Ruslin");
         brand.setGravity(Gravity.CENTER);
         brand.setTextSize(11);
         brand.setLetterSpacing(0.12f);
@@ -201,7 +201,7 @@ public class RestartActivity extends Activity {
             return preferences != null && SettingsReopen.remember(preferences.edit().putLong("restart_requested_at", System.nanoTime()),
                 page, android.os.SystemClock.elapsedRealtime()).commit();
         } catch (RuntimeException error) {
-            Log.e("Buwin", "Couldn't save settings before restart", error);
+            Log.e("Ruslin", "Couldn't save settings before restart", error);
             return false;
         }
     }
@@ -227,7 +227,7 @@ public class RestartActivity extends Activity {
             else finish();
             exitProcess();
         } catch (android.content.ActivityNotFoundException | SecurityException error) {
-            Log.e("Buwin", "Couldn't restart Messenger", error);
+            Log.e("Ruslin", "Couldn't restart Messenger", error);
             SettingsReopen.forget(Settings.preferences);
             fail("restart_unavailable");
         }
@@ -251,13 +251,13 @@ public class RestartActivity extends Activity {
                 }
             }
         } catch (RuntimeException gone) {
-            Log.w("Buwin", "Couldn't close the settings task before the restart", gone);
+            Log.w("Ruslin", "Couldn't close the settings task before the restart", gone);
         }
         finish();
     }
 
     private void fail(String message) {
-        Log.e("Buwin", message);
+        Log.e("Ruslin", message);
         Toast.makeText(this, new SettingsText(this).get(message), Toast.LENGTH_LONG).show();
         finish();
     }

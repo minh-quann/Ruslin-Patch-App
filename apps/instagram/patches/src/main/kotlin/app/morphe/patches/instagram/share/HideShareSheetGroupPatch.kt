@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Buwin contributors
+ * Copyright 2026 Ruslin contributors
  * https://github.com/SysAdminDoc/Buwin
  */
 package app.morphe.patches.instagram.share
@@ -74,7 +74,7 @@ val hideShareSheetGroupPatch = bytecodePatch(
     name = "Hide group buttons on the share sheet",
     description = "Takes the New group button and the button that sends to several people as a group off the " +
         "share sheet, and lets you pick which of the round buttons under the people it shows and hide its search " +
-        "bar. You can still start a group from your messages. All start off. Find them in Buwin settings > Sharing.",
+        "bar. You can still start a group from your messages. All start off. Find them in Ruslin settings > Sharing.",
 ) {
     category("Interaction")
     dependsOn(settingsPatch, instagramExtensionPatch)

@@ -101,7 +101,7 @@ val hideMetaAiPatch = bytecodePatch(
     name = "Hide Meta AI",
     description = "Removes Meta AI from Instagram's search bars, messages, home top bar, reels menus, share sheet " +
         "and feed. Each part has its own switch. The search one and the Meta AI posts one start on, the rest " +
-        "start off. Change them in Buwin settings > Meta AI.",
+        "start off. Change them in Ruslin settings > Meta AI.",
 ) {
     category("Interface")
     dependsOn(settingsPatch, instagramExtensionPatch)

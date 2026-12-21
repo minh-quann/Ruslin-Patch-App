@@ -1,4 +1,4 @@
-/* Copyright 2026 Buwin contributors. Native Kyant Compose component bridge. */
+/* Copyright 2026 Ruslin contributors. Native Kyant Compose component bridge. */
 package app.hushmessenger.extension.glass
 
 import android.graphics.Canvas

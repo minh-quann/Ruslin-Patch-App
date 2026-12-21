@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Buwin contributors
+ * Copyright 2026 Ruslin contributors
  * https://github.com/SysAdminDoc/Buwin
  */
 package app.morphe.patches.instagram.feed.tap
@@ -146,7 +146,7 @@ private fun refuse(detail: String): Nothing = throw PatchException("$PATCH: $det
 val tapFeedVideoToPausePatch = bytecodePatch(
     name = "Tap a feed video to pause it",
     description = "A tap on the video playing in a feed pauses it in place instead of opening it in Reels, and " +
-        "another tap plays it again. Ads keep Instagram's own tap. Starts off. Turn it on in Buwin settings > Feed. " +
+        "another tap plays it again. Ads keep Instagram's own tap. Starts off. Turn it on in Ruslin settings > Feed. " +
         "Another switch there stops any tap on a feed video from opening Reels, with or without the pause.",
 ) {
     // Manager's Feed group is full at the fifteen PatchCategoriesTest allows. The switch is still under Feed in settings.

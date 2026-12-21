@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Buwin contributors
+ * Copyright 2026 Ruslin contributors
  * https://github.com/SysAdminDoc/Buwin
  */
 package app.morphe.patches.instagram.feed.sound
@@ -80,7 +80,7 @@ val startFeedVideosWithSoundPatch = bytecodePatch(
     name = "Start feed videos with sound",
     description = "Starts videos on Home with their sound on, the same as tapping a video's speaker, or keeps them " +
         "muted while reels play with sound. Your phone's ringer and volume still count. Starts off. Turn it on in " +
-        "Buwin settings > Feed.",
+        "Ruslin settings > Feed.",
 ) {
     category("Playback")
     dependsOn(settingsPatch, instagramExtensionPatch)

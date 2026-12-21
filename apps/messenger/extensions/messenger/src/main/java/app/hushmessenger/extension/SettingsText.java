@@ -95,8 +95,8 @@ final class SettingsText {
         ENGLISH.put("links_bubbles", "Links and bubbles");
         ENGLISH.put("privacy", "Privacy");
         ENGLISH.put("theme", "Theme");
-        ENGLISH.put("settings", "Buwin settings");
-        ENGLISH.put("preview_title", "Buwin UI preview");
+        ENGLISH.put("settings", "Ruslin settings");
+        ENGLISH.put("preview_title", "Ruslin UI preview");
         ENGLISH.put("preview_notice", "UI preview. These controls don't change Messenger.");
         ENGLISH.put("open", "Open");
         ENGLISH.put("open_messenger", "Open Messenger");
@@ -110,43 +110,43 @@ final class SettingsText {
         ENGLISH.put("header_version_alone", "Version %s");
         ENGLISH.put("reopen", "Some changes apply after App > Restart Messenger.");
         ENGLISH.put("quick_access", "Quick access");
-        ENGLISH.put("access_help", "Long-press Messenger's home screen icon for Patch controls or Restart Messenger. You can also open Buwin settings from your app drawer.");
+        ENGLISH.put("access_help", "Long-press Messenger's home screen icon for Patch controls or Restart Messenger. You can also open Ruslin settings from your app drawer.");
         ENGLISH.put("hide_drawer_icon", "Hide app drawer icon");
         ENGLISH.put("hide_drawer_icon_help", "Keep access through Messenger's Menu or its home screen icon shortcut.");
         ENGLISH.put("hide_menu_row", "Hide the Menu row");
-        ENGLISH.put("hide_menu_row_help", "Takes the Buwin row out of Messenger's Menu tab and side menu. Long-press the Messenger logo at the top of Chats to get back here, or long-press Messenger's home screen icon and tap Patch controls. If neither one is left, the row comes back.");
+        ENGLISH.put("hide_menu_row_help", "Takes the Ruslin row out of Messenger's Menu tab and side menu. Long-press the Messenger logo at the top of Chats to get back here, or long-press Messenger's home screen icon and tap Patch controls. If neither one is left, the row comes back.");
         ENGLISH.put("menu_row_needs_shortcut", "Open these settings once from the long-press shortcut first (long-press Messenger's home screen icon, then Patch controls), so you have a way back without the row.");
         ENGLISH.put("shared_install_help", "Uninstalling this entry also removes Messenger and its local data. Use Hide app drawer icon instead.");
         ENGLISH.put("access_help_hosted", "Long-press Messenger's home screen icon for Patch controls or Restart Messenger. A Root Mount install has no separate settings icon in your app drawer.");
-        ENGLISH.put("access_help_hosted_menu", "Open Buwin settings from its row in Messenger's Menu tab or side menu, or long-press the Messenger logo at the top of Chats. Long-press Messenger's home screen icon for Patch controls or Restart Messenger. A Root Mount install has no separate settings icon in your app drawer.");
+        ENGLISH.put("access_help_hosted_menu", "Open Ruslin settings from its row in Messenger's Menu tab or side menu, or long-press the Messenger logo at the top of Chats. Long-press Messenger's home screen icon for Patch controls or Restart Messenger. A Root Mount install has no separate settings icon in your app drawer.");
         ENGLISH.put("access_help_menu", "Open settings from Messenger's Menu or your app drawer, or long-press the Messenger logo at the top of Chats. A long-press on Messenger's home screen icon works too.");
         ENGLISH.put("access_help_missing", "Long-press Messenger's home screen icon for Patch controls or Restart Messenger. This bundle has no settings icon in the app drawer.");
-        ENGLISH.put("access_help_missing_menu", "Open Buwin from Messenger's Menu tab or side menu, or long-press the Messenger logo at the top of Chats. Long-press Messenger's home screen icon for Patch controls or Restart Messenger. This bundle has no settings icon in the app drawer.");
+        ENGLISH.put("access_help_missing_menu", "Open Ruslin from Messenger's Menu tab or side menu, or long-press the Messenger logo at the top of Chats. Long-press Messenger's home screen icon for Patch controls or Restart Messenger. This bundle has no settings icon in the app drawer.");
         // The Menu row patch also brings the logo's long press, which still works while the row is hidden.
-        ENGLISH.put("access_help_logo", "Long-press the Messenger logo at the top of Chats, or long-press Messenger's home screen icon for Patch controls or Restart Messenger. You can also open Buwin settings from your app drawer.");
+        ENGLISH.put("access_help_logo", "Long-press the Messenger logo at the top of Chats, or long-press Messenger's home screen icon for Patch controls or Restart Messenger. You can also open Ruslin settings from your app drawer.");
         ENGLISH.put("access_help_hosted_logo", "Long-press the Messenger logo at the top of Chats, or long-press Messenger's home screen icon for Patch controls or Restart Messenger. A Root Mount install has no separate settings icon in your app drawer.");
         ENGLISH.put("access_help_missing_logo", "Long-press the Messenger logo at the top of Chats, or long-press Messenger's home screen icon for Patch controls or Restart Messenger. This bundle has no settings icon in the app drawer.");
         // A build where the logo's handler wasn't found gets the Menu row without the logo.
         ENGLISH.put("access_help_menu_without_logo", "Open settings from Messenger's Menu or your app drawer. A long-press on Messenger's home screen icon works too.");
-        ENGLISH.put("access_help_hosted_menu_without_logo", "Open Buwin settings from its row in Messenger's Menu tab or side menu. Long-press Messenger's home screen icon for Patch controls or Restart Messenger. A Root Mount install has no separate settings icon in your app drawer.");
-        ENGLISH.put("access_help_missing_menu_without_logo", "Open Buwin from Messenger's Menu tab or side menu. Long-press Messenger's home screen icon for Patch controls or Restart Messenger. This bundle has no settings icon in the app drawer.");
-        ENGLISH.put("hide_menu_row_help_without_logo", "Takes the Buwin row out of Messenger's Menu tab and side menu. Long-press Messenger's home screen icon and tap Patch controls to get back here. If the Patch controls shortcut goes missing, the row comes back.");
+        ENGLISH.put("access_help_hosted_menu_without_logo", "Open Ruslin settings from its row in Messenger's Menu tab or side menu. Long-press Messenger's home screen icon for Patch controls or Restart Messenger. A Root Mount install has no separate settings icon in your app drawer.");
+        ENGLISH.put("access_help_missing_menu_without_logo", "Open Ruslin from Messenger's Menu tab or side menu. Long-press Messenger's home screen icon for Patch controls or Restart Messenger. This bundle has no settings icon in the app drawer.");
+        ENGLISH.put("hide_menu_row_help_without_logo", "Takes the Ruslin row out of Messenger's Menu tab and side menu. Long-press Messenger's home screen icon and tap Patch controls to get back here. If the Patch controls shortcut goes missing, the row comes back.");
         // HushFacebook#146: each way back in has its own switch, and the last one that's on stays on.
         ENGLISH.put("hide_icon_shortcuts", "Hide the icon shortcuts");
         // What Android shows on a copy pinned to the home screen while the icon shortcuts are hidden.
-        ENGLISH.put("shortcut_turned_off", "Turned off in Buwin settings");
+        ENGLISH.put("shortcut_turned_off", "Turned off in Ruslin settings");
         ENGLISH.put("hide_icon_shortcuts_help","Takes Patch controls and Restart Messenger out of the menu you get by long-pressing Messenger's home screen icon. A copy pinned to your home screen turns gray until you turn this off.");
         ENGLISH.put("hide_logo_press", "Ignore the logo long press");
         ENGLISH.put("hide_logo_press_help", "A long press on the Messenger logo at the top of Chats, or on the Menu tab's title, stops opening these settings.");
         ENGLISH.put("last_way_in", "This is the last way into these settings that's still on. Turn another one on first.");
         ENGLISH.put("menu_row_needs_logo", "Open these settings once with a long press on the Messenger logo at the top of Chats, so you have a way back without the row.");
         ENGLISH.put("menu_row_needs_way", "Turn the icon shortcuts or the logo long press back on first, so you have a way back without the row.");
-        ENGLISH.put("hide_menu_row_help_without_shortcut", "Takes the Buwin row out of Messenger's Menu tab and side menu. Long-press the Messenger logo at the top of Chats to get back here. Turn the logo long press off and the row comes back.");
-        ENGLISH.put("hide_menu_row_help_plain", "Takes the Buwin row out of Messenger's Menu tab and side menu.");
+        ENGLISH.put("hide_menu_row_help_without_shortcut", "Takes the Ruslin row out of Messenger's Menu tab and side menu. Long-press the Messenger logo at the top of Chats to get back here. Turn the logo long press off and the row comes back.");
+        ENGLISH.put("hide_menu_row_help_plain", "Takes the Ruslin row out of Messenger's Menu tab and side menu.");
         // With the icon shortcuts hidden, the App tab lists what's left, one sentence each.
-        ENGLISH.put("way_menu", "Open Buwin settings from its row in Messenger's Menu tab or side menu.");
+        ENGLISH.put("way_menu", "Open Ruslin settings from its row in Messenger's Menu tab or side menu.");
         ENGLISH.put("way_logo", "Long-press the Messenger logo at the top of Chats to open these settings.");
-        ENGLISH.put("way_drawer", "Open Buwin settings from your app drawer.");
+        ENGLISH.put("way_drawer", "Open Ruslin settings from your app drawer.");
         ENGLISH.put("way_shortcuts_hidden", "Patch controls and Restart Messenger are hidden from Messenger's home screen icon.");
         ENGLISH.put("drawer_search", "App drawer icon settings");
         ENGLISH.put("drawer_root", "Hide app drawer icon isn't needed on Root Mount. There is no separate settings icon to hide.");
@@ -158,7 +158,7 @@ final class SettingsText {
         ENGLISH.put("restart_account", "Your account stays signed in.");
         ENGLISH.put("choices", "Your choices");
         ENGLISH.put("restart_unavailable", "Couldn't restart. Close and reopen Messenger.");
-        ENGLISH.put("settings_open_failed", "Couldn't open Buwin settings.");
+        ENGLISH.put("settings_open_failed", "Couldn't open Ruslin settings.");
         ENGLISH.put("settings_open_instead", "Patch controls: long-press Messenger's home screen icon");
         ENGLISH.put("restart_save_failed", "Couldn't save, so Messenger wasn't restarted. Try again.");
         ENGLISH.put("paused", "Pause all changes");
@@ -301,7 +301,7 @@ final class SettingsText {
         ENGLISH.put("theme_cleared", "Back to your wallpaper colors");
         ENGLISH.put("theme_change", "theme change");
         ENGLISH.put("theme_file_help", "A theme is a bit of text like {\"name\": \"Sunset\", \"accent\": \"#E1306C\", \"neutral\": \"#1A1418\", \"pure_black\": true}. Accent tints Messenger's blues and neutral tints its grays. Both keep Messenger's own brightness, so text stays easy to read. Copy theme gives you the colors in use to edit or share.");
-        ENGLISH.put("about", "About Buwin");
+        ENGLISH.put("about", "About Ruslin");
         ENGLISH.put("version", "Version");
         ENGLISH.put("installed", "Installed controls");
         ENGLISH.put("screen_art_blurry", "This Messenger download only has icons for %1$s dpi screens, and this phone's is %2$s dpi, so they look blurry. To fix it, patch an APKMirror build marked nodpi or one made for your screen.");
@@ -321,7 +321,7 @@ final class SettingsText {
         ENGLISH.put("source", "Source and licenses");
         ENGLISH.put("no_browser", "No web browser found on this phone");
         ENGLISH.put("page_blocked", "Your phone didn't allow opening that page");
-        ENGLISH.put("support", "Support Buwin");
+        ENGLISH.put("support", "Support Ruslin");
         ENGLISH.put("report", "Report a problem");
         ENGLISH.put("report_help", "Opens a public GitHub report with your versions and the controls you have on filled in. Look it over and add what happened.");
         ENGLISH.put("restart_waiting_one", "%d change waits for a restart");
@@ -351,7 +351,7 @@ final class SettingsText {
         ENGLISH.put("undo_action", "Undo %s");
         ENGLISH.put("credits", "GPL-3.0. Includes work from De-Vanced, ReVanced, Doom and Messenger Cleaner.");
         ENGLISH.put("independent", "Independent of Meta and Morphe.");
-        ENGLISH.put("clipboard", "Buwin setup");
+        ENGLISH.put("clipboard", "Ruslin setup");
         ENGLISH.put("copied", "Setup copied");
         ENGLISH.put("copy_failed", "Couldn't copy setup. Try again.");
         ENGLISH.put("export", "Copy choices");
@@ -557,7 +557,7 @@ final class SettingsText {
         ENGLISH.put("font_file_none_off", "None chosen. Turn the switch on to use your phone's font, or choose a .ttf or .otf font file of up to %1$d MB.");
         ENGLISH.put("font_file_using", "Using %1$s. Choose another file to replace it.");
         ENGLISH.put("font_file_picked_off", "%1$s is picked. Turn the switch on to use it.");
-        ENGLISH.put("font_file_missing", "Buwin's copy of %1$s is gone, so your phone's font is used. Choose the file again.");
+        ENGLISH.put("font_file_missing", "Ruslin's copy of %1$s is gone, so your phone's font is used. Choose the file again.");
         ENGLISH.put("font_file_copying", "Copying the font file...");
         ENGLISH.put("font_file_set", "Font picked. Restart Messenger to use it.");
         ENGLISH.put("font_file_set_off", "Font picked. Turn the switch on to use it.");

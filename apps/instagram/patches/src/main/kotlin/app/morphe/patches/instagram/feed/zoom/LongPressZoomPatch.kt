@@ -81,7 +81,7 @@ val longPressZoomPatch = bytecodePatch(
         "close it. Pinch to zoom still works. Keep the zoom open leaves it up after you let go, to drag and pinch " +
         "from 1x to 4x until a tap or Back closes it. Long press a post for full screen opens any photo or video " +
         "on black instead, a video with a slider. While its switch is on, each takes the place of Instagram's own " +
-        "long press. Starts off. Turn it on in Buwin settings > Feed.",
+        "long press. Starts off. Turn it on in Ruslin settings > Feed.",
 ) {
     category("Interaction")
     dependsOn(settingsPatch, instagramExtensionPatch)

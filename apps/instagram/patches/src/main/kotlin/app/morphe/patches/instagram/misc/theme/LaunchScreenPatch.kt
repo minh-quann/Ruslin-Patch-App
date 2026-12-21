@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Buwin contributors
+ * Copyright 2026 Ruslin contributors
  * https://github.com/SysAdminDoc/Buwin
  */
 package app.morphe.patches.instagram.misc.theme
@@ -33,15 +33,15 @@ import org.w3c.dom.Element
 import java.io.File
 import javax.xml.parsers.DocumentBuilderFactory
 
-private const val PATCH = "Buwin launch screen"
+private const val PATCH = "Ruslin launch screen"
 
 /** The theme Instagram's launcher activities wear, whose Android 12 version names the launch screen's icon. */
 internal const val INSTAGRAM_LAUNCH_THEME = "Base.Theme.Launcher"
 
 /** The theme the patch adds, which the extension's LaunchScreen hands to Android by this name. */
-internal const val LAUNCH_THEME = "BuwinLaunchScreen"
+internal const val LAUNCH_THEME = "RuslinLaunchScreen"
 
-/** The drawable the patch adds for Buwin's mark. */
+/** The drawable the patch adds for Ruslin's mark. */
 internal const val LAUNCH_MARK = "hushgram_launch_mark"
 
 internal const val SPLASH_ICON = "android:windowSplashScreenAnimatedIcon"
@@ -54,7 +54,7 @@ internal fun launchTheme(hue: String): String = "${LAUNCH_THEME}_$hue"
 /**
  * The colors the launch screen can be filled with (#528), by the AccentHue each stands for: Instagram's
  * blue, every fixed color and Material You's wallpaper tone. Android draws that screen from the theme
- * alone, before Buwin can change any color, so a typed color has no theme of its own and the
+ * alone, before Ruslin can change any color, so a typed color has no theme of its own and the
  * extension picks the nearest of these.
  */
 internal val LAUNCH_FILLS: Map<String, String> = linkedMapOf("BLUE" to "#ff0095f6") +
@@ -82,7 +82,7 @@ private const val USER_SESSION = "Lcom/instagram/common/session/UserSession;"
 private const val BOXED_INT = "Ljava/lang/Integer;"
 
 /**
- * Buwin's mark, drawn from vectors so it's sharp on every screen: the pink to plum tile of the
+ * Ruslin's mark, drawn from vectors so it's sharp on every screen: the pink to plum tile of the
  * app's icon with its white H and the ribbon through it. Android 12's launch screen shows an icon in
  * a 160dp square, masked to the middle two thirds, and Instagram's own glyph is 61.333dp across, so
  * the mark is 64dp, centered.
@@ -295,7 +295,7 @@ private fun Method.code(): List<Instruction> = implementation?.instructions?.toL
 private fun Method.where(): String = "$definingClass->$name"
 
 /**
- * Buwin's mark on the screen Android shows while Instagram starts. Included in the default
+ * Ruslin's mark on the screen Android shows while Instagram starts. Included in the default
  * selection with its switch off.
  *
  * Android draws that screen itself, from the launch theme, before any of Instagram's code runs, and
@@ -308,16 +308,16 @@ private fun Method.where(): String = "$definingClass->$name"
  * filled with the accent color instead (#528).
  *
  * 451's main screen can follow Android's screen with Instagram's own logo animation, which put
- * Instagram's logo and "from Meta" on a gray screen right after Buwin's (#5). The patch passes
+ * Instagram's logo and "from Meta" on a gray screen right after Ruslin's (#5). The patch passes
  * both of the main screen's answers on whether to run it through the extension, which skips it while
- * the switch is on, so Buwin's screen goes straight to Instagram's first frame.
+ * the switch is on, so Ruslin's screen goes straight to Instagram's first frame.
  */
 @Suppress("unused")
 val launchScreenPatch = bytecodePatch(
-    name = "Buwin launch screen",
-    description = "Shows Buwin's logo instead of Instagram's on the screen you see while Instagram starts, on " +
+    name = "Ruslin launch screen",
+    description = "Shows Ruslin's logo instead of Instagram's on the screen you see while Instagram starts, on " +
         "Android 13 and newer, and can fill that screen with your accent color. Starts off. Turn it on in " +
-        "Buwin settings > Layout.",
+        "Ruslin settings > Layout.",
     default = true,
 ) {
     category("Interface")

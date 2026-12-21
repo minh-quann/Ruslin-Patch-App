@@ -56,9 +56,9 @@ public class TikTokActivityHook {
         FrameLayout settingsSurface = new FrameLayout(base);
         settingsSurface.setBackgroundColor(0xff101116);
         SystemBarInsets.applyTo(settingsSurface);
-        settingsSurface.addView(new BuwinSettingsScreen(base));
+        settingsSurface.addView(new RuslinSettingsScreen(base));
         base.setContentView(settingsSurface);
-        new SystemBackHandler("BuwinSettingsBackCallback")
+        new SystemBackHandler("RuslinSettingsBackCallback")
                 .registerUntilDetached(base, settingsSurface, () -> handleBackPressed(base));
 
         return true;

@@ -1,5 +1,5 @@
 /*
- * Modified for Hushfacebook (Facebook), 2026, and for Buwin (Instagram), 2026.
+ * Modified for Hushfacebook (Facebook), 2026, and for Ruslin (Instagram), 2026.
  * Copyright 2026 Hushfeed contributors
  * https://github.com/SysAdminDoc/hushfeed
  */
@@ -32,7 +32,7 @@ import app.hushgram.extension.shared.Utils;
 import app.hushgram.extension.shared.settings.preference.JavaCrashReport;
 
 /**
- * Pause Buwin, and the safe mode that turns it on without being asked.
+ * Pause Ruslin, and the safe mode that turns it on without being asked.
  *
  * <p>Whether a process runs paused is decided once, at the first context, before any hook reads
  * a setting. Paused, every setting that changes Instagram answers its unpatched value
@@ -90,14 +90,14 @@ public final class HushgramPause {
             if (Utils.isMainProcess()) countLastStart(context);
         } catch (RuntimeException failure) {
             // Never let the safety net be what stops Instagram from starting.
-            Logger.printException(() -> "Buwin pause: could not read the last start", failure);
+            Logger.printException(() -> "Ruslin pause: could not read the last start", failure);
         }
         Runnable probe = whileDecidingForTests;
         if (probe != null) probe.run();
         reason = decide(context);
         Setting.setPausedForProcess(reason != Reason.NONE);
         if (reason != Reason.NONE) {
-            Logger.printInfo(() -> "Buwin is paused for this start: " + reason);
+            Logger.printInfo(() -> "Ruslin is paused for this start: " + reason);
         }
     }
 
@@ -129,13 +129,13 @@ public final class HushgramPause {
                 File dir = filesDir != null ? filesDir : context.getFilesDir();
                 write(new File(dir, CRASH_STREAK_NAME), "0");
             } catch (IOException | RuntimeException failure) {
-                Logger.printException(() -> "Buwin pause: could not turn back on", failure);
+                Logger.printException(() -> "Ruslin pause: could not turn back on", failure);
             }
         }
         return decide(context);
     }
 
-    /** The marker that pauses Buwin from outside the app, or null when there is no storage. */
+    /** The marker that pauses Ruslin from outside the app, or null when there is no storage. */
     @Nullable
     public static File markerFile(Context context) {
         File dir = context.getExternalFilesDir(null);
@@ -170,7 +170,7 @@ public final class HushgramPause {
             if (streak >= CRASHES_TO_SAFE_MODE) {
                 BaseSettings.SAFE_MODE.save(true);
                 streak = 0;
-                Logger.printInfo(() -> "Buwin safe mode: three starts in a row crashed within a minute");
+                Logger.printInfo(() -> "Ruslin safe mode: three starts in a row crashed within a minute");
             }
             write(streakFile, Integer.toString(streak));
         }
@@ -211,7 +211,7 @@ public final class HushgramPause {
                 if (error.pid == pid) return true;
             }
         } catch (RuntimeException unanswered) {
-            Logger.printException(() -> "Buwin pause: could not ask for the crash state", unanswered);
+            Logger.printException(() -> "Ruslin pause: could not ask for the crash state", unanswered);
         }
         return false;
     }
@@ -337,7 +337,7 @@ public final class HushgramPause {
         try (FileOutputStream out = new FileOutputStream(file)) {
             out.write(text.getBytes(StandardCharsets.US_ASCII));
         } catch (IOException | RuntimeException failure) {
-            Logger.printException(() -> "Buwin pause: could not write " + file.getName(), failure);
+            Logger.printException(() -> "Ruslin pause: could not write " + file.getName(), failure);
         }
     }
 

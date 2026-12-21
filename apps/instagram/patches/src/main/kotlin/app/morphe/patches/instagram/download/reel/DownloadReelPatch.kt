@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Buwin contributors
+ * Copyright 2026 Ruslin contributors
  * https://github.com/SysAdminDoc/Buwin
  */
 package app.morphe.patches.instagram.download.reel
@@ -177,7 +177,7 @@ internal fun BytecodePatchContext.reducedMenuList(patch: String): Method {
 }
 
 /**
- * Download in every reel's more menu, saving through Buwin's own pipeline.
+ * Download in every reel's more menu, saving through Ruslin's own pipeline.
  *
  * Instagram 449 already has a Download row in that menu. It shows the row only when the reel's
  * owner lets other people download it, and the redesigned menus also hold it back while a server
@@ -218,7 +218,7 @@ val downloadReelPatch = bytecodePatch(
         "song from Instagram's music. Download as video on " +
         "a carousel with music saves every page, in order. A separate switch under Downloads puts a download icon under Save beside each reel, " +
         "and others add a Lens icon for copying a reel's text, a speed icon, a Full screen icon and a speaker icon, or put " +
-        "Playback speed in a reel's menu. On by default. Turn it off in Buwin settings > Reels.",
+        "Playback speed in a reel's menu. On by default. Turn it off in Ruslin settings > Reels.",
     default = true,
 ) {
     category("Downloads")

@@ -1,4 +1,4 @@
-# Turkish for Buwin: the English key, a tab, the translation. One row per string.
+# Turkish for Ruslin: the English key, a tab, the translation. One row per string.
 # After editing, run python scripts/gen-l10n.py from the repository root.
 %1$d of them because storage is low.	Bunların %1$d tanesi depolama alanı azaldığı için.
 %1$s of %2$s	%1$s / %2$s
@@ -6,7 +6,7 @@
 %1$s. It was set when you patched, so Pause can't turn it off. To rule it out, patch again and leave out that patch.	%1$s. Yamaladığında ayarlandığı için Duraklatma bunu kapatamaz. Bunu elemek için yeniden yamala ve o yamayı dışarıda bırak.
 %1$s. They were set when you patched, so Pause can't turn them off. To rule one out, patch again and leave out the patch in brackets after it.	%1$s. Yamaladığında ayarlandıkları için Duraklatma bunları kapatamaz. Birini elemek için yeniden yamala ve onun ardından parantez içinde yazan yamayı dışarıda bırak.
 A diagnostic report is already being saved.	Bir tanılama raporu zaten kaydediliyor.
-A file named %1$s in %2$s paused Buwin.	%2$s içindeki %1$s adlı bir dosya Buwin'u duraklattı.
+A file named %1$s in %2$s paused Ruslin.	%2$s içindeki %1$s adlı bir dosya Ruslin'u duraklattı.
 About	Hakkında
 Add the source to saved photos and videos	Kayıtlı fotoğraf ve videolara kaynağı ekle
 Ads and privacy	Reklamlar ve gizlilik
@@ -14,7 +14,7 @@ Asks Android to run Instagram at your screen's fastest refresh rate, at the same
 Back	Geri
 Before you sign in	Giriş yapmadan önce
 Cancel	İptal
-Chat saved in Downloads/Buwin.	Sohbet İndirilenler/Buwin klasörüne kaydedildi.
+Chat saved in Downloads/Ruslin.	Sohbet İndirilenler/Ruslin klasörüne kaydedildi.
 Chat saved in the app's Download folder.	Sohbet uygulamanın İndirme klasörüne kaydedildi.
 Clear diagnostic data	Tanılama verilerini temizle
 Copy a quick report or save the full one to %1$s. Links, IDs, cookies and sign-in details are left out. Check it for other private text before you share it.	Kısa bir rapor kopyala veya tam raporu %1$s konumuna kaydet. Bağlantılar, kimlikler, çerezler ve oturum açma bilgileri dahil edilmez. Paylaşmadan önce başka özel metin olup olmadığına bak.
@@ -25,7 +25,7 @@ Couldn't find this chat's messages.	Sohbet mesajları bulunamadı.
 Couldn't put back the diagnostic data. Try again.	Tanılama verileri geri getirilemedi. Tekrar dene.
 Couldn't save the chat.	Sohbet kaydedilemedi.
 Couldn't start the report export. Try again shortly.	Rapor aktarımı başlamadı. Birazdan tekrar dene.
-Couldn't turn Buwin back on. Try again.	Buwin yeniden açılamadı. Tekrar dene.
+Couldn't turn Ruslin back on. Try again.	Ruslin yeniden açılamadı. Tekrar dene.
 Debug logging	Hata ayıklama günlüğü
 Diagnostic data cleared. Tap again to put it back.	Tanılama verileri silindi. Geri almak için dokun.
 Diagnostic data put back.	Tanılama verileri geri getirildi.
@@ -77,16 +77,16 @@ GPL-3.0, with the notices of the projects this is built on	GPL-3.0, üzerine kur
 Gray out stories you've watched	İzlediğin hikayeleri gri göster
 Hide ads	Reklamları gizle
 How far a photo or video you're saving has got, with a button to cancel it	Kaydettiğin fotoğraf veya videonun ilerleme durumu ve iptal etmek için bir düğme
-Buwin %1$s on Instagram %2$s	Instagram %2$s üzerinde Buwin %1$s
-Buwin is on	Buwin açık
-Buwin is paused	Buwin duraklatıldı
-Buwin pauses when Instagram restarts.	Buwin, Instagram yeniden başladığında duraklatılır.
-Buwin saves	Buwin kaydetme işlemleri
-Buwin settings	Buwin ayarları
-Buwin settings couldn't open	Buwin ayarları açılamadı
-Buwin settings are locked	Buwin ayarları kilitli
-Buwin turns back on when Instagram restarts.	Buwin, Instagram yeniden başladığında tekrar açılır.
-Instagram crashed or froze within a minute of starting three times in a row, so Buwin paused itself.	Instagram açıldıktan sonraki bir dakika içinde üst üste üç kez çöktü veya dondu, bu yüzden Buwin kendini duraklattı.
+Ruslin %1$s on Instagram %2$s	Instagram %2$s üzerinde Ruslin %1$s
+Ruslin is on	Ruslin açık
+Ruslin is paused	Ruslin duraklatıldı
+Ruslin pauses when Instagram restarts.	Ruslin, Instagram yeniden başladığında duraklatılır.
+Ruslin saves	Ruslin kaydetme işlemleri
+Ruslin settings	Ruslin ayarları
+Ruslin settings couldn't open	Ruslin ayarları açılamadı
+Ruslin settings are locked	Ruslin ayarları kilitli
+Ruslin turns back on when Instagram restarts.	Ruslin, Instagram yeniden başladığında tekrar açılır.
+Instagram crashed or froze within a minute of starting three times in a row, so Ruslin paused itself.	Instagram açıldıktan sonraki bir dakika içinde üst üste üç kez çöktü veya dondu, bu yüzden Ruslin kendini duraklattı.
 Instagram stops showing the screen that says this version is too old. A patched build doesn't update on its own, so this keeps it usable.	Instagram bu sürümün çok eski olduğunu söyleyen ekranı artık göstermez. Yamalanmış bir sürüm kendi kendine güncellenmez, bu yüzden bu onu kullanılabilir tutar.
 Instagram's own checks of who signed the app keep passing on this patched build.	Instagram'ın uygulamayı kimin imzaladığına bakan kendi kontrolleri bu yamalı sürümde de geçmeye devam eder.
 Joining the picture and sound	Görüntü ve ses birleştiriliyor
@@ -100,7 +100,7 @@ No app can open the bug report.	Hata raporunu açabilecek uygulama yok.
 Not saved: that isn't an Instagram photo or video	Kaydedilmedi: Bu bir Instagram fotoğrafı veya videosu değil
 Not saved: the file is over 512 MB	Kaydedilmedi: Dosya 512 MB'tan büyük
 OK	Tamam
-Pause Buwin	Buwin'u duraklat
+Pause Ruslin	Ruslin'u duraklat
 Pause and diagnostics	Duraklatma ve tanılama
 Instagram accepts this build	Instagram bu sürümü kabul eder
 Record patch activity and show errors for a bug report. Leave off during normal use.	Hata raporu için yama etkinliğini kaydeder ve hataları gösterir. Normal kullanımda kapalı bırakın.
@@ -118,7 +118,7 @@ Saved. Restart Instagram to apply this change.	Kaydedildi. Bu değişikliği uyg
 Saving a photo	Fotoğraf kaydediliyor
 Saving a video	Video kaydediliyor
 Saving...	Kaydediliyor...
-Saving... You can cancel from Downloads in Buwin settings.	Kaydediliyor... Buwin ayarlarındaki İndirmeler bölümünden iptal edebilirsin.
+Saving... You can cancel from Downloads in Ruslin settings.	Kaydediliyor... Ruslin ayarlarındaki İndirmeler bölümünden iptal edebilirsin.
 Set when you patched	Yamaladığında ayarlananlar
 Settings couldn't open	Ayarlar açılamadı
 Settings couldn't refresh completely. Reopen settings and try again.	Ayarlar tamamen yenilenemedi. Ayarları yeniden açıp tekrar dene.
@@ -133,7 +133,7 @@ Couldn't hide this notice. Try again.	Bu bildirim gizlenemedi. Tekrar dene.
 Tap to turn it back on.	Yeniden açmak için dokun.
 The report isn't saved yet. Try again in a moment.	Rapor henüz kaydedilmedi. Birazdan tekrar dene.
 Couldn't save the diagnostic report. Try again.	Tanılama raporu kaydedilemedi. Tekrar dene.
-The file %1$s couldn't be removed. Delete it from %2$s to turn Buwin back on.	%1$s dosyası kaldırılamadı. Buwin'u yeniden açmak için onu %2$s içinden sil.
+The file %1$s couldn't be removed. Delete it from %2$s to turn Ruslin back on.	%1$s dosyası kaldırılamadı. Ruslin'u yeniden açmak için onu %2$s içinden sil.
 Couldn't finish that change. Showing what's saved.	Değişiklik tamamlanamadı. Kayıtlı değer gösteriliyor.
 There's no diagnostic data to clear.	Temizlenecek tanılama verisi yok.
 There's no diagnostic data to put back.	Geri getirilecek tanılama verisi yok.
@@ -144,7 +144,7 @@ Version %1$s for Instagram %2$s	Instagram %2$s için %1$s sürümü
 While you view anonymously, a story you've watched turns gray and moves to the end of the row, on this phone only. Instagram still isn't told you watched it.	Anonim izlerken izlediğin bir hikaye griye döner ve sıranın sonuna geçer, yalnızca bu telefonda. Instagram yine de onu izlediğini öğrenmez.
 Writes the account that posted, the post date and a link to the post into a saved photo or video, in the EXIF or MP4 tags a gallery or exiftool reads. JPEG photos and MP4 videos only, and only what the save knows. The picture and the sound are unchanged.	Gönderiyi paylaşan hesabı, gönderi tarihini ve gönderiye bir bağlantıyı kaydedilen bir fotoğrafa ya da videoya, yani bir galeri ya da exiftool'un okuduğu EXIF veya MP4 etiketlerine yazar. Yalnızca JPEG fotoğraflar ve MP4 videolar, ve yalnızca kaydın bildiği kadar. Görüntü ve ses değişmez.
 You	Sen
-You paused Buwin.	Buwin'u duraklattın.
+You paused Ruslin.	Ruslin'u duraklattın.
 the re-signed build fix	yeniden imzalanmış sürüm düzeltmesi
 Don't send reel watch history	Reel izleme geçmişini gönderme
 Stops telling Instagram which reels you watched or how far you got. Instagram uses that to pick your Reels. Watched reels may come back.	Instagram'a hangi reels'leri izlediğini ve ne kadarını izlediğini söylemez. Instagram bunu Reels'ini seçmek için kullanır. İzlediğin reels'ler geri gelebilir.
@@ -390,7 +390,7 @@ Pure black dark mode isn't in this build	Saf siyah karanlık mod bu derlemede yo
 To make dark mode pure black instead of dark gray, which can save battery on an OLED screen, pick Pure black dark mode in Morphe Manager the next time you patch Instagram.	Karanlık modu koyu gri yerine saf siyah yapmak için (OLED ekranda pil tasarrufu sağlayabilir) Instagram'ı bir sonraki yamalayışında Morphe Manager'da Saf siyah karanlık mod'u seç.
 the pure black dark mode	saf siyah karanlık mod
 No Play Store updates	Play Store güncellemesi yok
-Google Play won't offer Meta's updates over this build. To go back to the normal Instagram, uninstall this one first, which deletes Instagram's data on this phone. Later Buwin builds need Change version code too, or they won't install over this one.	Google Play bu sürümün üzerine Meta güncellemeleri sunmaz. Normal Instagram'a dönmek için önce bunu kaldır. Bu işlem Instagram'ın bu telefondaki verilerini siler. Sonraki Buwin sürümlerinin de Change version code'a ihtiyacı var, yoksa bunun üzerine kurulmazlar.
+Google Play won't offer Meta's updates over this build. To go back to the normal Instagram, uninstall this one first, which deletes Instagram's data on this phone. Later Ruslin builds need Change version code too, or they won't install over this one.	Google Play bu sürümün üzerine Meta güncellemeleri sunmaz. Normal Instagram'a dönmek için önce bunu kaldır. Bu işlem Instagram'ın bu telefondaki verilerini siler. Sonraki Ruslin sürümlerinin de Change version code'a ihtiyacı var, yoksa bunun üzerine kurulmazlar.
 the raised version code	yükseltilmiş sürüm kodu
 Sharing	Paylaşım
 Hide group buttons	Grup düğmelerini gizle
@@ -472,23 +472,23 @@ Updating remembered positions...	Kaydedilen konumlar güncelleniyor...
 Undo cleared positions	Silinen konumları geri yükle
 Clear remembered positions	Kaydedilen konumları sil
 Undo is available until %1$s.	%1$s saatine kadar geri alabilirsiniz.
-Buwin remembers where you stopped in up to 200 videos for 30 days. Tap to clear them from this device.	Buwin, en fazla 200 videoda nerede kaldığını 30 gün boyunca hatırlar. Bu cihazdan silmek için dokun.
+Ruslin remembers where you stopped in up to 200 videos for 30 days. Tap to clear them from this device.	Ruslin, en fazla 200 videoda nerede kaldığını 30 gün boyunca hatırlar. Bu cihazdan silmek için dokun.
 Remembered playback positions restored.	Kaydedilen oynatma konumları geri yüklendi.
 Undo has expired.	Geri yükleme süresi doldu.
 You cleared the remembered playback positions.	Kaydedilen oynatma konumlarını sildiniz.
 Couldn't update remembered playback positions.	Kaydedilen oynatma konumları güncellenemedi.
 Settings backup	Ayar yedeği
-Export Buwin settings	Buwin ayarlarını dışa aktar
+Export Ruslin settings	Ruslin ayarlarını dışa aktar
 Choose a file for your installed patches' settings. Accounts and history stay on this device.	Yüklü yamaların ayarları için bir dosya seçin. Hesaplar ve geçmiş bu cihazda kalır.
-Import Buwin settings	Buwin ayarlarını içe aktar
+Import Ruslin settings	Ruslin ayarlarını içe aktar
 Choose a settings file. All valid choices apply together, and ones this version doesn't know are skipped. The Undo row shows how long you can undo.	Bir ayar dosyası seç. Geçerli tüm seçimler birlikte uygulanır, bu sürümün tanımadıkları atlanır. Geri Al satırı, ne kadar süre geri alabileceğini gösterir.
 Undo settings import	Ayarları içe aktarmayı geri al
 Undo is available until %1$s. Restarting Instagram discards Undo.	%1$s saatine kadar geri alabilirsiniz. Instagram yeniden başlatıldığında geri alma seçeneği silinir.
 No settings import to undo.	Geri alınacak ayar içe aktarma işlemi yok.
 There's no file picker. Your settings haven't changed.	Bu telefonda dosya seçici yok. Ayarların değişmedi.
 Couldn't use that file. Your settings haven't changed.	O dosya kullanılamadı. Ayarların değişmedi.
-Buwin settings exported.	Buwin ayarları dışa aktarıldı.
-Couldn't export Buwin settings. Try another file.	Ayarlar dışa aktarılamadı. Başka dosya dene.
+Ruslin settings exported.	Ruslin ayarları dışa aktarıldı.
+Couldn't export Ruslin settings. Try another file.	Ayarlar dışa aktarılamadı. Başka dosya dene.
 Settings restored.	Ayarlar geri yüklendi.
 Imported %1$d settings. Skipped %2$d that this version doesn't know.	%1$d ayar içe aktarıldı. Bu sürümün tanımadığı %2$d tanesi atlandı.
 Imported %1$d settings.	%1$d ayar içe aktarıldı.
@@ -551,7 +551,7 @@ Preparing diagnostic report...	Tanılama raporu hazırlanıyor...
 Saving diagnostic report...	Tanılama raporu kaydediliyor...
 Diagnostic report saved.	Tanılama raporu kaydedildi.
 Choose a file for the settings export.	Ayarları dışa aktarmak için bir dosya seçin.
-Exporting Buwin settings...	Buwin ayarları dışa aktarılıyor...
+Exporting Ruslin settings...	Ruslin ayarları dışa aktarılıyor...
 Settings export canceled.	Ayar dışa aktarma işlemi iptal edildi.
 Round handle on the seek bar	Reel ilerleme tutamacını göster
 Adds a white round handle to the seek bar that you can drag. Ads keep their own bar.	İlerleme çubuğuna sürükleyebileceğin beyaz, yuvarlak bir tutamaç ekler. Reklamlar kendi çubuklarını korur.
@@ -579,8 +579,8 @@ Creator tools	İçerik üretici araçları
 Home feed picker	Ana Sayfa seçici
 Custom tab	Özel sekme
 Off	Kapalı
-Tab long presses keep Instagram's own action. Choose one to open Buwin instead.	Sekmelere uzun basmak Instagram işlemini korur. Bunun yerine Buwin açmak için bir sekme seç.
-Long press %1$s to open Buwin instead of that tab's usual action. Normal taps and other tabs stay the same. Only tabs your account shows can be used.	Sekmenin normal işlemi yerine Buwin açmak için %1$s üzerine uzun bas. Normal dokunuşlar ve diğer sekmeler aynı kalır. Yalnızca hesabının gösterdiği sekmeler kullanılabilir.
+Tab long presses keep Instagram's own action. Choose one to open Ruslin instead.	Sekmelere uzun basmak Instagram işlemini korur. Bunun yerine Ruslin açmak için bir sekme seç.
+Long press %1$s to open Ruslin instead of that tab's usual action. Normal taps and other tabs stay the same. Only tabs your account shows can be used.	Sekmenin normal işlemi yerine Ruslin açmak için %1$s üzerine uzun bas. Normal dokunuşlar ve diğer sekmeler aynı kalır. Yalnızca hesabının gösterdiği sekmeler kullanılabilir.
 A sideways swipe no longer moves you between Home, Reels and the other main tabs. Tap the tab bar instead. Stop swipe to create covers the camera.	Yana kaydırmak artık Ana Sayfa, Reels ve diğer ana sekmeler arasında geçiş yapmaz. Bunun yerine sekme çubuğuna dokun. Kamerayı Oluşturmak için kaydırmayı durdur kapsar.
 Ask for larger photos	Daha büyük fotoğraflar iste
 Empties Home on purpose, so you see the stories row and nothing under it. Profiles, Explore and Reels still show posts. Pull down on Home to refresh after changing it.	Ana Sayfa'yı bilerek boşaltır, böylece hikâye satırını görürsün ve altında hiçbir şey olmaz. Profiller, Keşfet ve Reels gönderi göstermeye devam eder. Değiştirdikten sonra yenilemek için Ana Sayfa'yı aşağı çek.
@@ -621,9 +621,9 @@ New message	Yeni mesaj
 Notifications	Bildirimler
 Puts every notification from Instagram in one group that shows how many it holds, so they don't fill your notification shade. Tapping one still opens it.	Instagram'ın her bildirimini kaç tane içerdiğini gösteren tek bir gruba koyar, böylece bildirim panelini doldurmazlar. Birine dokunmak yine onu açar.
 Right away	Hemen
-Set a phone screen lock so Buwin can lock Instagram.	Instagram'ı kilitlemek için ekran kilidi kur.
-Set a phone screen lock so Buwin can lock messages.	Mesajları kilitlemek için ekran kilidi kur.
-Set a phone screen lock so Buwin can lock Saved.	Kaydedilenler'i kilitlemek için ekran kilidi kur.
+Set a phone screen lock so Ruslin can lock Instagram.	Instagram'ı kilitlemek için ekran kilidi kur.
+Set a phone screen lock so Ruslin can lock messages.	Mesajları kilitlemek için ekran kilidi kur.
+Set a phone screen lock so Ruslin can lock Saved.	Kaydedilenler'i kilitlemek için ekran kilidi kur.
 Hides the cards between posts that ask you to rate what you saw.	Gönderiler arasında gördüklerini puanlamanı isteyen kartları gizler.
 Hides the rows of products to shop and live shopping that Instagram puts between posts, and the shop tiles in Explore. Posts with tagged products don't show the shopping bag.	Instagram'ın gönderiler arasına koyduğu alışveriş ürünü satırlarını ve canlı alışverişi, ayrıca Keşfet'teki mağaza kutucuklarını gizler. Ürün etiketli gönderilerde alışveriş çantası görünmez.
 Unlock	Kilidi aç
@@ -633,7 +633,7 @@ Your inbox and chats stay covered until your fingerprint, face or screen lock sa
 Your messages are locked	Mesajların kilitli
 Allow screenshots	Ekran görüntülerine izin ver
 Ghost mode partly changed. Check the switches below.	Hayalet modu kısmen değişti. Aşağıdaki anahtarlara bak.
-Ghost mode partly changed. Check Buwin settings.	Hayalet modu kısmen değişti. Buwin ayarlarına bak.
+Ghost mode partly changed. Check Ruslin settings.	Hayalet modu kısmen değişti. Ruslin ayarlarına bak.
 Don't report screenshots	Ekran görüntülerini bildirme
 Ghost mode	Hayalet modu
 Ghost mode is off, and so is each of its switches.	Hayalet modu kapalı, anahtarlarının her biri de kapalı.
@@ -725,14 +725,14 @@ Descriptions behind an info button	Açıklamalar bilgi düğmesinin arkasında
 Shows each switch by its name alone. Tap the i next to a name to read what it does.	Her anahtarı yalnızca adıyla gösterir. Ne yaptığını okumak için adın yanındaki i'ye dokun.
 Expanded	Genişletildi
 Collapsed	Daraltıldı
-Hide the Buwin row in Instagram's menu	Instagram menüsündeki Buwin satırını gizle
+Hide the Ruslin row in Instagram's menu	Instagram menüsündeki Ruslin satırını gizle
 Settings shortcut on the app icon	Uygulama simgesinde ayarlar kısayolu
 Open settings from the logo	Ayarları logodan aç
-Puts Buwin settings in the menu you get by holding Instagram's icon. Off, it leaves that menu.	Instagram simgesine basılı tutunca açılan menüye Buwin ayarlarını koyar. Kapalıyken bu menüden çıkar.
+Puts Ruslin settings in the menu you get by holding Instagram's icon. Off, it leaves that menu.	Instagram simgesine basılı tutunca açılan menüye Ruslin ayarlarını koyar. Kapalıyken bu menüden çıkar.
 A long press on the Instagram logo at the top of Home opens these settings. Off, the long press goes back to Instagram.	Ana sayfanın üstündeki Instagram logosuna basılı tutmak bu ayarları açar. Kapalıyken basılı tutma yeniden Instagram'a ait olur.
 The last way into these settings stays on.	Bu ayarlara giden son yol açık kalır.
-No other way into Buwin is on, so the row stays in Instagram's menu.	Buwin'ı açan başka bir yol açık değil, bu yüzden satır Instagram'ın menüsünde kalır.
-Instagram's Settings and activity screen leaves out the Buwin row while another way here opens Buwin. With every other way off, the row comes back.	Buraya gelen başka bir yol Buwin'ı açtığı sürece Instagram'ın Ayarlar ve hareketler ekranında Buwin satırı gösterilmez. Diğer bütün yollar kapalıyken satır geri gelir.
+No other way into Ruslin is on, so the row stays in Instagram's menu.	Ruslin'ı açan başka bir yol açık değil, bu yüzden satır Instagram'ın menüsünde kalır.
+Instagram's Settings and activity screen leaves out the Ruslin row while another way here opens Ruslin. With every other way off, the row comes back.	Buraya gelen başka bir yol Ruslin'ı açtığı sürece Instagram'ın Ayarlar ve hareketler ekranında Ruslin satırı gösterilmez. Diğer bütün yollar kapalıyken satır geri gelir.
 Stop loading stories and highlights	Hikayeleri ve öne çıkanları yükleme
 Takes the Comment button and the comment count off the posts in your feed.	Akışındaki gönderilerden Yorum yap düğmesini ve yorum sayısını kaldırır.
 # context: Comments: a second Hide comments switch that takes the Reply button off each comment in a comment sheet (#619). Reply and View more replies are Instagram's own labels under a comment; use this language's Instagram words for them.
@@ -867,8 +867,8 @@ Bio copied	Biyografi kopyalandı
 Copy bio	Biyografiyi kopyala
 Copy username and bio	Kullanıcı adını ve biyografiyi kopyala
 Profile extras button	Profil ekstra düğmesi
-Puts a button next to the three dots on profiles that opens Buwin's profile actions. Needs Save profile picture, View profile picture or Copy username and bio on. The rows in the three-dot menu stay too.	Profillerde üç noktanın yanına Buwin'ın profil eylemlerini açan bir düğme koyar. Profil fotoğrafını kaydet, Profil fotoğrafını görüntüle veya Kullanıcı adını ve biyografiyi kopyala açık olmalı. Üç nokta menüsündeki satırlar da kalır.
-Buwin profile actions	Buwin profil eylemleri
+Puts a button next to the three dots on profiles that opens Ruslin's profile actions. Needs Save profile picture, View profile picture or Copy username and bio on. The rows in the three-dot menu stay too.	Profillerde üç noktanın yanına Ruslin'ın profil eylemlerini açan bir düğme koyar. Profil fotoğrafını kaydet, Profil fotoğrafını görüntüle veya Kullanıcı adını ve biyografiyi kopyala açık olmalı. Üç nokta menüsündeki satırlar da kalır.
+Ruslin profile actions	Ruslin profil eylemleri
 Nothing to do for this profile	Yapılacak bir şey yok
 Couldn't copy the bio	Biyografi kopyalanamadı
 Couldn't open the picture	Fotoğraf açılamadı
@@ -929,9 +929,9 @@ Green	Yeşil
 Teal	Camgöbeği
 Material You	Material You
 Material You needs Android 12 or newer, so Instagram's blue stays.	Material You için Android 12 veya daha yenisi gerekiyor, bu yüzden Instagram mavisi kalıyor.
-# context: Layout switch; it puts Buwin's logo on the screen Android shows while Instagram starts
-Buwin launch screen	Buwin açılış ekranı
-Shows Buwin's logo instead of Instagram's on the screen you see while Instagram starts, on Android 13 and newer. It shows from the next start.	Instagram açılırken gördüğün ekranda Instagram'ın logosu yerine Buwin'ın logosunu gösterir. Android 13 ve sonrasında çalışır. Bir sonraki açılıştan itibaren görünür.
+# context: Layout switch; it puts Ruslin's logo on the screen Android shows while Instagram starts
+Ruslin launch screen	Ruslin açılış ekranı
+Shows Ruslin's logo instead of Instagram's on the screen you see while Instagram starts, on Android 13 and newer. It shows from the next start.	Instagram açılırken gördüğün ekranda Instagram'ın logosu yerine Ruslin'ın logosunu gösterir. Android 13 ve sonrasında çalışır. Bir sonraki açılıştan itibaren görünür.
 # context: Downloads switch under Download feed videos; it adds Download cover to a feed video post's menu
 Download video covers	Video kapaklarını indir
 Adds Download cover to the menu of a feed post with a video, and of a carousel showing one. It saves the still picture shown before the video plays, at its largest size.	Videolu bir akış gönderisinin ve video gösteren bir karuselin menüsüne Kapağı indir ekler. Video oynatılmadan önce görünen hareketsiz görüntüyü en büyük boyutunda kaydeder.
@@ -1029,10 +1029,10 @@ Open a chat in Instagram, then come back here to pin it.	Instagram'da bir sohbet
 %1$s is shown again	%1$s yeniden gösteriliyor
 Pick the playback quality with a tab long press	Sekmeye uzun basarak oynatma kalitesini seç
 Tab long presses keep Instagram's own action. Choose one to pick the playback quality instead.	Sekmelere uzun basmak Instagram işlemini korur. Bunun yerine oynatma kalitesini seçmek için bir sekme seç.
-Long press %1$s to pick the playback quality instead of that tab's usual action. Normal taps and other tabs stay the same. Needs Default playback quality on. If the same tab opens Buwin, that comes first.	Sekmenin normal işlemi yerine oynatma kalitesini seçmek için %1$s üzerine uzun bas. Normal dokunuşlar ve diğer sekmeler aynı kalır. Varsayılan oynatma kalitesi açık olmalı. Aynı sekme Buwin'ı açıyorsa o öncelikli olur.
+Long press %1$s to pick the playback quality instead of that tab's usual action. Normal taps and other tabs stay the same. Needs Default playback quality on. If the same tab opens Ruslin, that comes first.	Sekmenin normal işlemi yerine oynatma kalitesini seçmek için %1$s üzerine uzun bas. Normal dokunuşlar ve diğer sekmeler aynı kalır. Varsayılan oynatma kalitesi açık olmalı. Aynı sekme Ruslin'ı açıyorsa o öncelikli olur.
 Playback quality: %1$s. The next video uses it.	Kalite: %1$s. Sonraki videoda geçerli.
-Couldn't save the quality. Set it in Buwin settings.	Kalite kaydedilemedi. Buwin ayarlarında seç.
-Support Buwin	Buwin'ı destekle
+Couldn't save the quality. Set it in Ruslin settings.	Kalite kaydedilemedi. Ruslin ayarlarında seç.
+Support Ruslin	Ruslin'ı destekle
 Hide the Home tab	Ana Sayfa sekmesini gizle
 Takes Home off the tab bar. Your Start tab opens wherever Home would, so pick one other than Home that's on the bar, or Home stays. Restart Instagram to see the change.	Ana Sayfa'yı sekme çubuğundan kaldırır. Ana Sayfa'nın açılacağı her yerde Başlangıç sekmesi açılır, bu yüzden çubukta olan ve Ana Sayfa olmayan bir Başlangıç sekmesi seç, yoksa Ana Sayfa kalır. Değişikliği görmek için Instagram'ı yeniden başlat.
 Hide the Search tab	Ara sekmesini gizle
@@ -1177,8 +1177,8 @@ Full screen Messages	Tam ekran Mesajlar
 Hides the status bar and the navigation bar while your messages or a chat shows. Swipe in from the edge to bring them back for a moment. Back and the keyboard work as usual.	Mesajların veya bir sohbet görünürken durum çubuğunu ve gezinme çubuğunu gizler. Kısa süreliğine geri getirmek için kenardan içeri kaydır. Geri ve klavye her zamanki gibi çalışır.
 Hide Notes on profile pictures	Profil fotoğraflarındaki Notları gizle
 Takes the Notes bubble off profile pictures, yours included. Notes in Messages stay as they are.	Notlar balonunu profil fotoğraflarından kaldırır, seninki dahil. Mesajlar'daki Notlar olduğu gibi kalır.
-# context: the line that opens a category's page in Buwin settings, under the page title
-How you open Buwin and lay out settings.	Buwin'ı açma ve ayarları düzenleme.
+# context: the line that opens a category's page in Ruslin settings, under the page title
+How you open Ruslin and lay out settings.	Ruslin'ı açma ve ayarları düzenleme.
 Hide ads and share less with Instagram.	Reklamları gizle ve Instagram ile daha az bilgi paylaş.
 Choose what Home shows and how it behaves.	Ana Sayfa'nın ne gösterdiğini ve nasıl davrandığını seç.
 Control where Meta AI appears.	Meta AI'ın nerede görüneceğini seç.
@@ -1198,10 +1198,10 @@ Save photos, videos and more, and choose where they go.	Fotoğraf, video ve daha
 Stop background work Instagram doesn't need.	Instagram'ın ihtiyaç duymadığı arka plan işlerini durdur.
 Stop Instagram from saying this version is too old.	Instagram'ın bu sürümün çok eski olduğunu söylemesini engelle.
 Chosen when you patched, so Pause leaves them on. Patch again to change them.	Yamalarken seçildi, bu yüzden Duraklatma bunları kapatmaz. Değiştirmek için yeniden yamala.
-Save your Buwin choices to a file, or bring them back.	Buwin seçimlerini bir dosyaya kaydet ya da geri getir.
+Save your Ruslin choices to a file, or bring them back.	Ruslin seçimlerini bir dosyaya kaydet ya da geri getir.
 Your version, the source code and licenses.	Sürümün, kaynak kodu ve lisanslar.
 Open settings with a long press on your profile's menu	Profilinin menüsüne uzun basarak ayarları aç
-A long press on the menu button, the three lines at the top right of your own profile, opens Buwin. A tap still opens Instagram's menu, and other profiles stay the same.	Kendi profilinin sağ üstündeki üç çizgili menü düğmesine uzun basmak Buwin'ı açar. Dokunmak yine Instagram'ın menüsünü açar ve diğer profiller aynı kalır.
+A long press on the menu button, the three lines at the top right of your own profile, opens Ruslin. A tap still opens Instagram's menu, and other profiles stay the same.	Kendi profilinin sağ üstündeki üç çizgili menü düğmesine uzun basmak Ruslin'ı açar. Dokunmak yine Instagram'ın menüsünü açar ve diğer profiller aynı kalır.
 Hide the top bar on the Reels tab	Reels sekmesindeki üst çubuğu gizle
 Takes away the row at the top of the Reels tab, with the Reels title, the camera button and anything else Instagram puts there. Reels you open from a profile, a post or a chat keep theirs. The camera still opens from Home.	Reels sekmesinin en üstündeki satırı, Reels başlığı, kamera düğmesi ve Instagram'ın oraya koyduğu diğer her şeyle birlikte kaldırır. Bir profilden, gönderiden veya sohbetten açtığın reels'ler bu satırı korur. Kamera Ana sayfadan açılmaya devam eder.
 Hide the top bar on other reels	Diğer reels'lerde üst çubuğu gizle
@@ -1252,10 +1252,10 @@ Hide the pause icon on reels	Reels'te duraklatma simgesini gizle
 A paused reel shows just its frame, without the big pause icon and the sound button over it. Tap the reel to play it again.	Duraklatılan bir reel, üzerinde büyük duraklatma simgesi ve ses düğmesi olmadan yalnızca karesini gösterir. Yeniden oynatmak için reel'e dokun.
 Keep clear mode on	Temiz mod açık kalsın
 Turn on Instagram's clear mode on a reel and the next reels open in it too. Leave clear mode yourself and the next reels show their buttons again.	Bir reel'de Instagram'ın temiz modunu aç, sonraki reels'ler de bu modda açılır. Temiz moddan kendin çıkarsan sonraki reels'ler düğmelerini yeniden gösterir.
-# context: Reels settings: a switch under Keep clear mode on (#138). Clear mode is the name used for Instagram's own mode that hides a reel's buttons; Allow screenshots is Buwin's switch of that name
+# context: Reels settings: a switch under Keep clear mode on (#138). Clear mode is the name used for Instagram's own mode that hides a reel's buttons; Allow screenshots is Ruslin's switch of that name
 Start every reel in clear mode	Her reel'i temiz modda başlat
 Reels open in clear mode from the first one, with no tap. Leave it yourself and the next reels show their buttons again. Instagram blocks screenshots in clear mode unless Allow screenshots is on.	Reels'ler ilkinden itibaren dokunmadan temiz modda açılır. Temiz moddan kendin çıkarsan sonraki reels'ler düğmelerini yeniden gösterir. Ekran görüntülerine izin ver açık değilse Instagram temiz modda ekran görüntülerini engeller.
-# context: Reels settings: a switch under Start every reel in clear mode (#480). It stops the short vibration Instagram plays when a reel opens in clear mode; Keep clear mode on is Buwin's switch of that name, so use the same words as that row
+# context: Reels settings: a switch under Start every reel in clear mode (#480). It stops the short vibration Instagram plays when a reel opens in clear mode; Keep clear mode on is Ruslin's switch of that name, so use the same words as that row
 Don't vibrate in clear mode	Temiz modda titreşim olmasın
 Stops the short buzz Instagram plays when a reel opens in clear mode. With Keep clear mode on, that's every swipe.	Bir reel temiz modda açıldığında Instagram'ın yaptığı kısa titreşimi durdurur. Temiz mod açık kalsın açıkken bu her kaydırmada olur.
 # context: Reels settings: a switch under Don't vibrate in clear mode (#480). It keeps the seek bar on screen in clear mode; seek bar and clear mode use the same words as Keep a seek bar and Keep clear mode on
@@ -1263,14 +1263,14 @@ Always show seek bar in clear mode	Temiz modda ilerleme çubuğu hep görünsün
 Keeps the seek bar on a reel in clear mode, and you can still drag it, while the other buttons stay hidden. Short reels get a bar too, in clear mode or not.	Temiz moddaki bir reel'de ilerleme çubuğunu tutar ve onu sürükleyebilirsin, diğer düğmeler gizli kalır. Kısa reel'lerde de, temiz modda olsun olmasın, çubuk görünür.
 Unlock with	Kilidi şununla aç
 Phone lock	Telefon kilidi
-Buwin PIN	Buwin PIN'i
+Ruslin PIN	Ruslin PIN'i
 A PIN you set here unlocks your messages, in place of your screen lock. It can't be recovered, only cleared by clearing Instagram's storage.	Burada belirlediğin PIN, ekran kilidi yerine mesajlarının kilidini açar. Geri alınamaz, ancak Instagram'ın depolamasını temizleyerek kaldırılır.
 Your fingerprint, face or screen lock unlocks your messages.	Telefonunun parmak izi, yüz veya ekran kilidi mesajlarının kilidini açar.
 Fingerprint or face only	Yalnızca parmak izi veya yüz
 Only your fingerprint or face unlocks your messages. If the phone has none set up, your screen lock does.	Mesajlarının kilidini yalnızca parmak izin veya yüzün açar. Telefonda hiçbiri ayarlı değilse ekran kilidin açar.
 Add a fingerprint or face in your phone's settings first.	Önce telefonunun ayarlarından bir parmak izi veya yüz ekle.
 This phone has no fingerprint or face unlock to use.	Bu telefonda kullanılabilecek bir parmak izi veya yüz kilidi yok.
-Your phone won't let Buwin use your fingerprint or face right now. Check its fingerprint and face settings.	Telefonun şu an Buwin'ın parmak izini veya yüzünü kullanmasına izin vermiyor. Parmak izi ve yüz ayarlarına bak.
+Your phone won't let Ruslin use your fingerprint or face right now. Check its fingerprint and face settings.	Telefonun şu an Ruslin'ın parmak izini veya yüzünü kullanmasına izin vermiyor. Parmak izi ve yüz ayarlarına bak.
 Set or change the 4 to 8 digit PIN. It stays on this phone and isn't in a backup.	4 ile 8 haneli PIN'i belirle veya değiştir. Bu telefonda kalır, yedeğe girmez.
 PIN saved.	PIN kaydedildi.
 PIN	PIN
@@ -1284,7 +1284,7 @@ Set a PIN	PIN belirle
 Use 4 to 8 digits.	4 ile 8 rakam kullan.
 The PINs don't match.	PIN'ler eşleşmiyor.
 Couldn't save the PIN.	PIN kaydedilemedi.
-The PIN can't be recovered. To remove it, clear Instagram's storage in Android's app settings. That signs you out and resets Buwin's settings. A saved settings backup brings the rest back, but not the PIN.	PIN geri alınamaz. Kaldırmak için Android uygulama ayarlarında Instagram'ın depolamasını temizle. Bu, oturumunu kapatır ve Buwin ayarlarını sıfırlar. Kayıtlı bir ayar yedeği geri kalanı getirir, ama PIN'i getirmez.
+The PIN can't be recovered. To remove it, clear Instagram's storage in Android's app settings. That signs you out and resets Ruslin's settings. A saved settings backup brings the rest back, but not the PIN.	PIN geri alınamaz. Kaldırmak için Android uygulama ayarlarında Instagram'ın depolamasını temizle. Bu, oturumunu kapatır ve Ruslin ayarlarını sıfırlar. Kayıtlı bir ayar yedeği geri kalanı getirir, ama PIN'i getirmez.
 Open app info	Uygulama bilgisini aç
 Hide 'Are you interested?' bubbles	'Bu gönderiyle ilgileniyor musun?' sorularını gizle
 Hides the bubble under a post that asks 'Are you interested in this post?' with Not interested and Interested buttons. Nothing is answered for you.	Bir gönderinin altında 'Bu gönderiyle ilgileniyor musun?' diye soran, İlgilenmiyorum ve İlgileniyorum düğmeleri olan balonu gizler. Senin yerine hiçbir şey yanıtlanmaz.
@@ -1316,10 +1316,10 @@ Peek at the next carousel page	Sonraki kaydırmalı sayfaya göz at
 A carousel post's page sits a little in from the edges, with the start of the next page showing at the right.	Kaydırmalı bir gönderinin sayfası kenarlardan biraz içeride durur ve sağda sonraki sayfanın başı görünür.
 Large	Büyük
 Small	Küçük
-# context: a toast shown once when safe mode has paused Buwin on its own after crashes at start
-Instagram kept crashing, so Buwin paused itself.	Instagram sürekli çöktü, Buwin duraklatıldı.
-# context: the second toast after safe mode paused Buwin, saying where to turn it back on
-Turn it back on in Buwin settings.	Buwin ayarlarından yeniden aç.
+# context: a toast shown once when safe mode has paused Ruslin on its own after crashes at start
+Instagram kept crashing, so Ruslin paused itself.	Instagram sürekli çöktü, Ruslin duraklatıldı.
+# context: the second toast after safe mode paused Ruslin, saying where to turn it back on
+Turn it back on in Ruslin settings.	Ruslin ayarlarından yeniden aç.
 # context: a toast when a save couldn't reach Instagram's servers or the connection dropped
 Download failed. Check your connection and try again.	İndirme başarısız oldu. Bağlantını kontrol edip tekrar dene.
 # context: a toast when a save arrived incomplete or couldn't be written to the phone
@@ -1336,7 +1336,7 @@ Forgets everything Skip what's already saved remembers, for all your accounts. Y
 Download history cleared.	İndirme geçmişi silindi.
 Couldn't clear the download history. Try again.	İndirme geçmişi silinemedi. Tekrar dene.
 Loading the picture...	Fotoğraf yükleniyor...
-# context: the settings row right above Support Buwin that opens a new bug report on GitHub
+# context: the settings row right above Support Ruslin that opens a new bug report on GitHub
 Report a problem	Sorun bildir
 Opens a GitHub report with your versions and settings filled in. Add what happened.	Sürümlerin ve ayarların önceden doldurulmuş bir GitHub raporu açar. Ne olduğunu ekle.
 Hide the reply bar on reels from chats	Sohbetlerden açılan reels'te yanıt çubuğunu gizle
@@ -1454,18 +1454,18 @@ Ghost mode needs at least one switch to turn.	Hayalet modu için en az bir anaht
 # context: Ghost mode: turning it on or off with a long press on a tab (#255). %1$s is a tab's name
 Turn Ghost mode on or off with a tab long press	Sekmeye uzun basarak Hayalet modunu aç veya kapat
 Tab long presses keep Instagram's own action. Choose one to turn Ghost mode on or off instead.	Sekmelere uzun basmak Instagram işlemini korur. Bunun yerine Hayalet modunu açıp kapatmak için bir sekme seç.
-Long press %1$s to turn Ghost mode on or off instead of that tab's usual action, and a toast says which way it went. Normal taps and other tabs stay the same. If the same tab opens Buwin or picks the playback quality, that comes first.	Sekmenin normal işlemi yerine Hayalet modunu açıp kapatmak için %1$s üzerine uzun bas, kısa bir bildirim hangi yöne gittiğini söyler. Normal dokunuşlar ve diğer sekmeler aynı kalır. Aynı sekme Buwin'ı açıyor ya da oynatma kalitesini seçiyorsa o öncelikli olur.
-# context: Profiles: opening Your saved profiles with a long press on a tab (#629). %1$s is a tab's name; Saved profiles is Buwin's switch of that name
+Long press %1$s to turn Ghost mode on or off instead of that tab's usual action, and a toast says which way it went. Normal taps and other tabs stay the same. If the same tab opens Ruslin or picks the playback quality, that comes first.	Sekmenin normal işlemi yerine Hayalet modunu açıp kapatmak için %1$s üzerine uzun bas, kısa bir bildirim hangi yöne gittiğini söyler. Normal dokunuşlar ve diğer sekmeler aynı kalır. Aynı sekme Ruslin'ı açıyor ya da oynatma kalitesini seçiyorsa o öncelikli olur.
+# context: Profiles: opening Your saved profiles with a long press on a tab (#629). %1$s is a tab's name; Saved profiles is Ruslin's switch of that name
 Open Saved profiles with a tab long press	Sekmeye uzun basarak Kaydedilen profilleri aç
 Tab long presses keep Instagram's own action. Choose one to open Saved profiles instead.	Sekmelere uzun basmak Instagram işlemini korur. Bunun yerine Kaydedilen profilleri açmak için bir sekme seç.
-Long press %1$s to open Your saved profiles instead of that tab's usual action. Normal taps and other tabs stay the same. Needs Saved profiles on. If the same tab opens Buwin, picks the playback quality or turns Ghost mode, that comes first.	Sekmenin normal işlemi yerine Kaydettiğin profilleri açmak için %1$s üzerine uzun bas. Normal dokunuşlar ve diğer sekmeler aynı kalır. Kaydedilen profiller açık olmalı. Aynı sekme Buwin'ı açıyor, oynatma kalitesini seçiyor ya da Hayalet modunu değiştiriyorsa o öncelikli olur.
+Long press %1$s to open Your saved profiles instead of that tab's usual action. Normal taps and other tabs stay the same. Needs Saved profiles on. If the same tab opens Ruslin, picks the playback quality or turns Ghost mode, that comes first.	Sekmenin normal işlemi yerine Kaydettiğin profilleri açmak için %1$s üzerine uzun bas. Normal dokunuşlar ve diğer sekmeler aynı kalır. Kaydedilen profiller açık olmalı. Aynı sekme Ruslin'ı açıyor, oynatma kalitesini seçiyor ya da Hayalet modunu değiştiriyorsa o öncelikli olur.
 # context: Feed > switch and its summary under Start Home on Following; Favorites is Instagram's Home feed choice of that name, Search and Messages are Instagram's tabs (#643)
 Keep the tab bar on Favorites	Sekme çubuğunu Favoriler'de tut
 Instagram hides the tab bar when Favorites opens from the top of Home. This keeps it, so Search and Messages stay a tap away.	Favoriler Ana Sayfa'nın üstünden açılınca Instagram sekme çubuğunu gizler. Bu seçenek çubuğu tutar, böylece Ara ve Mesajlar bir dokunuş uzakta kalır.
-# context: Feed: opening Instagram's Favorites feed with a long press on a tab (#643). %1$s is a tab's name; Saved profiles is Buwin's switch of that name
+# context: Feed: opening Instagram's Favorites feed with a long press on a tab (#643). %1$s is a tab's name; Saved profiles is Ruslin's switch of that name
 Open Favorites with a tab long press	Sekmeye uzun basarak Favoriler'i aç
 Tab long presses keep Instagram's own action. Choose one to open Favorites instead.	Sekmelere uzun basmak Instagram işlemini korur. Bunun yerine Favoriler'i açmak için bir sekme seç.
-Long press %1$s to open Favorites instead of that tab's usual action. Normal taps and other tabs stay the same. If the same tab opens Buwin, picks the playback quality, turns Ghost mode or opens Saved profiles, that comes first.	Sekmenin normal işlemi yerine Favoriler'i açmak için %1$s üzerine uzun bas. Normal dokunuşlar ve diğer sekmeler aynı kalır. Aynı sekme Buwin'ı açıyor, oynatma kalitesini seçiyor, Hayalet modunu değiştiriyor ya da Kaydedilen profilleri açıyorsa o öncelikli olur.
+Long press %1$s to open Favorites instead of that tab's usual action. Normal taps and other tabs stay the same. If the same tab opens Ruslin, picks the playback quality, turns Ghost mode or opens Saved profiles, that comes first.	Sekmenin normal işlemi yerine Favoriler'i açmak için %1$s üzerine uzun bas. Normal dokunuşlar ve diğer sekmeler aynı kalır. Aynı sekme Ruslin'ı açıyor, oynatma kalitesini seçiyor, Hayalet modunu değiştiriyor ya da Kaydedilen profilleri açıyorsa o öncelikli olur.
 Buttons on the share sheet	Paylaşım sayfasındaki düğmeler
 Every button under the people on the share sheet shows. Untick the ones you don't use.	Paylaşım sayfasında kişilerin altındaki tüm düğmeler görünür. Kullanmadıklarının işaretini kaldır.
 Left off the share sheet: %1$s.	Paylaşım sayfasından çıkarıldı: %1$s.
@@ -1573,7 +1573,7 @@ Every row of Instagram's Settings and activity shows. Untick the ones you don't 
 %1$d rows are left off Instagram's Settings and activity.	Instagram'ın Ayarlar ve hareketler ekranından %1$d satır kaldırıldı.
 Open Settings and activity in Instagram once, then come back here. Its rows show up in this list to untick.	Instagram'da Ayarlar ve hareketler ekranını bir kez aç, sonra buraya dön. O ekranın satırları işaretini kaldırman için bu listede görünür.
 Date in backup file names	Yedek dosyası adlarında tarih
-Add the current date and time when exporting settings. Off keeps Buwin-settings.json.	Ayarları dışa aktarırken geçerli tarih ve saati ekler. Kapalıyken Buwin-settings.json korunur.
+Add the current date and time when exporting settings. Off keeps Ruslin-settings.json.	Ayarları dışa aktarırken geçerli tarih ve saati ekler. Kapalıyken Ruslin-settings.json korunur.
 %1$s is the post's shortcode. Stories and unknown posts leave it out. Using it also names photos.	%1$s gönderinin kısa kodudur. Hikâyelerde ve bilinmeyen gönderilerde boş bırakılır. Bu alan kullanıldığında şablon fotoğrafları da adlandırır.
 Videos and photos use %1$s. Unknown codes are left out.	Videolar ve fotoğraflar %1$s kullanır. Bilinmeyen kodlar atlanır.
 Tab bar layout	Sekme çubuğu düzeni
@@ -1586,11 +1586,11 @@ Instagram picks the tab bar for your account, and it can switch between the two 
 Group or mute Instagram's notifications, and take suggestions off the Notifications page.	Instagram bildirimlerini grupla ya da sessize al ve önerileri Bildirimler sayfasından kaldır.
 Take suggestions and Featured off the Notifications page.	Önerileri ve Öne Çıkanlar'ı Bildirimler sayfasından kaldır.
 Version warnings	Sürüm uyarıları
-Pause Buwin, lock these settings, or make a report when something breaks.	Buwin'u duraklat, bu ayarları kilitle veya bir sorun olduğunda rapor oluştur.
+Pause Ruslin, lock these settings, or make a report when something breaks.	Ruslin'u duraklat, bu ayarları kilitle veya bir sorun olduğunda rapor oluştur.
 Choose a folder	Klasör seç
 Saves go to Movies and Pictures. Pick any folder instead, a hidden one too, and every photo and video goes there.	Kaydedilenler Movies ve Pictures klasörlerine gider. Bunun yerine gizli olanlar dahil herhangi bir klasör seç, her fotoğraf ve video oraya gitsin.
 Photos and videos go to %1$s. Tap to pick another folder.	Fotoğraflar ve videolar %1$s klasörüne gider. Başka bir klasör seçmek için dokun.
-Buwin can't reach %1$s anymore, so saves go to Movies and Pictures. Pick the folder again.	Buwin artık %1$s klasörüne erişemiyor, bu yüzden kaydedilenler Movies ve Pictures klasörlerine gidiyor. Klasörü yeniden seç.
+Ruslin can't reach %1$s anymore, so saves go to Movies and Pictures. Pick the folder again.	Ruslin artık %1$s klasörüne erişemiyor, bu yüzden kaydedilenler Movies ve Pictures klasörlerine gidiyor. Klasörü yeniden seç.
 Use Movies and Pictures	Movies ve Pictures kullan
 Stop using the folder you picked. Saves go back to Movies and Pictures.	Seçtiğin klasörü kullanmayı bırak. Kaydedilenler yeniden Movies ve Pictures klasörlerine gider.
 Couldn't use that folder. Saves go where they did.	O klasör kullanılamadı. Kayıtlar eski yere gidiyor.
@@ -1620,7 +1620,7 @@ Stops the notification types you tick, even ones Instagram's own notification se
 Instagram hasn't set up its notification types on this phone yet. Open Instagram once, then come back here.	Instagram bu telefonda bildirim türlerini henüz ayarlamadı. Instagram'ı bir kez aç, sonra buraya dön.
 Unmute all	Tümünün sesini aç
 Settings button on Home's header	Ana sayfa üstünde Ayarlar düğmesi
-Adds a gear at the top of Home that opens Buwin settings. Restart Instagram to see the change.	Ana sayfanın üstüne Buwin ayarlarını açan bir dişli ekler. Değişikliği görmek için Instagram'ı yeniden başlat.
+Adds a gear at the top of Home that opens Ruslin settings. Restart Instagram to see the change.	Ana sayfanın üstüne Ruslin ayarlarını açan bir dişli ekler. Değişikliği görmek için Instagram'ı yeniden başlat.
 Download button on stories	Hikayelerde indirme düğmesi
 Puts a Download button at the top of a story, beside the three dots. One tap saves the photo or video in front, the same as Download in the menu.	Bir hikayenin üstüne, üç noktanın yanına bir indirme düğmesi koyar. Tek dokunuş, menüdeki İndir gibi önündeki fotoğrafı veya videoyu kaydeder.
 Start reels muted	Reel'leri sessiz başlat
@@ -1748,7 +1748,7 @@ Stop videos looping	Videoları tekrarlama
 Feed videos and reels stop at their last frame instead of playing again. Reels still loop while auto scroll is on, so it can move on.	Akıştaki videolar ve reels videoları yeniden oynatılmak yerine son karelerinde durur. Otomatik kaydırma açıkken reels videoları bir sonrakine geçebilmesi için tekrarlanmaya devam eder.
 Not used while you've picked a folder. Saves go there.	Bir klasör seçiliyken kullanılmaz. Her şey o klasöre kaydedilir.
 All	Tümü
-# context: names of the groups the settings categories fall into, shown over each group on the list of categories and on the chips above it next to All (#642): privacy, what the app shows, media and storage, how the app looks, and App for Buwin's own updates, backup, pause and about
+# context: names of the groups the settings categories fall into, shown over each group on the list of categories and on the chips above it next to All (#642): privacy, what the app shows, media and storage, how the app looks, and App for Ruslin's own updates, backup, pause and about
 Privacy	Gizlilik
 Content	İçerik
 Media and storage	Medya ve depolama
@@ -1761,10 +1761,10 @@ Tap to see all %1$d, by kind or by search.	%1$d kaydın tümünü türe göre ve
 Instagram gradient on dark	Koyu üzerinde Instagram gradyanı
 Retro Instagram	Retro Instagram
 Menu button on Home's header	Ana sayfa üstünde menü düğmesi
-Adds a menu button at the top of Home with your viewing history, Ghost mode and Buwin settings. Restart Instagram to see the change.	Ana sayfanın üstüne görüntüleme geçmişin, Hayalet modu ve Buwin ayarlarını içeren bir menü düğmesi ekler. Değişikliği görmek için Instagram'ı yeniden başlat.
+Adds a menu button at the top of Home with your viewing history, Ghost mode and Ruslin settings. Restart Instagram to see the change.	Ana sayfanın üstüne görüntüleme geçmişin, Hayalet modu ve Ruslin ayarlarını içeren bir menü düğmesi ekler. Değişikliği görmek için Instagram'ı yeniden başlat.
 History button on Home's header	Ana sayfa üstünde geçmiş düğmesi
 Adds a clock at the top of Home that opens your viewing history in one tap. Restart Instagram to see the change.	Ana sayfanın üstüne görüntüleme geçmişini tek dokunuşla açan bir saat ekler. Değişikliği görmek için Instagram'ı yeniden başlat.
-Buwin menu	Buwin menüsü
+Ruslin menu	Ruslin menüsü
 Seek bar button on feed videos	Akış videolarında ilerleme çubuğu düğmesi
 Adds a small button at the bottom left of a feed video that shows or hides its seek bar. It works with Seek bar on feed videos on or off.	Akış videosunun sol altına ilerleme çubuğunu gösteren veya gizleyen küçük bir düğme ekler. Akış videolarında ilerleme çubuğu açık da olsa kapalı da olsa çalışır.
 Seek bar	İlerleme çubuğu
@@ -1819,7 +1819,7 @@ Remove from Stories priority	Hikaye önceliğinden çıkar
 Added to Stories priority	Hikaye önceliğine eklendi
 Removed from Stories priority	Hikaye önceliğinden çıkarıldı
 Stories priority didn't change	Hikaye önceliği değişmedi
-# context: last sentence of the Stories priority summary in Buwin settings > Stories; names the menu row Add to Stories priority (#641)
+# context: last sentence of the Stories priority summary in Ruslin settings > Stories; names the menu row Add to Stories priority (#641)
 To add someone, tap Add to Stories priority in their story's menu.	Birini eklemek için hikayesinin menüsünde Hikaye önceliğine ekle'ye dokun.
 # context: Stories switch Stories priority, its summary, the Priority accounts row, its dialog message and the row's summaries (none, one account, several accounts) (#451)
 Stories priority	Hikaye önceliği
@@ -1861,10 +1861,10 @@ That isn't a picture.	Bu bir resim değil.
 That picture is over %1$d MB.	Bu resim %1$d MB'tan büyük.
 Couldn't save the picture.	Resim kaydedilemedi.
 Open a chat, tap the clock button next to the call buttons at the top, or long press the chat's name, and pick Jump to the first message or Jump to a date. The chat loads its older messages on its own, with a count and a Cancel button.	Bir sohbet aç, üstte arama düğmelerinin yanındaki saat düğmesine dokun ya da sohbetin adına uzun bas, sonra İlk mesaja atla veya Bir tarihe atla seçeneğini seç. Sohbet eski mesajlarını kendisi yükler, bir sayaç ve İptal düğmesi gösterir.
-Open a chat, tap the clock button next to the call buttons at the top, or long press the chat's name, and pick Export chat. The whole chat is saved as a text file in Downloads, Buwin folder, one line per message.	Bir sohbet aç, üstte arama düğmelerinin yanındaki saat düğmesine dokun ya da sohbetin adına uzun bas, sonra Sohbeti dışa aktar seçeneğini seç. Sohbetin tamamı İndirilenler içindeki Buwin klasörüne metin dosyası olarak kaydedilir, her mesaj bir satırdır.
+Open a chat, tap the clock button next to the call buttons at the top, or long press the chat's name, and pick Export chat. The whole chat is saved as a text file in Downloads, Ruslin folder, one line per message.	Bir sohbet aç, üstte arama düğmelerinin yanındaki saat düğmesine dokun ya da sohbetin adına uzun bas, sonra Sohbeti dışa aktar seçeneğini seç. Sohbetin tamamı İndirilenler içindeki Ruslin klasörüne metin dosyası olarak kaydedilir, her mesaj bir satırdır.
 Instagram stopped loading older messages.	Instagram eski mesajları yüklemeyi bıraktı.
 Black settings page	Siyah ayarlar sayfası
-Black rows and dialogs, with Buwin's name at the top.	Siyah satırlar ve pencereler, üstte Buwin adıyla.
+Black rows and dialogs, with Ruslin's name at the top.	Siyah satırlar ve pencereler, üstte Ruslin adıyla.
 Mark as read	Okundu olarak işaretle
 Nothing to mark as read	Okundu yapılacak bir şey yok
 Mark as read button in chats	Sohbetlerde Okundu olarak işaretle düğmesi
@@ -1872,7 +1872,7 @@ A check mark shows at the top of a chat while it hasn't told the other person yo
 # context: a switch on the Messages page and the eye it adds to a chat's header (#13). "Seen" is Instagram's own read receipt label in a chat. A tap on the eye opens a menu with the three rows after the summary; the toasts and the eye's spoken label say what the chat does now.
 Choose Seen in each chat	Her sohbette Görüldü'yü seç
 An eye at the top of each chat holds or sends Seen in that chat alone, whatever Read messages without the seen receipt says. Changing it doesn't send anything by itself.	Her sohbetin üstündeki göz, Mesajları görüldü bilgisi olmadan oku ne derse desin, Görüldü'yü yalnızca o sohbette tutar ya da gönderir. Değiştirmek kendi başına hiçbir şey göndermez.
-Use the Buwin setting	Buwin ayarını kullan
+Use the Ruslin setting	Ruslin ayarını kullan
 Hold Seen in this chat	Bu sohbette Görüldü'yü tut
 Send Seen in this chat	Bu sohbette Görüldü'yü gönder
 Seen held in this chat	Bu sohbette Görüldü tutuluyor
@@ -1967,12 +1967,12 @@ Attachment	Ek
 Send	Gönder
 Dim stories too	Hikayeleri de karart
 Burn-in guard also fades the top and bottom of a story while you watch without touching, the eye button too. Any tap brings them back.	Ekran yanığı koruması, dokunmadan izlerken bir hikayenin üstünü ve altını da soldurur, göz tuşu dahil. Herhangi bir dokunuş geri getirir.
-# context: Reels settings: a switch for a speed icon beside each reel that opens a list of speeds, after Copy text button on reels (#480). Keep the reel speed is Buwin's switch of that name
+# context: Reels settings: a switch for a speed icon beside each reel that opens a list of speeds, after Copy text button on reels (#480). Keep the reel speed is Ruslin's switch of that name
 Speed button on reels	Reels'te hız düğmesi
 Puts a speed icon beside a reel. Tap it to pick a speed from 0.5x to 3x. With Keep the reel speed on, the next reels play at it too.	Bir reel'in yanına hız simgesi koyar. 0,5x ile 3x arasında bir hız seçmek için dokun. Reel hızını koru açıksa sonraki reel'ler de bu hızda oynar.
 Speed in the reel menu	Reel menüsünde hız
 Adds Playback speed to the menu a reel's three dots open. Pick a speed there from 0.5x to 3x. With Keep the reel speed on, the next reels play at it too.	Bir reel'in üç noktasının açtığı menüye Oynatma hızı ekler. Orada 0,5x ile 3x arasında bir hız seç. Reel hızını koru açıksa sonraki reel'ler de bu hızda oynar.
-# context: Reels settings: a switch for an icon beside each reel that does what Instagram's own Full screen row in the reel's menu does (#480). Full screen is Instagram's term for it (bundled 453 string packs: Vollbild, pantalla completa, layar penuh, schermo intero, 전체 화면, tela cheia, tam ekran, toàn màn hình, 全螢幕); Start every reel in clear mode is Buwin's switch of that name
+# context: Reels settings: a switch for an icon beside each reel that does what Instagram's own Full screen row in the reel's menu does (#480). Full screen is Instagram's term for it (bundled 453 string packs: Vollbild, pantalla completa, layar penuh, schermo intero, 전체 화면, tela cheia, tam ekran, toàn màn hình, 全螢幕); Start every reel in clear mode is Ruslin's switch of that name
 Full screen button on reels	Reels'te tam ekran düğmesi
 Puts a Full screen icon beside a reel, so one tap does what Full screen in its menu does. Start every reel in clear mode opens every reel that way.	Bir reel'in yanına Tam ekran simgesi koyar, böylece tek dokunuş menüsündeki Tam ekran ile aynı işi yapar. Her reel'i temiz modda başlat her reel'i böyle açar.
 # context: TalkBack label of the speed icon beside a reel (#480)
@@ -2055,7 +2055,7 @@ Custom	Özel
 # context: a row under Accent color where a color is typed as hex
 Custom color	Özel renk
 # context: the Custom color dialog's message
-A color as six hex digits, like #4A6B82. Buwin makes it darker or lighter where text needs it. Restart Instagram to see it.	Altı onaltılık basamaklı bir renk, örneğin #4A6B82. Buwin, yazının gerektiği yerde onu koyulaştırır ya da açar. Görmek için Instagram'ı yeniden başlat.
+A color as six hex digits, like #4A6B82. Ruslin makes it darker or lighter where text needs it. Restart Instagram to see it.	Altı onaltılık basamaklı bir renk, örneğin #4A6B82. Ruslin, yazının gerektiği yerde onu koyulaştırır ya da açar. Görmek için Instagram'ı yeniden başlat.
 # context: the Custom color row's summary when nothing is typed yet
 None yet. Custom stays Instagram's blue until you type one.	Henüz yok. Bir renk yazana kadar Özel, Instagram mavisi olarak kalır.
 # context: shown under the Custom color field when what's typed isn't a color
@@ -2158,7 +2158,7 @@ Stop looping this video	Bu videoyu tekrarlamayı durdur
 Looping this video	Bu video tekrarlanıyor
 This video plays once	Bu video bir kez oynatılır
 Loop didn't change	Tekrar değişmedi
-# context: second sentence of the Stop videos looping summary in Buwin settings > Playback; names the menu row Loop this video (#610)
+# context: second sentence of the Stop videos looping summary in Ruslin settings > Playback; names the menu row Loop this video (#610)
 To loop one video anyway, tap Loop this video in its menu.	Yine de tek bir videoyu tekrarlamak için menüsünde Bu videoyu tekrarla'ya dokun.
 # context: row in a story's three-dot menu while Loop a story is off; makes only the story on screen play again from the start when it ends (#610)
 Loop this story	Bu hikayeyi tekrarla
@@ -2166,17 +2166,17 @@ Stop looping this story	Bu hikayeyi tekrarlamayı durdur
 # context: toasts after tapping Loop this story or Stop looping this story (#610)
 Looping this story	Bu hikaye tekrarlanıyor
 This story plays once	Bu hikaye bir kez oynatılır
-# context: last sentence of the Loop a story summary in Buwin settings > Stories; names the menu row Loop this story (#610)
+# context: last sentence of the Loop a story summary in Ruslin settings > Stories; names the menu row Loop this story (#610)
 To loop one story, tap Loop this story in its menu.	Tek bir hikayeyi tekrarlamak için menüsünde Bu hikayeyi tekrarla'ya dokun.
-# context: switch in Buwin settings > Feed; removes posts whose author is a business or creator (professional) Instagram account from Home (#579)
+# context: switch in Ruslin settings > Feed; removes posts whose author is a business or creator (professional) Instagram account from Home (#579)
 Hide posts from business and creator accounts	İşletme ve içerik üreticisi hesaplarının gönderilerini gizle
 Removes posts by business and creator accounts from Home and Following, friends who use one included. Pull down on Home to refresh after changing it.	İşletme ve içerik üreticisi hesaplarının gönderilerini, bu hesaplardan birini kullanan arkadaşların dahil, Ana Sayfa'dan ve Takip Edilenler'den kaldırır. Değiştirdikten sonra yenilemek için Ana Sayfa'yı aşağı çek.
 # context: added after the summary of Hide posts from business and creator accounts; Favorites is the feed of accounts you picked at the top of Home (#579)
 Favorites still shows them.	Favoriler onları göstermeye devam eder.
-# context: switch in Buwin settings > Profiles; keeps the username, bio and profile picture of each profile opened, on the phone, and says when one changed (#611)
+# context: switch in Ruslin settings > Profiles; keeps the username, bio and profile picture of each profile opened, on the phone, and says when one changed (#611)
 Keep profile history	Profil geçmişi tut
 Remembers the username, bio and profile picture of each profile you open, on this phone only, and tells you when one changed since your last visit. Pictures are copied from Instagram's image servers. Turn it off and it stops at once.	Açtığın her profilin kullanıcı adını, biyografisini ve profil fotoğrafını yalnızca bu telefonda hatırlar ve son ziyaretinden beri bir şey değiştiyse sana söyler. Fotoğraflar Instagram'ın görsel sunucularından kopyalanır. Kapatırsan hemen durur.
-# context: row and page title in Buwin settings > Profiles listing the old usernames, bios and profile pictures Keep profile history saw replaced (#611)
+# context: row and page title in Ruslin settings > Profiles listing the old usernames, bios and profile pictures Keep profile history saw replaced (#611)
 Profile changes	Profil değişiklikleri
 Nothing here yet. With Keep profile history on, the old usernames, bios and pictures of profiles you open show up here.	Henüz bir şey yok. Profil geçmişi tut açıkken, açtığın profillerin eski kullanıcı adları, biyografileri ve fotoğrafları burada görünür.
 # context: last line of the Profile changes row; %1$d is how many old values are listed (#611)
@@ -2197,10 +2197,10 @@ Clear profile history	Profil geçmişini temizle
 Forgets every username, bio and picture on the list, for all your accounts. The switch stays as it is.	Listedeki tüm kullanıcı adlarını, biyografileri ve fotoğrafları tüm hesapların için unutur. Anahtar olduğu gibi kalır.
 Profile history cleared.	Profil geçmişi temizlendi.
 Couldn't clear the profile history. Try again.	Profil geçmişi temizlenemedi. Tekrar dene.
-# context: switch in Buwin settings > Profiles; notes, on this phone, when people in your messages come online and go offline, from the active status Instagram already shows (#590)
+# context: switch in Ruslin settings > Profiles; notes, on this phone, when people in your messages come online and go offline, from the active status Instagram already shows (#590)
 Keep online history	Çevrimiçi geçmişi tut
 Notes when people in your messages come online and go offline, from the active status Instagram already shows, on this phone only. Turn it off and it stops at once.	Mesajlarındaki kişilerin ne zaman çevrimiçi olup ne zaman çevrimdışı kaldığını, Instagram'ın zaten gösterdiği etkinlik durumundan, yalnızca bu telefonda not eder. Kapatırsan hemen durur.
-# context: row and page title in Buwin settings > Profiles listing when people came online and went offline (#590)
+# context: row and page title in Ruslin settings > Profiles listing when people came online and went offline (#590)
 Online history	Çevrimiçi geçmişi
 Nothing here yet. With Keep online history on, the times people in your messages come online and go offline show up here.	Henüz bir şey yok. Çevrimiçi geçmişi tut açıkken, mesajlarındaki kişilerin çevrimiçi olduğu ve çevrimdışı kaldığı zamanlar burada görünür.
 # context: a row on the Online history page; %s is Android's relative time of the change, like 5 minutes ago (#590)
@@ -2250,7 +2250,7 @@ Takes the rest of the banners under the bio off other people's profiles, like ev
 Hide links	Bağlantıları gizle
 # context: Profiles > summary of Hide links (#627)
 Takes the row of links, like a website or a business's links, from under the bio on other people's profiles. Yours keeps it.	Başkalarının profillerinde biyografinin altındaki bağlantı satırını, örneğin bir web sitesini veya bir işletmenin bağlantılarını kaldırır. Seninki onu korur.
-# context: the row Buwin adds to the menu on someone's profile; it puts the account on the Saved profiles list (#629)
+# context: the row Ruslin adds to the menu on someone's profile; it puts the account on the Saved profiles list (#629)
 Save profile	Profili kaydet
 # context: toast after Save profile; %s is the account's username (#629)
 Saved @%s	@%s kaydedildi
@@ -2286,7 +2286,7 @@ Saved profiles is full.	Kaydedilen profiller listesi dolu.
 Saved profiles	Kaydedilen profiller
 # context: Profiles > summary of Saved profiles; Favorites and Following are Instagram's own lists of accounts (#629)
 Adds Save profile to the menu on someone's profile, even one you don't follow. The list stays on this phone, apart from Instagram's Favorites and Following.	Başkalarının profilindeki menüye Profili kaydet seçeneğini ekler, takip etmediğin hesaplarda da. Liste bu telefonda kalır, Instagram'ın Favoriler ve Takip Edilenler listelerinden ayrıdır.
-# context: row in Buwin settings > Profiles that opens the page of saved accounts (#629)
+# context: row in Ruslin settings > Profiles that opens the page of saved accounts (#629)
 Your saved profiles	Kaydettiğin profiller
 # context: summary of Your saved profiles, and the Saved profiles page's text, when nothing is saved (#629)
 Nothing saved yet. With Saved profiles on, tap Save profile in the menu on someone's profile and it shows up here.	Henüz kaydedilen bir şey yok. Kaydedilen profiller açıkken birinin profilindeki menüde Profili kaydet'e dokun, burada görünür.
@@ -2294,7 +2294,7 @@ Nothing saved yet. With Saved profiles on, tap Save profile in the menu on someo
 Remove @%s from saved	@%s hesabını kaydedilenlerden kaldır
 # context: sentence an import of a settings file adds to its receipt; %d is how many saved profiles it put on the list (#629)
 Saved profiles added: %d.	Kaydedilen profiller eklendi: %d.
-# context: summary under Export Buwin settings in a build with Saved profiles; the file holds the settings and the saved list, never the Instagram sign-in or any history (#629)
+# context: summary under Export Ruslin settings in a build with Saved profiles; the file holds the settings and the saved list, never the Instagram sign-in or any history (#629)
 Choose a file for your installed patches' settings and saved profiles. Your login and history stay on this device.	Yüklü yamaların ayarları ve kaydedilen profiller için bir dosya seçin. Oturum bilgileriniz ve geçmiş bu cihazda kalır.
 # context: Profiles > title of the switch that asks before a Follow or Follow back button follows someone (#631)
 Ask before a follow	Takip etmeden önce sor
@@ -2324,11 +2324,11 @@ Sent requests cleared.	Gönderilen istekler temizlendi.
 Couldn't clear the sent requests. Try again.	Gönderilen istekler temizlenemedi. Tekrar dene.
 # context: Hint at the top of the Sent follow requests page; Instagram's Requested button cancels a request and asks first (#690)
 Tap an account to open its profile, where its follow button cancels the request. Instagram asks before it does.	Profilini açmak için bir hesaba dokun. Oradaki takip butonu isteği iptal eder. Instagram bunu yapmadan önce sorar.
-# context: Long-press menu item on the Sent follow requests page; takes the account off Buwin's list only (#690)
+# context: Long-press menu item on the Sent follow requests page; takes the account off Ruslin's list only (#690)
 Remove from the list	Listeden kaldır
 # context: Toast after Remove from the list; %s is the account's username; two lines of 28 characters at most (#690)
 Removed @%s from the list	@%s listeden kaldırıldı
-# context: switch in Buwin settings > Reels; a reel link opened from outside Instagram plays the linked reel first instead of a reel Instagram kept on the phone (#606)
+# context: switch in Ruslin settings > Reels; a reel link opened from outside Instagram plays the linked reel first instead of a reel Instagram kept on the phone (#606)
 Open reel links on that reel	Reel bağlantılarını o reel'de aç
 A reel link opens on the reel it points to. Instagram doesn't play another reel it kept on your phone while that one loads.	Bir reel bağlantısı, gösterdiği reel'i açar. O reel yüklenirken Instagram telefonunda sakladığı başka bir reel'i oynatmaz.
 # context: Stories settings: moves the story speed button into a video story's three-dot menu as a Playback speed row (#621)
@@ -2348,7 +2348,7 @@ Below the Send message box	Mesaj gönder kutusunun altında
 The bar sits just above the Send message box at the bottom of a story.	Çubuk, hikayenin altındaki Mesaj gönder kutusunun hemen üstünde durur.
 # context: Summary of the Below choice of Seek bar position; when there's too little space under the box, the bar stays above it (#636)
 The bar sits in the space under the Send message box. Where there's no room under it, the bar stays above it.	Çubuk, Mesaj gönder kutusunun altındaki boşlukta durur. Altında yer olmadığında çubuk kutunun üstünde kalır.
-# context: Layout switch right under Buwin launch screen; it fills the screen Android shows while Instagram starts with the accent color. Accent color is that Layout switch's own label, Custom the accent list's choice for a typed color (#528)
+# context: Layout switch right under Ruslin launch screen; it fills the screen Android shows while Instagram starts with the accent color. Accent color is that Layout switch's own label, Custom the accent list's choice for a typed color (#528)
 Launch screen in the accent color	Vurgu renginde açılış ekranı
 Fills that screen with the accent color, or Instagram's blue while Accent color is off. A custom color shows as the closest one in the list. It shows from the next start.	O ekranı vurgu rengiyle, Vurgu rengi kapalıyken de Instagram'ın mavisiyle doldurur. Özel bir renk, listedeki en yakın renk olarak görünür. Bir sonraki açılıştan itibaren görünür.
 Haptic strength	Haptik gücü
@@ -2523,7 +2523,7 @@ Matches: %1$d of the %2$d account that loaded. Instagram didn't send the rest.	E
 Matches: %1$d of the %2$d accounts that loaded. Instagram didn't send the rest.	Eşleşen: yüklenen %2$d hesaptan %1$d. Instagram geri kalanını göndermedi.
 Matches: %1$d of %2$d blocked account	Eşleşen: %2$d engellenen hesaptan %1$d
 Matches: %1$d of %2$d blocked accounts	Eşleşen: %2$d engellenen hesaptan %1$d
-# context: Profiles settings: switch that makes a long press on the picture at the top of a profile open Buwin's full size viewer with a Save button, in place of Instagram's own enlarged picture (#737)
+# context: Profiles settings: switch that makes a long press on the picture at the top of a profile open Ruslin's full size viewer with a Save button, in place of Instagram's own enlarged picture (#737)
 Long press a profile picture to view it	Görmek için profil fotoğrafına uzun bas
 # context: that switch summary (#737)
 Long press the picture at the top of a profile to open the whole square picture at full size, with Save under it, instead of Instagram's own preview. A tap works as before.	Bir profilin üstündeki fotoğrafa uzun basarak, Instagram'ın kendi önizlemesi yerine kare fotoğrafın tamamını tam boyutta, altında Kaydet ile aç. Dokunma eskisi gibi çalışır.

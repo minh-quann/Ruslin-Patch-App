@@ -202,7 +202,7 @@ public final class XheAudio {
             fix(file);
         } catch (OverBudget | InterruptedIOException | ClosedByInterruptException skipped) {
             // A file read when Messenger cancels the send ends in ClosedByInterruptException, which isn't a failure.
-            android.util.Log.w("Buwin", "Left the shared video as it is: " + skipped.getMessage());
+            android.util.Log.w("Ruslin", "Left the shared video as it is: " + skipped.getMessage());
         } catch (Throwable error) {
             Settings.hookFailedPrivately(KEY, "Can't convert the shared video's sound", error);
         }
@@ -226,7 +226,7 @@ public final class XheAudio {
             pruneLater(context);
             return source.startsWith("/") ? copy.getPath() : Uri.fromFile(copy).toString();
         } catch (OverBudget | InterruptedIOException | ClosedByInterruptException skipped) {
-            android.util.Log.w("Buwin", "Sent the picked video as it is: " + skipped.getMessage());
+            android.util.Log.w("Ruslin", "Sent the picked video as it is: " + skipped.getMessage());
             return source;
         } catch (Throwable error) {
             Settings.hookFailedPrivately(KEY, "Can't convert the picked video's sound", error);
@@ -434,7 +434,7 @@ public final class XheAudio {
                 pruneWork.execute(() -> pruneNow(folder));
             }, at);
         } catch (Throwable error) {
-            android.util.Log.w("Buwin", "Can't clear old converted videos", error);
+            android.util.Log.w("Ruslin", "Can't clear old converted videos", error);
         }
     }
 

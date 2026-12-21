@@ -214,7 +214,7 @@ final class OwnFont {
                 warm();
             } catch (RuntimeException | LinkageError error) {
                 // The first typeface Messenger asks for reads it again.
-                android.util.Log.w("Buwin", "custom_font: couldn't read the font ahead of time", error);
+                android.util.Log.w("Ruslin", "custom_font: couldn't read the font ahead of time", error);
             }
         }, "HushMessengerFont");
         worker.setDaemon(true);
@@ -286,7 +286,7 @@ final class OwnFont {
                 FontFile.dropAdjusted(file.getParentFile(), null);
             }
             Typeface base = file.isFile() ? build(file) : null;
-            if (base == null) android.util.Log.w("Buwin", "custom_font: the picked font file is missing or didn't load, so the phone's font is used");
+            if (base == null) android.util.Log.w("Ruslin", "custom_font: the picked font file is missing or didn't load, so the phone's font is used");
             return new Picked(file, base);
         }
 

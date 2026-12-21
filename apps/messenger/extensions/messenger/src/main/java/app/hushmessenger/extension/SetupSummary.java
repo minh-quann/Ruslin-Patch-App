@@ -14,7 +14,7 @@ final class SetupSummary {
         PackageInfo host = context.getPackageManager().getPackageInfo(context.getPackageName(), 0);
         boolean paused = Settings.preferences.getBoolean("paused", false);
         boolean safeMode = CrashGuard.isSafeMode();
-        StringBuilder summary = new StringBuilder("Buwin v").append(BuildConfig.VERSION_NAME)
+        StringBuilder summary = new StringBuilder("Ruslin v").append(BuildConfig.VERSION_NAME)
             .append("\nHost package: ").append(context.getPackageName())
             .append("\nSettings provider: ").append(HostScreens.settingsProviderFound(context) ? "found" : "missing")
             .append("\nHost version: ").append(host.versionName == null ? "unknown" : host.versionName)

@@ -7,7 +7,7 @@ It mirrors Instagram's real glyphs and badge counts and calls the original nativ
 Instagram's own bar children, selection, accessibility, feed/Reels layout and sheet insets remain
 owned by the existing HushGram bridge. No Compose child is added to Instagram's tab list.
 
-In Buwin settings → Feed → **Thanh Liquid Glass khi cuộn**:
+In Ruslin settings → Feed → **Thanh Liquid Glass khi cuộn**:
 
 - **Thu nhỏ (mặc định)** / SHRINK: shrink the capsule and its icons on downward list scrolling.
   Every tab stays available. Scroll upward, reach the top, change tabs or touch the row to restore.

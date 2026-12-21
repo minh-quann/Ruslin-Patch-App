@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Buwin contributors
+ * Copyright 2026 Ruslin contributors
  * https://github.com/SysAdminDoc/Buwin
  */
 package app.morphe.patches.instagram.feed.comments
@@ -43,7 +43,7 @@ internal const val COMMENT_COUNT_LABEL = ", shouldShowCommentCountInUfi="
 val hideCommentsPatch = bytecodePatch(
     name = "Hide comments",
     description = "Takes the Comment button and the comment count off posts in your feed. A second switch takes " +
-        "Reply off each comment and keeps View more replies. Starts off. Turn it on in Buwin settings > Comments.",
+        "Reply off each comment and keeps View more replies. Starts off. Turn it on in Ruslin settings > Comments.",
     default = true,
 ) {
     category("Interaction")

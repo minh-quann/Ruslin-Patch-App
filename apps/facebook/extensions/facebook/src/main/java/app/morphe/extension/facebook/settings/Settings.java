@@ -3162,7 +3162,7 @@ public class Settings extends BaseSettings {
             new BooleanSetting("hushfacebook_rounded_tab_bar", FALSE);
 
     /**
-     * Interactive Kyant/Buwin Liquid Glass bottom tab bar with AGSL shaders and spring physics.
+     * Interactive Kyant/Ruslin Liquid Glass bottom tab bar with AGSL shaders and spring physics.
      */
     public static final BooleanSetting LIQUID_GLASS =
             new BooleanSetting("buwin_liquid_glass", TRUE, true);

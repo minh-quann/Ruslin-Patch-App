@@ -55,7 +55,7 @@ public final class Settings {
                 if (name.startsWith("hush.feature.") && metadata.getBoolean(name, false)) features.add(name.substring(13));
             }
         } catch (PackageManager.NameNotFoundException error) {
-            android.util.Log.e("Buwin", "Can't read installed controls", error);
+            android.util.Log.e("Ruslin", "Can't read installed controls", error);
         }
         // A Root Mount install keeps the stock manifest, so the controls come from the patched code instead.
         features.addAll(bundled(HostScreens.bundledControls()));
@@ -129,14 +129,14 @@ public final class Settings {
     // Logged before it's recorded, so the log still has it if saving the record fails.
     static void hookFailed(String key, String what, Throwable error) {
         String failure = describeHookError(error);
-        if (logDue(key, failure)) android.util.Log.e("Buwin", what, error);
+        if (logDue(key, failure)) android.util.Log.e("Ruslin", what, error);
         recordHookError(key, failure);
     }
 
     /** For hooks that handle file paths or chat content: logs only the error's type and where it happened. */
     static void hookFailedPrivately(String key, String what, Throwable error) {
         String failure = describeHookError(error);
-        if (logDue(key, failure)) android.util.Log.e("Buwin", what + ": " + failure);
+        if (logDue(key, failure)) android.util.Log.e("Ruslin", what + ": " + failure);
         recordHookError(key, failure);
     }
 
@@ -359,7 +359,7 @@ public final class Settings {
             for (String control : TAB_CONTROLS) {
                 if (wouldUse(control)) { hookFailed(control, "Can't line up the tab bar", error); blamed = true; }
             }
-            if (!blamed) android.util.Log.e("Buwin", "Can't line up the tab bar", error);
+            if (!blamed) android.util.Log.e("Ruslin", "Can't line up the tab bar", error);
             return tabs;
         }
     }
@@ -1772,7 +1772,7 @@ public final class Settings {
             systemEmojiSource = file != null ? file.getPath() : "shaped emoji font";
             return typeface;
         } catch (RuntimeException error) {
-            android.util.Log.w("Buwin", "Can't find the phone's emoji font, using " + NOTO_EMOJI_FONT, error);
+            android.util.Log.w("Ruslin", "Can't find the phone's emoji font, using " + NOTO_EMOJI_FONT, error);
             return null;
         }
     }
@@ -1811,7 +1811,7 @@ public final class Settings {
     static void logEmoji(String state) {
         if (state.equals(lastEmojiLog)) return;
         lastEmojiLog = state;
-        android.util.Log.i("Buwin", "use_system_emoji: " + state);
+        android.util.Log.i("Ruslin", "use_system_emoji: " + state);
     }
 
     /**
@@ -2145,7 +2145,7 @@ public final class Settings {
             key.setAccessible(true);
             metadata.setAccessible(true);
             Object ownKey = key.get(row);
-            if (!"Buwin".equals(title.get(row)) || owner.get(row) != context
+            if (!"Ruslin".equals(title.get(row)) || owner.get(row) != context
                     || ownKey == null || !ownKey.getClass().getName().endsWith("SettingsFolderKey")
                     || !key.getType().isInstance(ownKey) || metadata.get(row) == null
                     || !metadata.getType().isInstance(metadata.get(row)))
@@ -2168,7 +2168,7 @@ public final class Settings {
                             || originalTitle == null || !(originalTitle instanceof String)
                             || (originalMetadata != null && !metadata.getType().isInstance(originalMetadata)))
                         throw new IllegalArgumentException("Drawer row values changed");
-                    if ("Buwin".equals(originalTitle) && originalKey.getClass() == ownKey.getClass())
+                    if ("Ruslin".equals(originalTitle) && originalKey.getClass() == ownKey.getClass())
                         present = true;
                 }
             }
@@ -2199,7 +2199,7 @@ public final class Settings {
             if (at < 0) return;
             Object original = list.get(at);
             if (settingsRow) {
-                Object hush = menuRowCopy(original, "Buwin");
+                Object hush = menuRowCopy(original, "Ruslin");
                 if (hush == null) return;
                 list.add(++at, hush);
             }
@@ -2282,7 +2282,7 @@ public final class Settings {
                 else if (value != null && value.getClass().getName().endsWith("SettingsFolderKey")) settingsKey = true;
             }
             if (!settingsKey || context == null) return item;
-            boolean settings = titles.contains("Buwin") || titles.contains("HushMessenger");
+            boolean settings = titles.contains("Ruslin") || titles.contains("HushMessenger");
             if (!settings && !titles.contains(MessageLogButton.label(context))) return item;
             recognized = true;
             if (settings) HostScreens.open(context, HostScreens.SETTINGS);
@@ -2310,7 +2310,7 @@ public final class Settings {
                 try {
                     java.lang.reflect.Field f = item.getClass().getDeclaredField("A05");
                     f.setAccessible(true);
-                    if ("Buwin".equals(f.get(item))) return list;
+                    if ("Ruslin".equals(f.get(item))) return list;
                 } catch (NoSuchFieldException ignored) {}
             }
             Object template = list.get(0);
@@ -2319,7 +2319,7 @@ public final class Settings {
             java.lang.reflect.Field label = clone.getClass().getDeclaredField("A05");
             if (label.getType() != String.class) return list;
             label.setAccessible(true);
-            label.set(clone, "Buwin");
+            label.set(clone, "Ruslin");
             try {
                 java.lang.reflect.Field longPress = clone.getClass().getDeclaredField("A03");
                 longPress.setAccessible(true);
@@ -2379,7 +2379,7 @@ public final class Settings {
         static String ours(android.widget.TextView label) {
             CharSequence text = label.getText();
             String shown = text != null ? text.toString() : null;
-            if ("Buwin".equals(shown) || "HushMessenger".equals(shown)) return HostScreens.SETTINGS;
+            if ("Ruslin".equals(shown) || "HushMessenger".equals(shown)) return HostScreens.SETTINGS;
             return shown != null && shown.equals(MessageLogButton.label(label.getContext())) ? MessageLog.KEY : null;
         }
 

@@ -104,7 +104,7 @@ private const val HASH_REACH = 4
 val hideRepostButtonPatch = bytecodePatch(
     name = "Hide the Repost button",
     description = "Takes the Repost button and its count off posts and reels, so nothing gets reposted by " +
-        "mistake. Share still works. Starts off. Turn it on in Buwin settings > Sharing.",
+        "mistake. Share still works. Starts off. Turn it on in Ruslin settings > Sharing.",
 ) {
     category("Interaction")
     dependsOn(settingsPatch, instagramExtensionPatch)

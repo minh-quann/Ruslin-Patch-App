@@ -104,7 +104,7 @@ private val materialYouResources = resourcePatch(description = "Record HushMesse
 @Suppress("unused")
 val materialYouPatch = bytecodePatch(
     name = "Material You theme",
-    description = "Colors Messenger's dark mode with your wallpaper colors on Android 12 and newer, and a fixed blue on Android 11. Turn on dark mode in Messenger first. Light mode keeps its colors unless you turn on Light mode accent. Starts off. Turn it on in Buwin settings > Controls.",
+    description = "Colors Messenger's dark mode with your wallpaper colors on Android 12 and newer, and a fixed blue on Android 11. Turn on dark mode in Messenger first. Light mode keeps its colors unless you turn on Light mode accent. Starts off. Turn it on in Ruslin settings > Controls.",
 ) {
     category("Theme")
     compatibleWith(MessengerTarget.COMPATIBILITY)

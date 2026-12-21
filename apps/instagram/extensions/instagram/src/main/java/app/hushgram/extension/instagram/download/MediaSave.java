@@ -1652,7 +1652,7 @@ public final class MediaSave {
             Feedback.show(application, L10n.t(application, "Saving..."), false);
         } else {
             Feedback.show(application,
-                L10n.t(application, "Saving... You can cancel from Downloads in Buwin settings."), true);
+                L10n.t(application, "Saving... You can cancel from Downloads in Ruslin settings."), true);
         }
     }
 

@@ -1,4 +1,4 @@
-/* Native adaptation of Buwin's region-culled RenderNode backdrop recorder. */
+/* Native adaptation of Ruslin's region-culled RenderNode backdrop recorder. */
 package app.morphe.extension.facebook.glass
 
 import android.graphics.Bitmap
@@ -139,7 +139,7 @@ object NativeGlassBackdrop {
                 }
             } catch (_: RuntimeException) {
                 // A decorative capture must not break playback when a native custom view
-                // cannot be recorded offscreen. Continue with its siblings, as in Buwin.
+                // cannot be recorded offscreen. Continue with its siblings, as in Ruslin.
             } finally { canvas.restoreToCount(saved) }
         }
         private fun drawBackground(view: View) {

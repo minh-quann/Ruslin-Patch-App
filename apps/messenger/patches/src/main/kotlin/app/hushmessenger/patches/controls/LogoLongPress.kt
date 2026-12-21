@@ -34,7 +34,7 @@ internal const val TITLE_SHORTCUT_SPEC =
     "com_facebook_messaging_navigation_home_tabs_plugins_interfaces_tabtoolbartitleshortcut_TabToolbarTitleShortcutHandlerInterfaceSpec"
 private const val CONTEXT = "Landroid/content/Context;"
 
-/** Opens Buwin settings for a long press on the Messenger logo or the Menu tab's title. Takes the toolbar's Context. */
+/** Opens Ruslin settings for a long press on the Messenger logo or the Menu tab's title. Takes the toolbar's Context. */
 internal const val LOGO_LONG_PRESSED = "$SETTINGS->logoLongPressed($CONTEXT)V"
 
 internal const val MORE_TAB_CONTENT = "Lcom/facebook/messaging/moretab/plugins/core/tabcontent/MoreTabContentImplementation;"
@@ -100,7 +100,7 @@ internal fun MutableMethod.injectLogoLongPress() {
 }
 
 private fun skipLogoLongPress(why: String, title: TabTitle) = java.util.logging.Logger.getLogger("").warning(
-    "Open settings from menu: $why, so ${title.press} won't open Buwin settings. " +
+    "Open settings from menu: $why, so ${title.press} won't open Ruslin settings. " +
         "The Menu tab and side menu rows still do.",
 )
 
@@ -120,7 +120,7 @@ internal fun logoLongPressSite(sites: List<Method>, title: TabTitle = CHATS_TAB_
 }
 
 /**
- * Makes a long press on the Messenger logo at the top of Chats, or on the Menu tab's title, open Buwin settings
+ * Makes a long press on the Messenger logo at the top of Chats, or on the Menu tab's title, open Ruslin settings
  * too. A build that doesn't have exactly one handler of the tested shape for that title keeps it as it was, the patcher
  * log says why, and the patch that asked still applies everything else. The handler is checked before its class is
  * requested for editing. True when the call went in.

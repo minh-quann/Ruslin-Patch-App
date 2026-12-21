@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Buwin contributors
+ * Copyright 2026 Ruslin contributors
  * https://github.com/SysAdminDoc/Buwin
  */
 package app.morphe.patches.instagram.feed.swipecreate
@@ -84,7 +84,7 @@ val stopSwipeToCreatePatch = bytecodePatch(
     name = "Stop swipe to create",
     description = "Stops a sideways swipe on Home from opening the camera. The + button still opens it. It can also " +
         "open Messages when you swipe left on Home, like Instagram used to. Both start off. Turn them on in " +
-        "Buwin settings > Feed.",
+        "Ruslin settings > Feed.",
     default = true,
 ) {
     category("Feed")

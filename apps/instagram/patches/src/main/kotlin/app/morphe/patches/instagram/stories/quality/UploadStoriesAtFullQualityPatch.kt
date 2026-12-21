@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Buwin contributors
+ * Copyright 2026 Ruslin contributors
  * https://github.com/SysAdminDoc/Buwin
  */
 package app.morphe.patches.instagram.stories.quality
@@ -130,7 +130,7 @@ val uploadStoriesAtFullQualityPatch = bytecodePatch(
         "Upload at highest quality setting on. Choices under it can cover posts and reels too and ask for a " +
         "bitrate up to 50 Mbps, up to 2160p and 120 fps where your phone's video encoder can take them, or a higher photo " +
         "quality and size. Instagram still shrinks story videos to 720p on its servers, so " +
-        "viewers see a small difference. Starts off. Turn it on in Buwin settings > Stories.",
+        "viewers see a small difference. Starts off. Turn it on in Ruslin settings > Stories.",
     default = true,
 ) {
     category("Stories")

@@ -386,7 +386,7 @@ public final class ConfigurationBackup {
                     values.put(setting.key, new JSONObject().put("type", type(value))
                             .put("value", value instanceof Enum ? ((Enum<?>) value).name() : value));
                 }
-                JSONObject root = new JSONObject().put("project", "Buwin").put("schema", 1).put("settings", values);
+                JSONObject root = new JSONObject().put("project", "Ruslin").put("schema", 1).put("settings", values);
                 Context context = allowed.containsKey(Settings.SAVED_PROFILES.key) ? Utils.getContext() : null;
                 JSONArray profiles = context == null ? new JSONArray() : SavedProfiles.backup(context, true);
                 if (profiles.length() > 0) root.put(PROFILES, profiles);
@@ -439,7 +439,7 @@ public final class ConfigurationBackup {
             JSONObject root = SettingsJson.parseObject(bytes, LIMITS);
             boolean listed = root.has(PROFILES);
             Object project = root.get("project");
-            if (root.length() != (listed ? 4 : 3) || (!"Buwin".equals(project) && !"HushGram".equals(project))
+            if (root.length() != (listed ? 4 : 3) || (!"Ruslin".equals(project) && !"HushGram".equals(project))
                     || !(root.get("schema") instanceof Integer) || root.getInt("schema") != 1
                     || !(root.get("settings") instanceof JSONObject)
                     || listed && !(root.get(PROFILES) instanceof JSONArray)) throw invalid();
@@ -779,7 +779,7 @@ public final class ConfigurationBackup {
 
     private static IOException invalid() {
         // Parser causes can carry input values. Keep untrusted content out of diagnostic logs.
-        return new IOException("Invalid Buwin configuration file");
+        return new IOException("Invalid Ruslin configuration file");
     }
 
     private static void requirePermission(java.util.function.BooleanSupplier mayCommit) throws Held {

@@ -43,7 +43,7 @@ public final class OwnVersion {
         }
         if (code > 0 && !announced) {
             announced = true;
-            Log.i("Buwin", "Messenger's own version reads answer " + code + ", the build it was patched from");
+            Log.i("Ruslin", "Messenger's own version reads answer " + code + ", the build it was patched from");
         }
         return code;
     }

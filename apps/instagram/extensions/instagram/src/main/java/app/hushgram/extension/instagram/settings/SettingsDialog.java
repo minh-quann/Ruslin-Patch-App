@@ -205,7 +205,7 @@ public final class SettingsDialog extends DialogFragment {
 
         TextView title = new TextView(getContext());
         heading = title;
-        title.setText("Buwin");
+        title.setText("Ruslin");
         ShimmerTitle.wear(title);
         title.setTypeface(Typeface.create("sans-serif", Typeface.BOLD));
         title.setTextSize(TypedValue.COMPLEX_UNIT_SP, 22);
@@ -314,7 +314,7 @@ public final class SettingsDialog extends DialogFragment {
     void showTitle(@androidx.annotation.Nullable CharSequence title, boolean pageHeader) {
         TextView bar = heading;
             if (bar == null) return;
-            CharSequence text = title == null ? "Buwin" : title;
+            CharSequence text = title == null ? "Ruslin" : title;
     }
 
     /** Clears a search before Back closes the dialog. Expanding a section adds no Back level. */

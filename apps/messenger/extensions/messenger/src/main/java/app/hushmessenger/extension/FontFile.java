@@ -311,7 +311,7 @@ final class FontFile {
             return target;
         } catch (IOException | RuntimeException | OutOfMemoryError failure) {
             if (partial != null) partial.delete();
-            android.util.Log.w("Buwin", "custom_font: couldn't size the font file: " + failure.getClass().getSimpleName());
+            android.util.Log.w("Ruslin", "custom_font: couldn't size the font file: " + failure.getClass().getSimpleName());
             return null;
         }
     }

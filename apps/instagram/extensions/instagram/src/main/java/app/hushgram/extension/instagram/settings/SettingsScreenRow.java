@@ -92,7 +92,7 @@ final class SettingsScreenRow {
         row.addView(mark, markSize);
 
         TextView title = new TextView(context);
-        title.setText(L10n.t(context, "Buwin settings"));
+        title.setText(L10n.t(context, "Ruslin settings"));
         title.setTextColor(colors.title);
         title.setTextSize(TypedValue.COMPLEX_UNIT_SP, 16);
         // Wraps rather than running off the row at a large text size or in a long translation.

@@ -49,22 +49,22 @@ public final class HostScreens {
         try {
             if (Settings.bundled(bundledControls()).contains(ChatAnimation.KEY)) ChatAnimation.register(app);
         } catch (RuntimeException | LinkageError error) {
-            Log.e("Buwin", "Can't watch for chats opening", error);
+            Log.e("Ruslin", "Can't watch for chats opening", error);
         }
         try {
             if (app != null && Settings.bundled(bundledControls()).contains(CallRecording.KEY)) CallRecording.register(app);
         } catch (RuntimeException | LinkageError error) {
-            Log.e("Buwin", "Can't watch for calls", error);
+            Log.e("Ruslin", "Can't watch for calls", error);
         }
         try {
             if (app != null) SettingsReopen.watch(app);
         } catch (RuntimeException | LinkageError error) {
-            Log.e("Buwin", "Can't watch for the first screen after a restart", error);
+            Log.e("Ruslin", "Can't watch for the first screen after a restart", error);
         }
         try {
             if (app != null) app.registerActivityLifecycleCallbacks(new LeavingMessenger());
         } catch (RuntimeException | LinkageError error) {
-            Log.e("Buwin", "Can't watch for Messenger leaving the screen", error);
+            Log.e("Ruslin", "Can't watch for Messenger leaving the screen", error);
         }
     }
 
@@ -107,7 +107,7 @@ public final class HostScreens {
             if (SHORTCUT_HOST.equals(className)) return new ShortcutTrampoline();
             return SETTINGS.equals(screen) ? new SettingsActivity() : new RestartActivity();
         } catch (RuntimeException error) {
-            Log.e("Buwin", "Can't open a Buwin screen", error);
+            Log.e("Ruslin", "Can't open a Ruslin screen", error);
             return null;
         }
     }
@@ -244,7 +244,7 @@ public final class HostScreens {
             }
         } catch (RuntimeException error) {
             // A rate limit or launcher refusal leaves the Menu tab and side menu rows as the way in.
-            Log.w("Buwin", "Can't add Buwin's launcher shortcuts", error);
+            Log.w("Ruslin", "Can't add Ruslin's launcher shortcuts", error);
         } finally {
             // The Menu row asks whether Patch controls is there, so a change has to be read again.
             if (changed) controlsShortcut = null;
@@ -313,7 +313,7 @@ public final class HostScreens {
         try {
             shortcutWork.execute(() -> putBackOnTop(app));
         } catch (RuntimeException error) {
-            Log.w("Buwin", "Can't put Buwin's launcher shortcuts back on top", error);
+            Log.w("Ruslin", "Can't put Ruslin's launcher shortcuts back on top", error);
         }
     }
 
@@ -334,7 +334,7 @@ public final class HostScreens {
             Api30.push(manager, shortcut(context, CONTROLS_SHORTCUT, "Patch controls", SETTINGS, android.R.drawable.ic_menu_preferences, launcher));
             controlsShortcut = null;
         } catch (RuntimeException error) {
-            Log.w("Buwin", "Can't put Buwin's launcher shortcuts back on top", error);
+            Log.w("Ruslin", "Can't put Ruslin's launcher shortcuts back on top", error);
         }
     }
 
@@ -395,7 +395,7 @@ public final class HostScreens {
                     if (CONTROLS_SHORTCUT.equals(shortcut.getId()) && shortcut.isEnabled()) present = true;
             }
         } catch (RuntimeException error) {
-            Log.w("Buwin", "Can't read Buwin's launcher shortcuts", error);
+            Log.w("Ruslin", "Can't read Ruslin's launcher shortcuts", error);
         }
         controlsShortcutAt = android.os.SystemClock.elapsedRealtime();
         controlsShortcut = present;
@@ -419,7 +419,7 @@ public final class HostScreens {
                 }
             }
         } catch (RuntimeException error) {
-            Log.w("Buwin", "Can't tell the launcher a shortcut was used", error);
+            Log.w("Ruslin", "Can't tell the launcher a shortcut was used", error);
         }
     }
 
@@ -462,7 +462,7 @@ public final class HostScreens {
                 started = true;
             } catch (RuntimeException error) {
                 failed = true;
-                Log.e("Buwin", "Can't start settings", error);
+                Log.e("Ruslin", "Can't start settings", error);
             }
         }
         // Colour hooks can initialize this process while their class initializer is running. Bind after releasing
@@ -539,7 +539,7 @@ public final class HostScreens {
                 // Proven only once settings actually opened from it.
                 if (SETTINGS.equals(screen)) Settings.noteShortcutUsed();
             } catch (RuntimeException error) {
-                Log.e("Buwin", "Can't open a Buwin screen", error);
+                Log.e("Ruslin", "Can't open a Ruslin screen", error);
             }
             finish();
             overridePendingTransition(0, 0);

@@ -1,4 +1,4 @@
-/* Copyright 2026 Buwin contributors. */
+/* Copyright 2026 Ruslin contributors. */
 package app.hushmessenger.extension.navigation;
 
 import android.graphics.Bitmap;

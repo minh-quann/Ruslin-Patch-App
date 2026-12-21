@@ -14,7 +14,7 @@
    limitations under the License.
  */
 
-// Buwin adaptation: relocated package only. Shader bodies are unchanged.
+// Ruslin adaptation: relocated package only. Shader bodies are unchanged.
 package app.morphe.extension.tiktok.glass.kyant
 
 import org.intellij.lang.annotations.Language

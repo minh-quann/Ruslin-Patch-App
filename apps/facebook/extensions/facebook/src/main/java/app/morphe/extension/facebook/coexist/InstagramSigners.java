@@ -1,4 +1,4 @@
-/* Copyright 2026 Buwin contributors. Instagram certificate data from HushGram (GPL-3.0). */
+/* Copyright 2026 Ruslin contributors. Instagram certificate data from HushGram (GPL-3.0). */
 package app.morphe.extension.facebook.coexist;
 
 import android.content.pm.Signature;

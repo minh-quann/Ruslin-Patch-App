@@ -146,7 +146,7 @@ final class TabBarCategory {
                 preview.follow(tintRow, GlassPreview.TINT);
                 glass.addPreference(tintRow);
                 glass.addPreference(toggle(context, Settings.GLASS_TAB_BAR_LIQUID, L10n.t("Liquid glass look"),
-                        L10n.t("Uses Buwin liquid glass like Facebook. Scrolling "
+                        L10n.t("Uses Ruslin liquid glass like Facebook. Scrolling "
                                 + "a list down follows the choice in Feed. "
                                 + "Restart Instagram after changing it.")));
                 glass.addPreference(toggle(context, Settings.GLASS_TAB_BAR_REFRACT, L10n.t("Bend light at the edges"),

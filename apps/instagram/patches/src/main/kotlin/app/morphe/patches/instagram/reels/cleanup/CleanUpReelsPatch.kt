@@ -89,7 +89,7 @@ val cleanUpReelsPatch = bytecodePatch(
         "Meta glasses, friends' activity, the Add a comment bar, the reply bar on reels from chats, the Like, Comment and Save buttons, the " +
         "count under any of the buttons beside a reel, the pause icon on a paused reel, the Create and Your algorithm buttons, the Friends tab and the Reels tab's top bar. Each one has its own switch, and Burn-in guard can dim a reel's buttons, and a story's, while you aren't " +
         "touching the screen. Keep clear mode on carries Instagram's clear mode to the next reels, and can start every reel in it. " +
-        "Starts off. Turn it on in Buwin settings > Reels.",
+        "Starts off. Turn it on in Ruslin settings > Reels.",
 ) {
     category("Reels")
     dependsOn(settingsPatch)

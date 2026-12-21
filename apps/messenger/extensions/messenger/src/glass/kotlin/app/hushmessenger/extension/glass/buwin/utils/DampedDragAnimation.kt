@@ -1,4 +1,4 @@
-/* Kyant0 component customized in Buwin; source hash in third-party/kyant0-backdrop/buwin.sha256.json. */
+/* Kyant0 component customized in Ruslin; source hash in third-party/kyant0-backdrop/buwin.sha256.json. */
 package app.hushmessenger.extension.glass.buwin.utils
 
 import androidx.compose.animation.core.Animatable

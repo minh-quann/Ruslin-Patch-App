@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Buwin contributors
+ * Copyright 2026 Ruslin contributors
  * https://github.com/SysAdminDoc/Buwin
  */
 package app.morphe.patches.instagram.misc.comment
@@ -49,7 +49,7 @@ val saveCommentPhotoPatch = bytecodePatch(
         "you get that file instead, and an MP4 goes in Movies/Instagram like a video. It can also add a GIF " +
         "reply to a comment with a GIF, sending that same GIF back as your reply, or show a comment GIF's or " +
         "sticker's name in that menu. A GIF it saved, picked again from your gallery in a comment, goes up " +
-        "animated instead of as a still. Starts off. Turn it on in Buwin settings > Comments.",
+        "animated instead of as a still. Starts off. Turn it on in Ruslin settings > Comments.",
     default = true,
 ) {
     category("Downloads")

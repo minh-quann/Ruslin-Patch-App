@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Buwin contributors
+ * Copyright 2026 Ruslin contributors
  * https://github.com/SysAdminDoc/Buwin
  */
 package app.morphe.patches.instagram.reels.suggested
@@ -88,7 +88,7 @@ val hideReelsSuggestionsPatch = bytecodePatch(
     name = "Hide suggested accounts in Reels",
     description = "Leaves out the cards of accounts to follow that Instagram puts between reels, and on a second " +
         "switch its Catch up with friends pages of stories. Every reel still plays. Starts off. Turn them on in " +
-        "Buwin settings > Reels.",
+        "Ruslin settings > Reels.",
 ) {
     category("Profiles")
     dependsOn(settingsPatch, instagramExtensionPatch)

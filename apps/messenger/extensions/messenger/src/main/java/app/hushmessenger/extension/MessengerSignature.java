@@ -149,7 +149,7 @@ public final class MessengerSignature {
             if (!ours.equals(currentSigners(packages, FACEBOOK))) return outcome(SIGNER_DIFFERS);
             return outcome(TRUSTED);
         } catch (Throwable error) {
-            android.util.Log.e("Buwin", "Can't check the calling Facebook's signer", error);
+            android.util.Log.e("Ruslin", "Can't check the calling Facebook's signer", error);
             return outcome(ERROR);
         }
     }
@@ -192,7 +192,7 @@ public final class MessengerSignature {
     /** Counts the outcome, and logs it the first time it happens in this process. */
     private static boolean outcome(int which) {
         if (callerCounts.incrementAndGet(which) == 1) {
-            android.util.Log.i("Buwin", "Facebook caller check: " + CALLER_OUTCOMES[which]);
+            android.util.Log.i("Ruslin", "Facebook caller check: " + CALLER_OUTCOMES[which]);
         }
         return which == TRUSTED;
     }

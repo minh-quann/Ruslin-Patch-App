@@ -1,4 +1,4 @@
-/* Native component bridge. Original Kyant/Buwin effects and gesture bodies. */
+/* Native component bridge. Original Kyant/Ruslin effects and gesture bodies. */
 package app.morphe.extension.facebook.glass
 
 import android.content.Context
@@ -199,7 +199,7 @@ internal object NativeLiquidTabs {
         private var icons by mutableStateOf<List<Bitmap>>(emptyList())
         private data class Artwork(val drawable: android.graphics.drawable.Drawable?, val state: Int, val width: Int, val height: Int)
         private val artwork = arrayOfNulls<Artwork>(tabs.size)
-        private val backdropNode = RenderNode("BuwinLiquidTabsBackdrop")
+        private val backdropNode = RenderNode("RuslinLiquidTabsBackdrop")
         private var backdropVersion by mutableIntStateOf(0)
         private val nativeBadges = tabs.map { NativeTabBadges(it) }
         private var badges by mutableStateOf<List<String>>(emptyList())

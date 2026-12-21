@@ -107,7 +107,7 @@ public final class FamilyLinks {
             context.startActivity(view);
             return true;
         } catch (RuntimeException refused) {
-            Log.w("Buwin", "Facebook handler refused the link; keeping Messenger's fallback");
+            Log.w("Ruslin", "Facebook handler refused the link; keeping Messenger's fallback");
             return false;
         }
     }
@@ -132,16 +132,16 @@ public final class FamilyLinks {
             return;
         } catch (Throwable error) {
             if (view.getPackage() == null) {
-                Log.w("Buwin", "Can't open the link", error);
+                Log.w("Ruslin", "Can't open the link", error);
                 return;
             }
-            Log.w("Buwin", "Can't open the link in " + view.getPackage() + ", trying the browser", error);
+            Log.w("Ruslin", "Can't open the link in " + view.getPackage() + ", trying the browser", error);
         }
         view.setPackage(null);
         try {
             context.startActivity(view);
         } catch (Throwable error) {
-            Log.w("Buwin", "Can't open the link", error);
+            Log.w("Ruslin", "Can't open the link", error);
         }
     }
 }

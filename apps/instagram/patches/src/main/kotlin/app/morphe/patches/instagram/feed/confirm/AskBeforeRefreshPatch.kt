@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Buwin contributors
+ * Copyright 2026 Ruslin contributors
  * https://github.com/SysAdminDoc/Buwin
  */
 package app.morphe.patches.instagram.feed.confirm
@@ -92,7 +92,7 @@ val askBeforeRefreshPatch = bytecodePatch(
     name = "Ask before a refresh",
     description = "Asks you to confirm before pulling down, or tapping the tab you're on again, refreshes Home, " +
         "Reels or another list, so an accidental pull or tap doesn't replace what you were reading. Starts off. " +
-        "Turn it on in Buwin settings > Feed.",
+        "Turn it on in Ruslin settings > Feed.",
     default = true,
 ) {
     category("Feed")

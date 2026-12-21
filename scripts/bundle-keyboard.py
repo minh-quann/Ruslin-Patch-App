@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Add the keyboard to an existing Buwin MPP without recompiling the other apps."""
+"""Add the keyboard to an existing Ruslin MPP without recompiling the other apps."""
 import argparse
 import hashlib
 import os
@@ -61,7 +61,7 @@ def main():
         manifest = base.read('META-INF/MANIFEST.MF').decode()
         headers = dict(line.split(': ', 1) for line in manifest.replace('\r\n ', '').splitlines() if line)
         headers['Version'] = args.version
-        headers['Description'] = headers['Description'] + ' and Buwin Keyboard'
+        headers['Description'] = headers['Description'] + ' and Ruslin Keyboard'
         paths = {p.relative_to(patch).as_posix(): p for p in patch.rglob('*.class')}
         for path in (KEYBOARD / 'resources').rglob('*'):
             if path.is_file():

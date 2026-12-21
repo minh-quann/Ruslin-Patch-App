@@ -1,8 +1,8 @@
-# Cập nhật HushFeed trong Buwin Patch App
+# Cập nhật HushFeed trong Ruslin Patch App
 
-`upstreams.lock.json` ghi commit HushFeed làm nền cho `apps/tiktok`. Nhập các thay đổi từ đúng commit đó tới commit mới để Git có thể giữ phần burn-in và thanh tab Buwin khi cả hai bên cùng sửa một file.
+`upstreams.lock.json` ghi commit HushFeed làm nền cho `apps/tiktok`. Nhập các thay đổi từ đúng commit đó tới commit mới để Git có thể giữ phần burn-in và thanh tab Ruslin khi cả hai bên cùng sửa một file.
 
-Từ thư mục gốc của Buwin Patch App, bắt đầu trên một nhánh riêng với working tree sạch:
+Từ thư mục gốc của Ruslin Patch App, bắt đầu trên một nhánh riêng với working tree sạch:
 
 ```sh
 git switch -c tiktok/update-hushfeed

@@ -1,17 +1,17 @@
-# Traditional Chinese (Taiwan) for Buwin: the English key, a tab, the translation. One row per string.
+# Traditional Chinese (Taiwan) for Ruslin: the English key, a tab, the translation. One row per string.
 # After editing, run python scripts/gen-l10n.py from the repository root.
-# Copyright 2026 Buwin contributors. GPL-3.0-only.
+# Copyright 2026 Ruslin contributors. GPL-3.0-only.
 # https://github.com/SysAdminDoc/Buwin
 # Reference: piko-instagram-en-zh-TW.md (432 English/Traditional Chinese pairs, 2026-10-24).
 # Reference upstream: https://github.com/crimera/piko (GPL-3.0).
-# Reference upstream: SysAdminDoc/Buwin main (16dc74421b1c06fb4e1eef5b20b94cb368868e8c; 2026-10-25).
+# Reference upstream: SysAdminDoc/Ruslin main (16dc74421b1c06fb4e1eef5b20b94cb368868e8c; 2026-10-25).
 %1$d of them because storage is low.	其中 %1$d 個是因為儲存空間不足。
 %1$s of %2$s	%1$s / %2$s
 %1$s so far	目前共 %1$s
 %1$s. It was set when you patched, so Pause can't turn it off. To rule it out, patch again and leave out that patch.	%1$s。這是在套用修補程式時設定的，暫停也無法停用。若要確認是否由此造成，請重新套用修補程式並排除此項。
 %1$s. They were set when you patched, so Pause can't turn them off. To rule one out, patch again and leave out the patch in brackets after it.	%1$s。這些是在套用修補程式時設定的，暫停也無法停用。若要排查其中一項，請重新套用修補程式，並排除該項後方括號內的修補程式。
 A diagnostic report is already being saved.	已有診斷報告正在儲存。
-A file named %1$s in %2$s paused Buwin.	%2$s 中名為 %1$s 的檔案使 Buwin 暫停。
+A file named %1$s in %2$s paused Ruslin.	%2$s 中名為 %1$s 的檔案使 Ruslin 暫停。
 About	關於
 Add the source to saved photos and videos	在儲存的照片和影片中加入來源資訊
 Ads and privacy	廣告與隱私
@@ -19,7 +19,7 @@ Asks Android to run Instagram at your screen's fastest refresh rate, at the same
 Back	返回
 Before you sign in	登入之前
 Cancel	取消
-Chat saved in Downloads/Buwin.	聊天已存到下載/Buwin。
+Chat saved in Downloads/Ruslin.	聊天已存到下載/Ruslin。
 Chat saved in the app's Download folder.	聊天已存到應用程式的下載資料夾。
 Clear diagnostic data	清除診斷資料
 Copy a quick report or save the full one to %1$s. Links, IDs, cookies and sign-in details are left out. Check it for other private text before you share it.	複製簡要報告，或將完整報告儲存至 %1$s。報告不含連結、ID、Cookie 與登入資訊。分享前，請確認是否還有其他私人文字。
@@ -30,7 +30,7 @@ Couldn't find this chat's messages.	找不到這個聊天的訊息。
 Couldn't put back the diagnostic data. Try again.	無法還原診斷資料，請再試一次。
 Couldn't save the chat.	無法儲存聊天。
 Couldn't start the report export. Try again shortly.	無法開始匯出報告，請稍後再試。
-Couldn't turn Buwin back on. Try again.	無法重新啟用 Buwin，請再試一次。
+Couldn't turn Ruslin back on. Try again.	無法重新啟用 Ruslin，請再試一次。
 Debug logging	偵錯記錄
 Diagnostic data cleared. Tap again to put it back.	已清除診斷資料。再次點擊即可還原。
 Diagnostic data put back.	已還原診斷資料。
@@ -82,16 +82,16 @@ GPL-3.0, with the notices of the projects this is built on	GPL-3.0，以及本�
 Gray out stories you've watched	將已看過的限時動態顯示為灰色
 Hide ads	隱藏廣告
 How far a photo or video you're saving has got, with a button to cancel it	顯示照片或影片的儲存進度，並提供取消按鈕
-Buwin %1$s on Instagram %2$s	Buwin %1$s，Instagram %2$s
-Buwin is on	Buwin 已啟用
-Buwin is paused	Buwin 已暫停
-Buwin pauses when Instagram restarts.	重新啟動 Instagram 後，Buwin 將會暫停。
-Buwin saves	Buwin 儲存項目
-Buwin settings	Buwin 設定
-Buwin settings couldn't open	無法開啟 Buwin 設定
-Buwin settings are locked	Buwin 設定已鎖定
-Buwin turns back on when Instagram restarts.	重新啟動 Instagram 後，Buwin 將會重新啟用。
-Instagram crashed or froze within a minute of starting three times in a row, so Buwin paused itself.	Instagram 連續三次在啟動後一分鐘內當機或無回應，因此 Buwin 已自動暫停。
+Ruslin %1$s on Instagram %2$s	Ruslin %1$s，Instagram %2$s
+Ruslin is on	Ruslin 已啟用
+Ruslin is paused	Ruslin 已暫停
+Ruslin pauses when Instagram restarts.	重新啟動 Instagram 後，Ruslin 將會暫停。
+Ruslin saves	Ruslin 儲存項目
+Ruslin settings	Ruslin 設定
+Ruslin settings couldn't open	無法開啟 Ruslin 設定
+Ruslin settings are locked	Ruslin 設定已鎖定
+Ruslin turns back on when Instagram restarts.	重新啟動 Instagram 後，Ruslin 將會重新啟用。
+Instagram crashed or froze within a minute of starting three times in a row, so Ruslin paused itself.	Instagram 連續三次在啟動後一分鐘內當機或無回應，因此 Ruslin 已自動暫停。
 Instagram stops showing the screen that says this version is too old. A patched build doesn't update on its own, so this keeps it usable.	不再顯示 Instagram 版本過舊的畫面。修補過的版本不會自行更新，此功能可讓它繼續使用。
 Instagram's own checks of who signed the app keep passing on this patched build.	讓修補過的版本繼續通過 Instagram 本身對應用程式簽署者的檢查。
 Joining the picture and sound	正在合併影像與聲音
@@ -105,7 +105,7 @@ No app can open the bug report.	手機上沒有可開啟問題回報的應用程
 Not saved: that isn't an Instagram photo or video	未儲存：這不是 Instagram 照片或影片
 Not saved: the file is over 512 MB	未儲存：檔案超過 512 MB
 OK	確認
-Pause Buwin	暫停 Buwin
+Pause Ruslin	暫停 Ruslin
 Pause and diagnostics	暫停與診斷
 Instagram accepts this build	讓 Instagram 接受此版本
 Record patch activity and show errors for a bug report. Leave off during normal use.	記錄修補程式活動並顯示錯誤，以供回報問題。平常使用時請保持關閉。
@@ -123,7 +123,7 @@ Saved. Restart Instagram to apply this change.	已儲存。請重新啟動 Insta
 Saving a photo	正在儲存照片
 Saving a video	正在儲存影片
 Saving...	儲存中…
-Saving... You can cancel from Downloads in Buwin settings.	儲存中…你可以從 Buwin 設定中的「下載」取消。
+Saving... You can cancel from Downloads in Ruslin settings.	儲存中…你可以從 Ruslin 設定中的「下載」取消。
 Set when you patched	套用修補程式時設定
 Settings couldn't open	無法開啟設定
 Settings couldn't refresh completely. Reopen settings and try again.	設定未能完整重新整理，請重新開啟設定後再試一次。
@@ -138,7 +138,7 @@ Couldn't hide this notice. Try again.	無法隱藏此通知，請再試一次。
 Tap to turn it back on.	點擊即可重新啟用。
 The report isn't saved yet. Try again in a moment.	目前還無法儲存診斷報告，請稍後再試。
 Couldn't save the diagnostic report. Try again.	無法儲存診斷報告，請再試一次。
-The file %1$s couldn't be removed. Delete it from %2$s to turn Buwin back on.	無法移除檔案 %1$s。請從 %2$s 刪除它，以重新啟用 Buwin。
+The file %1$s couldn't be removed. Delete it from %2$s to turn Ruslin back on.	無法移除檔案 %1$s。請從 %2$s 刪除它，以重新啟用 Ruslin。
 Couldn't finish that change. Showing what's saved.	未能完成更新設定，目前顯示的是已儲存的值。
 There's no diagnostic data to clear.	沒有可清除的診斷資料。
 There's no diagnostic data to put back.	沒有可還原的診斷資料。
@@ -149,7 +149,7 @@ Version %1$s for Instagram %2$s	版本 %1$s，適用於 Instagram %2$s
 While you view anonymously, a story you've watched turns gray and moves to the end of the row, on this phone only. Instagram still isn't told you watched it.	匿名觀看時，已看過的限時動態會變成灰色並移到橫列末端，僅在這支手機上生效。Instagram 仍不會得知你已觀看。
 Writes the account that posted, the post date and a link to the post into a saved photo or video, in the EXIF or MP4 tags a gallery or exiftool reads. JPEG photos and MP4 videos only, and only what the save knows. The picture and the sound are unchanged.	將發文帳號、貼文日期及貼文連結寫入儲存的照片或影片，也就是相簿或 exiftool 可讀取的 EXIF 或 MP4 標籤。僅適用於 JPEG 照片和 MP4 影片，且只會寫入儲存時可取得的資訊。畫面和聲音本身不會改變。
 You	你
-You paused Buwin.	你已暫停 Buwin。
+You paused Ruslin.	你已暫停 Ruslin。
 the re-signed build fix	重新簽署版本修正
 Don't send reel watch history	不傳送 Reels 觀看記錄
 Stops telling Instagram which reels you watched or how far you got. Instagram uses that to pick your Reels. Watched reels may come back.	不再向 Instagram 回報你看過哪些 Reels 或觀看進度。Instagram 會用這些資料推薦 Reels，因此已看過的 Reels 可能再次出現。
@@ -395,7 +395,7 @@ Pure black dark mode isn't in this build	這個版本沒有 AMOLED 純黑模式
 To make dark mode pure black instead of dark gray, which can save battery on an OLED screen, pick Pure black dark mode in Morphe Manager the next time you patch Instagram.	想讓深色模式變成純黑而不是深灰（在 OLED 螢幕上可以省電），下次修補 Instagram 時，請在 Morphe Manager 中選取 AMOLED 純黑模式。
 the pure black dark mode	純黑深色模式
 No Play Store updates	停用 Play 商店更新
-Google Play won't offer Meta's updates over this build. To go back to the normal Instagram, uninstall this one first, which deletes Instagram's data on this phone. Later Buwin builds need Change version code too, or they won't install over this one.	Google Play 不會再為此版本提供 Meta 的更新。若要恢復一般 Instagram，請先解除安裝此版本，這會刪除手機上的 Instagram 資料。之後的 Buwin 版本也需套用「變更版本號碼」，否則無法覆蓋安裝。
+Google Play won't offer Meta's updates over this build. To go back to the normal Instagram, uninstall this one first, which deletes Instagram's data on this phone. Later Ruslin builds need Change version code too, or they won't install over this one.	Google Play 不會再為此版本提供 Meta 的更新。若要恢復一般 Instagram，請先解除安裝此版本，這會刪除手機上的 Instagram 資料。之後的 Ruslin 版本也需套用「變更版本號碼」，否則無法覆蓋安裝。
 the raised version code	提高版本號碼
 Sharing	分享
 Hide group buttons	隱藏群組按鈕
@@ -477,23 +477,23 @@ Updating remembered positions...	正在更新記住的播放位置…
 Undo cleared positions	復原清除播放位置
 Clear remembered positions	清除記住的播放位置
 Undo is available until %1$s.	可在 %1$s 前復原。
-Buwin remembers where you stopped in up to 200 videos for 30 days. Tap to clear them from this device.	Buwin 最多會記住 200 部影片的停止位置，保留 30 天。點擊即可從此裝置清除。
+Ruslin remembers where you stopped in up to 200 videos for 30 days. Tap to clear them from this device.	Ruslin 最多會記住 200 部影片的停止位置，保留 30 天。點擊即可從此裝置清除。
 Remembered playback positions restored.	已還原記住的播放位置。
 Undo has expired.	復原期限已過。
 You cleared the remembered playback positions.	你已清除記住的播放位置。
 Couldn't update remembered playback positions.	無法更新記住的播放位置。
 Settings backup	設定備份
-Export Buwin settings	匯出 Buwin 設定
+Export Ruslin settings	匯出 Ruslin 設定
 Choose a file for your installed patches' settings. Accounts and history stay on this device.	選擇檔案以儲存已安裝修補程式的設定。帳號與記錄仍留在此裝置上。
-Import Buwin settings	匯入 Buwin 設定
+Import Ruslin settings	匯入 Ruslin 設定
 Choose a settings file. All valid choices apply together, and ones this version doesn't know are skipped. The Undo row shows how long you can undo.	選擇設定檔案。所有有效選項會一併套用，此版本不認得的選項則會略過。「復原」列會顯示可復原的期限。
 Undo settings import	復原設定匯入
 Undo is available until %1$s. Restarting Instagram discards Undo.	可在 %1$s 前復原。重新啟動 Instagram 後將無法復原。
 No settings import to undo.	沒有可復原的設定匯入。
 There's no file picker. Your settings haven't changed.	這支手機沒有檔案選擇器。你的設定未變更。
 Couldn't use that file. Your settings haven't changed.	無法使用此設定檔案。你的設定未變更。
-Buwin settings exported.	已匯出 Buwin 設定。
-Couldn't export Buwin settings. Try another file.	無法匯出 Buwin 設定，請嘗試其他檔案。
+Ruslin settings exported.	已匯出 Ruslin 設定。
+Couldn't export Ruslin settings. Try another file.	無法匯出 Ruslin 設定，請嘗試其他檔案。
 Settings restored.	已還原設定。
 Imported %1$d settings. Skipped %2$d that this version doesn't know.	已匯入 %1$d 項設定，略過此版本不認得的 %2$d 項設定。
 Imported %1$d settings.	已匯入 %1$d 項設定。
@@ -556,7 +556,7 @@ Preparing diagnostic report...	正在準備診斷報告…
 Saving diagnostic report...	正在儲存診斷報告…
 Diagnostic report saved.	已儲存診斷報告。
 Choose a file for the settings export.	請選擇匯出設定的檔案。
-Exporting Buwin settings...	正在匯出 Buwin 設定…
+Exporting Ruslin settings...	正在匯出 Ruslin 設定…
 Settings export canceled.	已取消匯出設定。
 Round handle on the seek bar	進度列圓形拖曳鈕
 Adds a white round handle to the seek bar that you can drag. Ads keep their own bar.	在進度列新增可拖曳的白色圓形拖曳鈕。廣告仍使用原本的進度列。
@@ -584,8 +584,8 @@ Creator tools	創作者工具
 Home feed picker	首頁動態選擇器
 Custom tab	自訂分頁
 Off	關閉
-Tab long presses keep Instagram's own action. Choose one to open Buwin instead.	長按分頁會保留 Instagram 原本的操作。選擇一個分頁，改為開啟 Buwin。
-Long press %1$s to open Buwin instead of that tab's usual action. Normal taps and other tabs stay the same. Only tabs your account shows can be used.	長按 %1$s 會開啟 Buwin，取代該分頁原本的操作。一般點擊與其他分頁不受影響。僅可使用帳號有顯示的分頁。
+Tab long presses keep Instagram's own action. Choose one to open Ruslin instead.	長按分頁會保留 Instagram 原本的操作。選擇一個分頁，改為開啟 Ruslin。
+Long press %1$s to open Ruslin instead of that tab's usual action. Normal taps and other tabs stay the same. Only tabs your account shows can be used.	長按 %1$s 會開啟 Ruslin，取代該分頁原本的操作。一般點擊與其他分頁不受影響。僅可使用帳號有顯示的分頁。
 A sideways swipe no longer moves you between Home, Reels and the other main tabs. Tap the tab bar instead. Stop swipe to create covers the camera.	左右滑動不再切換首頁、Reels 與其他主要分頁，請改點擊分頁列。相機則由「停用滑動建立」控制。
 Ask for larger photos	要求更大尺寸的照片
 Empties Home on purpose, so you see the stories row and nothing under it. Profiles, Explore and Reels still show posts. Pull down on Home to refresh after changing it.	刻意清空動態首頁，只顯示限時動態橫列，下方不顯示內容。個人檔案、探索與 Reels 仍會顯示貼文。變更後請下拉重新整理首頁。
@@ -626,9 +626,9 @@ New message	新訊息
 Notifications	通知
 Puts every notification from Instagram in one group that shows how many it holds, so they don't fill your notification shade. Tapping one still opens it.	將所有 Instagram 通知合併為一組並顯示數量，避免佔滿通知欄。點擊通知仍可開啟對應內容。
 Right away	立即
-Set a phone screen lock so Buwin can lock Instagram.	請先在手機上設定螢幕鎖定，Buwin 才能鎖定 Instagram。
-Set a phone screen lock so Buwin can lock messages.	請先在手機上設定螢幕鎖定，Buwin 才能鎖定私訊。
-Set a phone screen lock so Buwin can lock Saved.	請先在手機上設定螢幕鎖定，Buwin 才能鎖定「已儲存」。
+Set a phone screen lock so Ruslin can lock Instagram.	請先在手機上設定螢幕鎖定，Ruslin 才能鎖定 Instagram。
+Set a phone screen lock so Ruslin can lock messages.	請先在手機上設定螢幕鎖定，Ruslin 才能鎖定私訊。
+Set a phone screen lock so Ruslin can lock Saved.	請先在手機上設定螢幕鎖定，Ruslin 才能鎖定「已儲存」。
 Hides the cards between posts that ask you to rate what you saw.	隱藏貼文之間請你評價所看內容的卡片。
 Hides the rows of products to shop and live shopping that Instagram puts between posts, and the shop tiles in Explore. Posts with tagged products don't show the shopping bag.	隱藏 Instagram 在貼文之間插入的商品與直播購物橫列，以及探索中的商店方塊。標註商品的貼文也不會顯示購物袋。
 Unlock	解鎖
@@ -638,7 +638,7 @@ Your inbox and chats stay covered until your fingerprint, face or screen lock sa
 Your messages are locked	你的私訊已鎖定
 Allow screenshots	允許截圖
 Ghost mode partly changed. Check the switches below.	無法變更所有幽靈模式開關，請在下方確認。
-Ghost mode partly changed. Check Buwin settings.	無法變更所有幽靈模式開關，請開啟 Buwin 設定確認。
+Ghost mode partly changed. Check Ruslin settings.	無法變更所有幽靈模式開關，請開啟 Ruslin 設定確認。
 Don't report screenshots	不回報截圖
 Ghost mode	幽靈模式
 Ghost mode is off, and so is each of its switches.	幽靈模式與其所有開關皆已關閉。
@@ -729,14 +729,14 @@ Descriptions behind an info button	說明收在資訊按鈕後
 Shows each switch by its name alone. Tap the i next to a name to read what it does.	每個開關只顯示名稱。點一下名稱旁的 i 即可查看它的作用。
 Expanded	已展開
 Collapsed	已收合
-Hide the Buwin row in Instagram's menu	隱藏 Instagram 選單中的 Buwin 項目
+Hide the Ruslin row in Instagram's menu	隱藏 Instagram 選單中的 Ruslin 項目
 Settings shortcut on the app icon	應用程式圖示的設定捷徑
 Open settings from the logo	從標誌開啟設定
-Puts Buwin settings in the menu you get by holding Instagram's icon. Off, it leaves that menu.	在長按 Instagram 圖示顯示的選單中加入 Buwin 設定。關閉後會從該選單移除。
+Puts Ruslin settings in the menu you get by holding Instagram's icon. Off, it leaves that menu.	在長按 Instagram 圖示顯示的選單中加入 Ruslin 設定。關閉後會從該選單移除。
 A long press on the Instagram logo at the top of Home opens these settings. Off, the long press goes back to Instagram.	長按首頁頂端的 Instagram 標誌即可開啟這些設定。關閉後，長按會恢復 Instagram 原本的操作。
 The last way into these settings stays on.	最後一個設定入口會維持啟用。
-No other way into Buwin is on, so the row stays in Instagram's menu.	目前未啟用其他 Buwin 入口，因此 Instagram 選單中的項目會保留。
-Instagram's Settings and activity screen leaves out the Buwin row while another way here opens Buwin. With every other way off, the row comes back.	啟用其他 Buwin 入口時，Instagram 的「設定和動態」畫面會隱藏 Buwin 項目。關閉所有其他入口後，此項目會重新出現。
+No other way into Ruslin is on, so the row stays in Instagram's menu.	目前未啟用其他 Ruslin 入口，因此 Instagram 選單中的項目會保留。
+Instagram's Settings and activity screen leaves out the Ruslin row while another way here opens Ruslin. With every other way off, the row comes back.	啟用其他 Ruslin 入口時，Instagram 的「設定和動態」畫面會隱藏 Ruslin 項目。關閉所有其他入口後，此項目會重新出現。
 Stop loading stories and highlights	停止載入限時動態與精選
 Takes the Comment button and the comment count off the posts in your feed.	移除動態首頁貼文的留言按鈕與留言數。
 # context: Comments: a second Hide comments switch that takes the Reply button off each comment in a comment sheet (#619). Reply and View more replies are Instagram's own labels under a comment; use this language's Instagram words for them.
@@ -871,8 +871,8 @@ Bio copied	已複製個人簡介
 Copy bio	複製個人簡介
 Copy username and bio	複製使用者名稱與個人簡介
 Profile extras button	個人檔案額外選項按鈕
-Puts a button next to the three dots on profiles that opens Buwin's profile actions. Needs Save profile picture, View profile picture or Copy username and bio on. The rows in the three-dot menu stay too.	在個人檔案的三點按鈕旁新增按鈕，開啟 Buwin 的個人檔案操作。需開啟「儲存個人檔案相片」、「檢視個人檔案相片」或「複製使用者名稱與個人簡介」其中一項。三點選單中的選項仍會保留。
-Buwin profile actions	Buwin 個人檔案操作
+Puts a button next to the three dots on profiles that opens Ruslin's profile actions. Needs Save profile picture, View profile picture or Copy username and bio on. The rows in the three-dot menu stay too.	在個人檔案的三點按鈕旁新增按鈕，開啟 Ruslin 的個人檔案操作。需開啟「儲存個人檔案相片」、「檢視個人檔案相片」或「複製使用者名稱與個人簡介」其中一項。三點選單中的選項仍會保留。
+Ruslin profile actions	Ruslin 個人檔案操作
 Nothing to do for this profile	此個人檔案沒有可用的操作
 Couldn't copy the bio	無法複製個人簡介
 Couldn't open the picture	無法開啟相片
@@ -919,9 +919,9 @@ Red	紅色
 Orange	橘色
 Green	綠色
 Teal	藍綠色
-# context: Layout switch; it puts Buwin's logo on the screen Android shows while Instagram starts
-Buwin launch screen	Buwin 啟動畫面
-Shows Buwin's logo instead of Instagram's on the screen you see while Instagram starts, on Android 13 and newer. It shows from the next start.	在 Android 13 以上版本，將 Instagram 啟動畫面的標誌改為 Buwin。下次啟動時顯示。
+# context: Layout switch; it puts Ruslin's logo on the screen Android shows while Instagram starts
+Ruslin launch screen	Ruslin 啟動畫面
+Shows Ruslin's logo instead of Instagram's on the screen you see while Instagram starts, on Android 13 and newer. It shows from the next start.	在 Android 13 以上版本，將 Instagram 啟動畫面的標誌改為 Ruslin。下次啟動時顯示。
 # context: Downloads switch under Download feed videos; it adds Download cover to a feed video post's menu
 Download video covers	下載影片封面
 Adds Download cover to the menu of a feed post with a video, and of a carousel showing one. It saves the still picture shown before the video plays, at its largest size.	在動態首頁影片貼文與目前顯示影片的輪播貼文選單中新增「下載封面」，以最大尺寸儲存影片播放前的靜態圖片。
@@ -1019,10 +1019,10 @@ Open a chat in Instagram, then come back here to pin it.	先在 Instagram 開啟
 %1$s is shown again	已重新顯示 %1$s
 Pick the playback quality with a tab long press	長按分頁選擇播放畫質
 Tab long presses keep Instagram's own action. Choose one to pick the playback quality instead.	長按分頁會保留 Instagram 原本的操作。選擇一個分頁，改為選擇播放畫質。
-Long press %1$s to pick the playback quality instead of that tab's usual action. Normal taps and other tabs stay the same. Needs Default playback quality on. If the same tab opens Buwin, that comes first.	長按 %1$s 會選擇播放畫質，取代該分頁原本的操作。一般點擊與其他分頁不受影響。需啟用「預設播放畫質」。若同一分頁也用來開啟 Buwin，會優先開啟 Buwin。
+Long press %1$s to pick the playback quality instead of that tab's usual action. Normal taps and other tabs stay the same. Needs Default playback quality on. If the same tab opens Ruslin, that comes first.	長按 %1$s 會選擇播放畫質，取代該分頁原本的操作。一般點擊與其他分頁不受影響。需啟用「預設播放畫質」。若同一分頁也用來開啟 Ruslin，會優先開啟 Ruslin。
 Playback quality: %1$s. The next video uses it.	播放畫質：%1$s。下一部開啟的影片會使用此畫質。
-Couldn't save the quality. Set it in Buwin settings.	無法儲存播放畫質，請開啟 Buwin 設定進行設定。
-Support Buwin	支持 Buwin
+Couldn't save the quality. Set it in Ruslin settings.	無法儲存播放畫質，請開啟 Ruslin 設定進行設定。
+Support Ruslin	支持 Ruslin
 Hide the Home tab	隱藏首頁分頁
 Takes Home off the tab bar. Your Start tab opens wherever Home would, so pick one other than Home that's on the bar, or Home stays. Restart Instagram to see the change.	從分頁列移除首頁。原本開啟首頁的位置會改為開啟「啟動分頁」，因此請選擇分頁列上首頁以外的分頁，否則首頁仍會保留。請重新啟動 Instagram 以套用變更。
 Hide the Search tab	隱藏搜尋分頁
@@ -1163,8 +1163,8 @@ Full screen Messages	全螢幕私訊
 Hides the status bar and the navigation bar while your messages or a chat shows. Swipe in from the edge to bring them back for a moment. Back and the keyboard work as usual.	顯示私訊或聊天時隱藏狀態列與導覽列。從邊緣向內滑動可短暫顯示。返回與鍵盤仍可照常使用。
 Hide Notes on profile pictures	隱藏個人檔案相片上的筆記
 Takes the Notes bubble off profile pictures, yours included. Notes in Messages stay as they are.	移除個人檔案相片上的筆記泡泡，自己的也適用。私訊中的筆記不受影響。
-# context: the line that opens a category's page in Buwin settings, under the page title
-How you open Buwin and lay out settings.	開啟 Buwin 的方式與設定版面。
+# context: the line that opens a category's page in Ruslin settings, under the page title
+How you open Ruslin and lay out settings.	開啟 Ruslin 的方式與設定版面。
 Hide ads and share less with Instagram.	隱藏廣告，減少與 Instagram 分享的資訊。
 Choose what Home shows and how it behaves.	選擇首頁顯示的內容與操作方式。
 Control where Meta AI appears.	選擇 Meta AI 出現的位置。
@@ -1184,10 +1184,10 @@ Save photos, videos and more, and choose where they go.	儲存照片、影片等
 Stop background work Instagram doesn't need.	停止 Instagram 不必要的背景工作。
 Stop Instagram from saying this version is too old.	不再讓 Instagram 顯示版本過舊的提示。
 Chosen when you patched, so Pause leaves them on. Patch again to change them.	這些項目在套用修補程式時決定，暫停時仍會啟用。若要變更，請重新套用修補程式。
-Save your Buwin choices to a file, or bring them back.	將 Buwin 設定儲存為檔案，或從檔案還原。
+Save your Ruslin choices to a file, or bring them back.	將 Ruslin 設定儲存為檔案，或從檔案還原。
 Your version, the source code and licenses.	查看版本、原始碼與授權條款。
 Open settings with a long press on your profile's menu	長按個人檔案選單開啟設定
-A long press on the menu button, the three lines at the top right of your own profile, opens Buwin. A tap still opens Instagram's menu, and other profiles stay the same.	長按自己個人檔案右上角的三條線選單按鈕，即可開啟 Buwin。點擊仍會開啟 Instagram 選單，其他人的個人檔案不受影響。
+A long press on the menu button, the three lines at the top right of your own profile, opens Ruslin. A tap still opens Instagram's menu, and other profiles stay the same.	長按自己個人檔案右上角的三條線選單按鈕，即可開啟 Ruslin。點擊仍會開啟 Instagram 選單，其他人的個人檔案不受影響。
 Hide the top bar on the Reels tab	隱藏 Reels 分頁頂端列
 Takes away the row at the top of the Reels tab, with the Reels title, the camera button and anything else Instagram puts there. Reels you open from a profile, a post or a chat keep theirs. The camera still opens from Home.	移除 Reels 分頁頂端的整列內容，包括 Reels 標題、相機按鈕與 Instagram 放在該處的其他項目。從個人檔案、貼文或聊天開啟的 Reels 仍會保留頂端列。相機仍可從首頁開啟。
 Hide the top bar on other reels	隱藏其他 Reels 的頂端列
@@ -1238,10 +1238,10 @@ Hide the pause icon on reels	隱藏 Reels 上的暫停圖示
 A paused reel shows just its frame, without the big pause icon and the sound button over it. Tap the reel to play it again.	暫停的 Reel 只顯示畫面，不會再蓋上大大的暫停圖示和聲音按鈕。點一下 Reel 即可繼續播放。
 Keep clear mode on	保持清爽模式
 Turn on Instagram's clear mode on a reel and the next reels open in it too. Leave clear mode yourself and the next reels show their buttons again.	在 Reel 啟用 Instagram 的清爽模式後，後續 Reels 也會以此模式開啟。手動離開清爽模式後，後續 Reels 會重新顯示按鈕。
-# context: Reels settings: a switch under Keep clear mode on (#138). Clear mode is the name used for Instagram's own mode that hides a reel's buttons; Allow screenshots is Buwin's switch of that name
+# context: Reels settings: a switch under Keep clear mode on (#138). Clear mode is the name used for Instagram's own mode that hides a reel's buttons; Allow screenshots is Ruslin's switch of that name
 Start every reel in clear mode	每個 Reel 都以清爽模式開始
 Reels open in clear mode from the first one, with no tap. Leave it yourself and the next reels show their buttons again. Instagram blocks screenshots in clear mode unless Allow screenshots is on.	從第一個 Reel 起就以清爽模式開啟，不必點按。手動離開清爽模式後，後續 Reels 會重新顯示按鈕。除非開啟「允許截圖」，否則 Instagram 會在清爽模式中封鎖截圖。
-# context: Reels settings: a switch under Start every reel in clear mode (#480). It stops the short vibration Instagram plays when a reel opens in clear mode; Keep clear mode on is Buwin's switch of that name, so use the same words as that row
+# context: Reels settings: a switch under Start every reel in clear mode (#480). It stops the short vibration Instagram plays when a reel opens in clear mode; Keep clear mode on is Ruslin's switch of that name, so use the same words as that row
 Don't vibrate in clear mode	清爽模式中不震動
 Stops the short buzz Instagram plays when a reel opens in clear mode. With Keep clear mode on, that's every swipe.	Reel 以清爽模式開啟時，停止 Instagram 播放的短暫震動。開啟「保持清爽模式」時，每次滑動都會震動。
 # context: Reels settings: a switch under Don't vibrate in clear mode (#480). It keeps the seek bar on screen in clear mode; seek bar and clear mode use the same words as Keep a seek bar and Keep clear mode on
@@ -1249,14 +1249,14 @@ Always show seek bar in clear mode	清爽模式中一律顯示進度列
 Keeps the seek bar on a reel in clear mode, and you can still drag it, while the other buttons stay hidden. Short reels get a bar too, in clear mode or not.	在清爽模式的 Reel 上保留進度列，仍可拖曳，其他按鈕維持隱藏。不論是否為清爽模式，短 Reels 也會有進度列。
 Unlock with	解鎖方式
 Phone lock	手機鎖定
-Buwin PIN	Buwin PIN 碼
+Ruslin PIN	Ruslin PIN 碼
 A PIN you set here unlocks your messages, in place of your screen lock. It can't be recovered, only cleared by clearing Instagram's storage.	使用在此設定的 PIN 碼解鎖私訊，取代螢幕鎖定。PIN 碼無法復原，只能透過清除 Instagram 儲存空間來移除。
 Your fingerprint, face or screen lock unlocks your messages.	使用指紋、臉部或螢幕鎖定解鎖私訊。
 Fingerprint or face only	僅限指紋或臉部
 Only your fingerprint or face unlocks your messages. If the phone has none set up, your screen lock does.	只有指紋或臉部能解鎖私訊。手機若尚未設定任何一種，則由螢幕鎖定解鎖。
 Add a fingerprint or face in your phone's settings first.	請先在手機設定中新增指紋或臉部。
 This phone has no fingerprint or face unlock to use.	這支手機沒有可用的指紋或臉部解鎖。
-Your phone won't let Buwin use your fingerprint or face right now. Check its fingerprint and face settings.	手機目前不允許 Buwin 使用你的指紋或臉部。請檢查手機的指紋和臉部設定。
+Your phone won't let Ruslin use your fingerprint or face right now. Check its fingerprint and face settings.	手機目前不允許 Ruslin 使用你的指紋或臉部。請檢查手機的指紋和臉部設定。
 Set or change the 4 to 8 digit PIN. It stays on this phone and isn't in a backup.	設定或變更 4 至 8 位數的 PIN 碼。僅保留在此手機上，不會包含在備份中。
 PIN saved.	已儲存 PIN 碼。
 PIN	PIN 碼
@@ -1270,7 +1270,7 @@ Set a PIN	設定 PIN 碼
 Use 4 to 8 digits.	請使用 4 至 8 位數字。
 The PINs don't match.	兩次輸入的 PIN 碼不相符。
 Couldn't save the PIN.	無法儲存 PIN 碼。
-The PIN can't be recovered. To remove it, clear Instagram's storage in Android's app settings. That signs you out and resets Buwin's settings. A saved settings backup brings the rest back, but not the PIN.	PIN 碼無法復原。若要移除，請在 Android 應用程式設定中清除 Instagram 的儲存空間。這會將你登出並重設 Buwin 設定。已儲存的設定備份可還原其他設定，但不包含 PIN 碼。
+The PIN can't be recovered. To remove it, clear Instagram's storage in Android's app settings. That signs you out and resets Ruslin's settings. A saved settings backup brings the rest back, but not the PIN.	PIN 碼無法復原。若要移除，請在 Android 應用程式設定中清除 Instagram 的儲存空間。這會將你登出並重設 Ruslin 設定。已儲存的設定備份可還原其他設定，但不包含 PIN 碼。
 Open app info	開啟應用程式資訊
 Hide 'Are you interested?' bubbles	隱藏「感興趣嗎？」泡泡
 Hides the bubble under a post that asks 'Are you interested in this post?' with Not interested and Interested buttons. Nothing is answered for you.	隱藏貼文下方詢問「你對這則貼文感興趣嗎？」的泡泡及「不感興趣」、「感興趣」按鈕。不會代你作答。
@@ -1302,10 +1302,10 @@ Peek at the next carousel page	預覽下一張輪播頁面
 A carousel post's page sits a little in from the edges, with the start of the next page showing at the right.	輪播貼文的頁面會與邊緣稍微內縮，右側露出下一頁的開頭。
 Large	大
 Small	小
-# context: a toast shown once when safe mode has paused Buwin on its own after crashes at start
-Instagram kept crashing, so Buwin paused itself.	Instagram 一直當機，Buwin 已自動暫停。
-# context: the second toast after safe mode paused Buwin, saying where to turn it back on
-Turn it back on in Buwin settings.	請到 Buwin 設定重新開啟。
+# context: a toast shown once when safe mode has paused Ruslin on its own after crashes at start
+Instagram kept crashing, so Ruslin paused itself.	Instagram 一直當機，Ruslin 已自動暫停。
+# context: the second toast after safe mode paused Ruslin, saying where to turn it back on
+Turn it back on in Ruslin settings.	請到 Ruslin 設定重新開啟。
 # context: a toast when a save couldn't reach Instagram's servers or the connection dropped
 Download failed. Check your connection and try again.	下載失敗，請檢查連線後再試一次。
 # context: a toast when a save arrived incomplete or couldn't be written to the phone
@@ -1322,7 +1322,7 @@ Forgets everything Skip what's already saved remembers, for all your accounts. Y
 Download history cleared.	已清除下載記錄。
 Couldn't clear the download history. Try again.	無法清除下載記錄，請再試一次。
 Loading the picture...	正在載入圖片…
-# context: the settings row right above Support Buwin that opens a new bug report on GitHub
+# context: the settings row right above Support Ruslin that opens a new bug report on GitHub
 Report a problem	回報問題
 Opens a GitHub report with your versions and settings filled in. Add what happened.	開啟已填入版本與設定的 GitHub 問題回報，請補充發生的情況。
 Hide the reply bar on reels from chats	隱藏從聊天開啟的 Reels 回覆列
@@ -1339,7 +1339,7 @@ Instagram's own font. You can also pick your phone's font or a .ttf or .otf file
 Instagram's text uses your phone's font. Restart Instagram to see a change.	Instagram 文字使用手機字型。請重新啟動 Instagram 以套用變更。
 Instagram's text uses the font file you picked. Pick it again to change the file. Restart Instagram to see a change.	Instagram 文字使用所選字型檔案。再次選擇即可變更檔案。請重新啟動 Instagram 以套用變更。
 # context: toasts after a font file is picked in the Font list
-That file isn't a usable font. Yours didn't change.	Buwin 無法使用此字型檔案，你的字型未變更。
+That file isn't a usable font. Yours didn't change.	Ruslin 無法使用此字型檔案，你的字型未變更。
 Font saved. Restart Instagram to see it.	已儲存字型。請重新啟動 Instagram 以套用。
 # context: toast when Instagram starts and the picked font file won't load
 Couldn't load your font. Pick it again in Layout.	無法載入你的字型，請在「版面配置」重新選擇。
@@ -1440,18 +1440,18 @@ Ghost mode needs at least one switch to turn.	幽靈模式至少需要控制一�
 # context: Ghost mode: turning it on or off with a long press on a tab (#255). %1$s is a tab's name
 Turn Ghost mode on or off with a tab long press	長按分頁切換幽靈模式
 Tab long presses keep Instagram's own action. Choose one to turn Ghost mode on or off instead.	長按分頁會保留 Instagram 原本的操作。選擇一個分頁，改為開啟或關閉幽靈模式。
-Long press %1$s to turn Ghost mode on or off instead of that tab's usual action, and a toast says which way it went. Normal taps and other tabs stay the same. If the same tab opens Buwin or picks the playback quality, that comes first.	長按 %1$s 會開啟或關閉幽靈模式，取代該分頁原本的操作，並以短暫提示顯示切換結果。一般點擊與其他分頁不受影響。若同一分頁也用來開啟 Buwin 或選擇播放畫質，會優先執行那些操作。
-# context: Profiles: opening Your saved profiles with a long press on a tab (#629). %1$s is a tab's name; Saved profiles is Buwin's switch of that name
+Long press %1$s to turn Ghost mode on or off instead of that tab's usual action, and a toast says which way it went. Normal taps and other tabs stay the same. If the same tab opens Ruslin or picks the playback quality, that comes first.	長按 %1$s 會開啟或關閉幽靈模式，取代該分頁原本的操作，並以短暫提示顯示切換結果。一般點擊與其他分頁不受影響。若同一分頁也用來開啟 Ruslin 或選擇播放畫質，會優先執行那些操作。
+# context: Profiles: opening Your saved profiles with a long press on a tab (#629). %1$s is a tab's name; Saved profiles is Ruslin's switch of that name
 Open Saved profiles with a tab long press	長按分頁開啟已儲存的個人檔案
 Tab long presses keep Instagram's own action. Choose one to open Saved profiles instead.	長按分頁會保留 Instagram 原本的操作。選擇一個分頁，改為開啟已儲存的個人檔案。
-Long press %1$s to open Your saved profiles instead of that tab's usual action. Normal taps and other tabs stay the same. Needs Saved profiles on. If the same tab opens Buwin, picks the playback quality or turns Ghost mode, that comes first.	長按 %1$s 會開啟你儲存的個人檔案，取代該分頁原本的操作。一般點擊與其他分頁不受影響。需開啟「已儲存的個人檔案」。若同一分頁也用來開啟 Buwin、選擇播放畫質或切換幽靈模式，會優先執行那些操作。
+Long press %1$s to open Your saved profiles instead of that tab's usual action. Normal taps and other tabs stay the same. Needs Saved profiles on. If the same tab opens Ruslin, picks the playback quality or turns Ghost mode, that comes first.	長按 %1$s 會開啟你儲存的個人檔案，取代該分頁原本的操作。一般點擊與其他分頁不受影響。需開啟「已儲存的個人檔案」。若同一分頁也用來開啟 Ruslin、選擇播放畫質或切換幽靈模式，會優先執行那些操作。
 # context: Feed > switch and its summary under Start Home on Following; Favorites is Instagram's Home feed choice of that name, Search and Messages are Instagram's tabs (#643)
 Keep the tab bar on Favorites	在「最愛」保留分頁列
 Instagram hides the tab bar when Favorites opens from the top of Home. This keeps it, so Search and Messages stay a tap away.	從首頁頂端開啟「最愛」時，Instagram 會隱藏分頁列。這個選項會保留分頁列，讓「搜尋」和「私訊」隨時一點就到。
-# context: Feed: opening Instagram's Favorites feed with a long press on a tab (#643). %1$s is a tab's name; Saved profiles is Buwin's switch of that name
+# context: Feed: opening Instagram's Favorites feed with a long press on a tab (#643). %1$s is a tab's name; Saved profiles is Ruslin's switch of that name
 Open Favorites with a tab long press	長按分頁開啟「最愛」
 Tab long presses keep Instagram's own action. Choose one to open Favorites instead.	長按分頁會保留 Instagram 原本的操作。選擇一個分頁，改為開啟「最愛」。
-Long press %1$s to open Favorites instead of that tab's usual action. Normal taps and other tabs stay the same. If the same tab opens Buwin, picks the playback quality, turns Ghost mode or opens Saved profiles, that comes first.	長按 %1$s 會開啟「最愛」，取代該分頁原本的操作。一般點擊與其他分頁不受影響。若同一分頁也用來開啟 Buwin、選擇播放畫質、切換幽靈模式或開啟已儲存的個人檔案，會優先執行那些操作。
+Long press %1$s to open Favorites instead of that tab's usual action. Normal taps and other tabs stay the same. If the same tab opens Ruslin, picks the playback quality, turns Ghost mode or opens Saved profiles, that comes first.	長按 %1$s 會開啟「最愛」，取代該分頁原本的操作。一般點擊與其他分頁不受影響。若同一分頁也用來開啟 Ruslin、選擇播放畫質、切換幽靈模式或開啟已儲存的個人檔案，會優先執行那些操作。
 Buttons on the share sheet	分享表單按鈕
 Every button under the people on the share sheet shows. Untick the ones you don't use.	分享表單中聯絡人下方的所有按鈕皆會顯示。取消勾選用不到的按鈕。
 Left off the share sheet: %1$s.	分享表單中已隱藏：%1$s。
@@ -1559,8 +1559,8 @@ Show the whole reel	顯示完整的 Reels
 Every reel fits inside the screen, with black bars where its shape differs, so nothing is cut off at the sides. Works without Full screen Reels and wins over Fill the screen.	每支 Reels 都會完整放進螢幕，形狀不同的地方顯示黑邊，左右不會被裁切。不需要開啟全螢幕 Reels，並且優先於填滿螢幕。
 Removed from your story fonts	已從限時動態字型中移除
 Rows in Instagram's settings	Instagram 設定中的項目
-That file isn't a usable font. Nothing was added.	Buwin 無法使用此字型檔，因此未新增任何內容。
-That file isn't a usable font. Emoji didn't change.	Buwin 無法使用此字型檔，限時動態的表情符號字型未變更。
+That file isn't a usable font. Nothing was added.	Ruslin 無法使用此字型檔，因此未新增任何內容。
+That file isn't a usable font. Emoji didn't change.	Ruslin 無法使用此字型檔，限時動態的表情符號字型未變更。
 That reel isn't on their profile. It might be a trial reel.	該 Reel 不在對方的個人檔案中，可能是測試用 Reel。
 The red dots and counts for new messages and notifications take the color you picked. Restart Instagram to see the change.	新訊息和通知的紅點與數字會改用你選擇的顏色。請重新啟動 Instagram 以套用變更。
 Icons in the accent color	圖示使用強調色
@@ -1576,7 +1576,7 @@ Dark mode turns navy blue with charcoal gray panels, and light mode turns off-wh
 Your fonts in story text	限時動態文字的自訂字型
 Your story fonts	你的限時動態字型
 Date in backup file names	在備份檔名加入日期
-Add the current date and time when exporting settings. Off keeps Buwin-settings.json.	匯出設定時加入目前的日期與時間。關閉時保留 Buwin-settings.json。
+Add the current date and time when exporting settings. Off keeps Ruslin-settings.json.	匯出設定時加入目前的日期與時間。關閉時保留 Ruslin-settings.json。
 %1$s is the post's shortcode. Stories and unknown posts leave it out. Using it also names photos.	%1$s 是貼文網址中的短代碼。限時動態和未知貼文會省略。加入此代碼後，範本也會用於相片檔名。
 Videos and photos use %1$s. Unknown codes are left out.	影片和相片使用 %1$s。未知的代碼會省略。
 Tab bar layout	分頁列版面
@@ -1589,11 +1589,11 @@ Instagram picks the tab bar for your account, and it can switch between the two 
 Group or mute Instagram's notifications, and take suggestions off the Notifications page.	將 Instagram 通知分組或設為靜音，並移除通知頁面上的建議。
 Take suggestions and Featured off the Notifications page.	移除通知頁面上的建議和精選內容。
 Version warnings	版本警告
-Pause Buwin, lock these settings, or make a report when something breaks.	暫停 Buwin、鎖定這些設定，或在出問題時製作報告。
+Pause Ruslin, lock these settings, or make a report when something breaks.	暫停 Ruslin、鎖定這些設定，或在出問題時製作報告。
 Choose a folder	選擇資料夾
 Saves go to Movies and Pictures. Pick any folder instead, a hidden one too, and every photo and video goes there.	儲存的內容會放在 Movies 和 Pictures。你可以改選任何資料夾，包括隱藏資料夾，所有相片和影片都會存到那裡。
 Photos and videos go to %1$s. Tap to pick another folder.	相片和影片會存到 %1$s。輕觸即可選擇其他資料夾。
-Buwin can't reach %1$s anymore, so saves go to Movies and Pictures. Pick the folder again.	Buwin 已無法存取 %1$s，因此儲存的內容會放在 Movies 和 Pictures。請重新選擇資料夾。
+Ruslin can't reach %1$s anymore, so saves go to Movies and Pictures. Pick the folder again.	Ruslin 已無法存取 %1$s，因此儲存的內容會放在 Movies 和 Pictures。請重新選擇資料夾。
 Use Movies and Pictures	使用 Movies 和 Pictures
 Stop using the folder you picked. Saves go back to Movies and Pictures.	停止使用你選擇的資料夾。儲存的內容會改回放在 Movies 和 Pictures。
 Couldn't use that folder. Saves go where they did.	無法使用該資料夾。儲存的內容仍會存到原本的位置。
@@ -1623,7 +1623,7 @@ Stops the notification types you tick, even ones Instagram's own notification se
 Instagram hasn't set up its notification types on this phone yet. Open Instagram once, then come back here.	Instagram 尚未在這支手機上建立通知類型。請先開啟 Instagram 一次，再回到這裡。
 Unmute all	全部取消靜音
 Settings button on Home's header	首頁頂端的設定按鈕
-Adds a gear at the top of Home that opens Buwin settings. Restart Instagram to see the change.	在首頁頂端加入齒輪，可開啟 Buwin 設定。請重新啟動 Instagram 以套用變更。
+Adds a gear at the top of Home that opens Ruslin settings. Restart Instagram to see the change.	在首頁頂端加入齒輪，可開啟 Ruslin 設定。請重新啟動 Instagram 以套用變更。
 Download button on stories	限時動態的下載按鈕
 Puts a Download button at the top of a story, beside the three dots. One tap saves the photo or video in front, the same as Download in the menu.	在限時動態頂端的三個點旁加入下載按鈕。點一下就能儲存目前的相片或影片，與選單中的下載相同。
 Start reels muted	Reels 預設靜音
@@ -1751,7 +1751,7 @@ Stop videos looping	影片不重複播放
 Feed videos and reels stop at their last frame instead of playing again. Reels still loop while auto scroll is on, so it can move on.	動態中的影片和 Reels 會停在最後一格，不再重新播放。開啟自動捲動時，Reels 仍會重複播放，好讓它能切換到下一則。
 Not used while you've picked a folder. Saves go there.	已選擇資料夾時不會使用這個名稱，檔案會存到該資料夾。
 All	全部
-# context: names of the groups the settings categories fall into, shown over each group on the list of categories and on the chips above it next to All (#642): privacy, what the app shows, media and storage, how the app looks, and App for Buwin's own updates, backup, pause and about
+# context: names of the groups the settings categories fall into, shown over each group on the list of categories and on the chips above it next to All (#642): privacy, what the app shows, media and storage, how the app looks, and App for Ruslin's own updates, backup, pause and about
 Privacy	隱私
 Content	內容
 Media and storage	媒體與儲存空間
@@ -1764,10 +1764,10 @@ Tap to see all %1$d, by kind or by search.	輕觸即可依類型或搜尋查看�
 Instagram gradient on dark	深色底的 Instagram 漸層
 Retro Instagram	復古 Instagram
 Menu button on Home's header	首頁頂端的選單按鈕
-Adds a menu button at the top of Home with your viewing history, Ghost mode and Buwin settings. Restart Instagram to see the change.	在首頁頂端加入選單按鈕，內含瀏覽紀錄、鬼魂模式與 Buwin 設定。請重新啟動 Instagram 以套用變更。
+Adds a menu button at the top of Home with your viewing history, Ghost mode and Ruslin settings. Restart Instagram to see the change.	在首頁頂端加入選單按鈕，內含瀏覽紀錄、鬼魂模式與 Ruslin 設定。請重新啟動 Instagram 以套用變更。
 History button on Home's header	首頁頂端的紀錄按鈕
 Adds a clock at the top of Home that opens your viewing history in one tap. Restart Instagram to see the change.	在首頁頂端加入時鐘，輕觸一下即可開啟瀏覽紀錄。請重新啟動 Instagram 以套用變更。
-Buwin menu	Buwin 選單
+Ruslin menu	Ruslin 選單
 Seek bar button on feed videos	動態影片拖曳列按鈕
 Adds a small button at the bottom left of a feed video that shows or hides its seek bar. It works with Seek bar on feed videos on or off.	在動態影片左下角加入小按鈕，可顯示或隱藏拖曳列。無論動態影片拖曳列開或關都能使用。
 Seek bar	拖曳列
@@ -1822,7 +1822,7 @@ Remove from Stories priority	從限時動態優先順序移除
 Added to Stories priority	已加入限時動態優先順序
 Removed from Stories priority	已從限時動態優先順序移除
 Stories priority didn't change	限時動態優先順序沒有變更
-# context: last sentence of the Stories priority summary in Buwin settings > Stories; names the menu row Add to Stories priority (#641)
+# context: last sentence of the Stories priority summary in Ruslin settings > Stories; names the menu row Add to Stories priority (#641)
 To add someone, tap Add to Stories priority in their story's menu.	若要加入某人，請在對方限時動態的選單中點選「加入限時動態優先順序」。
 # context: Stories switch Stories priority, its summary, the Priority accounts row, its dialog message and the row's summaries (none, one account, several accounts) (#451)
 Stories priority	限時動態優先順序
@@ -1864,10 +1864,10 @@ That isn't a picture.	這不是圖片。
 That picture is over %1$d MB.	這張圖片超過 %1$d MB。
 Couldn't save the picture.	無法儲存圖片。
 Open a chat, tap the clock button next to the call buttons at the top, or long press the chat's name, and pick Jump to the first message or Jump to a date. The chat loads its older messages on its own, with a count and a Cancel button.	開啟聊天，點一下上方通話按鈕旁的時鐘按鈕，或長按聊天名稱，選擇「跳到第一則訊息」或「跳到某個日期」。聊天會自動載入較舊的訊息，並顯示數量和取消按鈕。
-Open a chat, tap the clock button next to the call buttons at the top, or long press the chat's name, and pick Export chat. The whole chat is saved as a text file in Downloads, Buwin folder, one line per message.	開啟聊天，點一下上方通話按鈕旁的時鐘按鈕，或長按聊天名稱，選擇「匯出聊天」。整個聊天會存成文字檔，放在「下載」的 Buwin 資料夾，每則訊息一行。
+Open a chat, tap the clock button next to the call buttons at the top, or long press the chat's name, and pick Export chat. The whole chat is saved as a text file in Downloads, Ruslin folder, one line per message.	開啟聊天，點一下上方通話按鈕旁的時鐘按鈕，或長按聊天名稱，選擇「匯出聊天」。整個聊天會存成文字檔，放在「下載」的 Ruslin 資料夾，每則訊息一行。
 Instagram stopped loading older messages.	Instagram 已停止載入較舊的訊息。
 Black settings page	黑色設定頁面
-Black rows and dialogs, with Buwin's name at the top.	黑色的列和對話框，頂端顯示 Buwin 名稱。
+Black rows and dialogs, with Ruslin's name at the top.	黑色的列和對話框，頂端顯示 Ruslin 名稱。
 Mark as read	標示為已讀
 Nothing to mark as read	沒有可標示為已讀的內容
 Mark as read button in chats	聊天中的「標示為已讀」按鈕
@@ -1875,7 +1875,7 @@ A check mark shows at the top of a chat while it hasn't told the other person yo
 # context: a switch on the Messages page and the eye it adds to a chat's header (#13). "Seen" is Instagram's own read receipt label in a chat. A tap on the eye opens a menu with the three rows after the summary; the toasts and the eye's spoken label say what the chat does now.
 Choose Seen in each chat	為每個聊天選擇「已讀」
 An eye at the top of each chat holds or sends Seen in that chat alone, whatever Read messages without the seen receipt says. Changing it doesn't send anything by itself.	每個聊天頂端的眼睛圖示可讓該聊天單獨保留或傳送「已讀」，不受「匿名查看私訊」影響。變更本身不會傳送任何內容。
-Use the Buwin setting	使用 Buwin 設定
+Use the Ruslin setting	使用 Ruslin 設定
 Hold Seen in this chat	在此聊天保留「已讀」
 Send Seen in this chat	在此聊天傳送「已讀」
 Seen held in this chat	此聊天會保留「已讀」
@@ -1970,12 +1970,12 @@ Attachment	附件
 Send	傳送
 Dim stories too	限時動態也調暗
 Burn-in guard also fades the top and bottom of a story while you watch without touching, the eye button too. Any tap brings them back.	不碰螢幕觀看限時動態時，防烙印保護也會讓上方和下方變暗，眼睛按鈕也一樣。輕觸任何地方即可恢復。
-# context: Reels settings: a switch for a speed icon beside each reel that opens a list of speeds, after Copy text button on reels (#480). Keep the reel speed is Buwin's switch of that name
+# context: Reels settings: a switch for a speed icon beside each reel that opens a list of speeds, after Copy text button on reels (#480). Keep the reel speed is Ruslin's switch of that name
 Speed button on reels	Reels 速度按鈕
 Puts a speed icon beside a reel. Tap it to pick a speed from 0.5x to 3x. With Keep the reel speed on, the next reels play at it too.	在 Reel 旁加入速度圖示。點一下即可選擇 0.5x 到 3x 的速度。開啟「保留 Reels 播放速度」時，之後的 Reels 也會以這個速度播放。
 Speed in the reel menu	Reel 選單中的速度
 Adds Playback speed to the menu a reel's three dots open. Pick a speed there from 0.5x to 3x. With Keep the reel speed on, the next reels play at it too.	在 Reel 三個點開啟的選單中加入「播放速度」。可在那裡選擇 0.5x 到 3x 的速度。開啟「保留 Reels 播放速度」時，之後的 Reels 也會以這個速度播放。
-# context: Reels settings: a switch for an icon beside each reel that does what Instagram's own Full screen row in the reel's menu does (#480). Full screen is Instagram's term for it (bundled 453 string packs: Vollbild, pantalla completa, layar penuh, schermo intero, 전체 화면, tela cheia, tam ekran, toàn màn hình, 全螢幕); Start every reel in clear mode is Buwin's switch of that name
+# context: Reels settings: a switch for an icon beside each reel that does what Instagram's own Full screen row in the reel's menu does (#480). Full screen is Instagram's term for it (bundled 453 string packs: Vollbild, pantalla completa, layar penuh, schermo intero, 전체 화면, tela cheia, tam ekran, toàn màn hình, 全螢幕); Start every reel in clear mode is Ruslin's switch of that name
 Full screen button on reels	Reels 全螢幕按鈕
 Puts a Full screen icon beside a reel, so one tap does what Full screen in its menu does. Start every reel in clear mode opens every reel that way.	在 Reel 旁加入全螢幕圖示，點一下就和選單中的「全螢幕」一樣。開啟「每個 Reel 都以清爽模式開始」後，每個 Reel 都會這樣開啟。
 # context: TalkBack label of the speed icon beside a reel (#480)
@@ -2058,7 +2058,7 @@ Custom	自訂
 # context: a row under Accent color where a color is typed as hex
 Custom color	自訂顏色
 # context: the Custom color dialog's message
-A color as six hex digits, like #4A6B82. Buwin makes it darker or lighter where text needs it. Restart Instagram to see it.	用六位十六進位數字表示的顏色，例如 #4A6B82。Buwin 會在文字需要的地方把它調深或調淺。重新啟動 Instagram 即可看到.
+A color as six hex digits, like #4A6B82. Ruslin makes it darker or lighter where text needs it. Restart Instagram to see it.	用六位十六進位數字表示的顏色，例如 #4A6B82。Ruslin 會在文字需要的地方把它調深或調淺。重新啟動 Instagram 即可看到.
 # context: the Custom color row's summary when nothing is typed yet
 None yet. Custom stays Instagram's blue until you type one.	尚未設定。輸入顏色前，自訂會維持 Instagram 的藍色.
 # context: shown under the Custom color field when what's typed isn't a color
@@ -2161,7 +2161,7 @@ Stop looping this video	停止重複播放這部影片
 Looping this video	正在重複播放這部影片
 This video plays once	這部影片只播放一次
 Loop didn't change	重複播放未變更
-# context: second sentence of the Stop videos looping summary in Buwin settings > Playback; names the menu row Loop this video (#610)
+# context: second sentence of the Stop videos looping summary in Ruslin settings > Playback; names the menu row Loop this video (#610)
 To loop one video anyway, tap Loop this video in its menu.	若仍想重複播放某一部影片，請在它的選單中點選「重複播放這部影片」。
 # context: row in a story's three-dot menu while Loop a story is off; makes only the story on screen play again from the start when it ends (#610)
 Loop this story	重複播放這則限時動態
@@ -2169,17 +2169,17 @@ Stop looping this story	停止重複播放這則限時動態
 # context: toasts after tapping Loop this story or Stop looping this story (#610)
 Looping this story	正在重複播放這則限時動態
 This story plays once	這則限時動態只播放一次
-# context: last sentence of the Loop a story summary in Buwin settings > Stories; names the menu row Loop this story (#610)
+# context: last sentence of the Loop a story summary in Ruslin settings > Stories; names the menu row Loop this story (#610)
 To loop one story, tap Loop this story in its menu.	若要重複播放某一則限時動態，請在它的選單中點選「重複播放這則限時動態」。
-# context: switch in Buwin settings > Feed; removes posts whose author is a business or creator (professional) Instagram account from Home (#579)
+# context: switch in Ruslin settings > Feed; removes posts whose author is a business or creator (professional) Instagram account from Home (#579)
 Hide posts from business and creator accounts	隱藏商業和創作者帳號的貼文
 Removes posts by business and creator accounts from Home and Following, friends who use one included. Pull down on Home to refresh after changing it.	從首頁與追蹤中移除商業和創作者帳號的貼文，包括使用這類帳號的朋友。變更後請下拉重新整理首頁。
 # context: added after the summary of Hide posts from business and creator accounts; Favorites is the feed of accounts you picked at the top of Home (#579)
 Favorites still shows them.	「最愛」仍會顯示這些貼文。
-# context: switch in Buwin settings > Profiles; keeps the username, bio and profile picture of each profile opened, on the phone, and says when one changed (#611)
+# context: switch in Ruslin settings > Profiles; keeps the username, bio and profile picture of each profile opened, on the phone, and says when one changed (#611)
 Keep profile history	保留個人檔案紀錄
 Remembers the username, bio and profile picture of each profile you open, on this phone only, and tells you when one changed since your last visit. Pictures are copied from Instagram's image servers. Turn it off and it stops at once.	只在這支手機上記住你開啟的每個個人檔案的使用者名稱、個人簡介和個人檔案相片，並在上次造訪後有變動時告訴你。相片會從 Instagram 的圖片伺服器複製。關閉後會立即停止。
-# context: row and page title in Buwin settings > Profiles listing the old usernames, bios and profile pictures Keep profile history saw replaced (#611)
+# context: row and page title in Ruslin settings > Profiles listing the old usernames, bios and profile pictures Keep profile history saw replaced (#611)
 Profile changes	個人檔案變更
 Nothing here yet. With Keep profile history on, the old usernames, bios and pictures of profiles you open show up here.	目前還沒有內容。開啟「保留個人檔案紀錄」後，你開啟過的個人檔案的舊使用者名稱、個人簡介和相片會顯示在這裡。
 # context: last line of the Profile changes row; %1$d is how many old values are listed (#611)
@@ -2200,10 +2200,10 @@ Clear profile history	清除個人檔案紀錄
 Forgets every username, bio and picture on the list, for all your accounts. The switch stays as it is.	清除清單中所有的使用者名稱、個人簡介和相片，涵蓋你的所有帳號。開關維持原狀。
 Profile history cleared.	已清除個人檔案紀錄。
 Couldn't clear the profile history. Try again.	無法清除個人檔案紀錄，請再試一次。
-# context: switch in Buwin settings > Profiles; notes, on this phone, when people in your messages come online and go offline, from the active status Instagram already shows (#590)
+# context: switch in Ruslin settings > Profiles; notes, on this phone, when people in your messages come online and go offline, from the active status Instagram already shows (#590)
 Keep online history	保留上線紀錄
 Notes when people in your messages come online and go offline, from the active status Instagram already shows, on this phone only. Turn it off and it stops at once.	只在這支手機上記下你訊息裡的人何時上線、何時離線，資料來自 Instagram 已顯示的動態狀態。關閉後會立即停止。
-# context: row and page title in Buwin settings > Profiles listing when people came online and went offline (#590)
+# context: row and page title in Ruslin settings > Profiles listing when people came online and went offline (#590)
 Online history	上線紀錄
 Nothing here yet. With Keep online history on, the times people in your messages come online and go offline show up here.	目前還沒有內容。開啟「保留上線紀錄」後，你訊息裡的人上線和離線的時間會顯示在這裡。
 # context: a row on the Online history page; %s is Android's relative time of the change, like 5 minutes ago (#590)
@@ -2253,7 +2253,7 @@ Takes the rest of the banners under the bio off other people's profiles, like ev
 Hide links	隱藏連結
 # context: Profiles > summary of Hide links (#627)
 Takes the row of links, like a website or a business's links, from under the bio on other people's profiles. Yours keeps it.	移除他人個人檔案中個人簡介下方的連結列，例如網站或商家的連結。你自己的個人檔案仍會保留。
-# context: the row Buwin adds to the menu on someone's profile; it puts the account on the Saved profiles list (#629)
+# context: the row Ruslin adds to the menu on someone's profile; it puts the account on the Saved profiles list (#629)
 Save profile	儲存個人檔案
 # context: toast after Save profile; %s is the account's username (#629)
 Saved @%s	已儲存 @%s
@@ -2289,7 +2289,7 @@ Saved profiles is full.	已儲存的個人檔案已達上限。
 Saved profiles	已儲存的個人檔案
 # context: Profiles > summary of Saved profiles; Favorites and Following are Instagram's own lists of accounts (#629)
 Adds Save profile to the menu on someone's profile, even one you don't follow. The list stays on this phone, apart from Instagram's Favorites and Following.	在他人個人檔案的選單中加入「儲存個人檔案」，即使是你沒有追蹤的帳號也可以。清單只保留在這支手機上，與 Instagram 的「最愛」和「追蹤中」分開。
-# context: row in Buwin settings > Profiles that opens the page of saved accounts (#629)
+# context: row in Ruslin settings > Profiles that opens the page of saved accounts (#629)
 Your saved profiles	你儲存的個人檔案
 # context: summary of Your saved profiles, and the Saved profiles page's text, when nothing is saved (#629)
 Nothing saved yet. With Saved profiles on, tap Save profile in the menu on someone's profile and it shows up here.	尚未儲存任何內容。開啟「已儲存的個人檔案」後，在他人個人檔案的選單中點按「儲存個人檔案」，該檔案就會顯示在這裡。
@@ -2297,7 +2297,7 @@ Nothing saved yet. With Saved profiles on, tap Save profile in the menu on someo
 Remove @%s from saved	將 @%s 從已儲存移除
 # context: sentence an import of a settings file adds to its receipt; %d is how many saved profiles it put on the list (#629)
 Saved profiles added: %d.	已新增 %d 個儲存的個人檔案。
-# context: summary under Export Buwin settings in a build with Saved profiles; the file holds the settings and the saved list, never the Instagram sign-in or any history (#629)
+# context: summary under Export Ruslin settings in a build with Saved profiles; the file holds the settings and the saved list, never the Instagram sign-in or any history (#629)
 Choose a file for your installed patches' settings and saved profiles. Your login and history stay on this device.	選擇檔案以儲存已安裝修補程式的設定與儲存的個人檔案。登入資訊與記錄仍留在此裝置上。
 # context: Profiles > title of the switch that asks before a Follow or Follow back button follows someone (#631)
 Ask before a follow	追蹤前詢問
@@ -2327,11 +2327,11 @@ Sent requests cleared.	已清除送出的要求。
 Couldn't clear the sent requests. Try again.	無法清除送出的要求，請再試一次。
 # context: Hint at the top of the Sent follow requests page; Instagram's Requested button cancels a request and asks first (#690)
 Tap an account to open its profile, where its follow button cancels the request. Instagram asks before it does.	點按帳號即可開啟其個人檔案，在那裡用追蹤按鈕取消要求。Instagram 會先詢問你。
-# context: Long-press menu item on the Sent follow requests page; takes the account off Buwin's list only (#690)
+# context: Long-press menu item on the Sent follow requests page; takes the account off Ruslin's list only (#690)
 Remove from the list	從名單移除
 # context: Toast after Remove from the list; %s is the account's username; two lines of 28 characters at most (#690)
 Removed @%s from the list	已將 @%s 從名單移除
-# context: switch in Buwin settings > Reels; a reel link opened from outside Instagram plays the linked reel first instead of a reel Instagram kept on the phone (#606)
+# context: switch in Ruslin settings > Reels; a reel link opened from outside Instagram plays the linked reel first instead of a reel Instagram kept on the phone (#606)
 Open reel links on that reel	在連結指向的 Reel 開啟 Reels 連結
 A reel link opens on the reel it points to. Instagram doesn't play another reel it kept on your phone while that one loads.	Reels 連結會開啟它指向的 Reel。該 Reel 載入時，Instagram 不會先播放存在你手機上的其他 Reel。
 # context: Stories settings: moves the story speed button into a video story's three-dot menu as a Playback speed row (#621)
@@ -2351,7 +2351,7 @@ Below the Send message box	「傳送訊息」框下方
 The bar sits just above the Send message box at the bottom of a story.	拖曳列會位於限時動態底部「傳送訊息」框的正上方。
 # context: Summary of the Below choice of Seek bar position; when there's too little space under the box, the bar stays above it (#636)
 The bar sits in the space under the Send message box. Where there's no room under it, the bar stays above it.	拖曳列會位於「傳送訊息」框下方的空間。下方沒有空間時，會留在框的上方。
-# context: Layout switch right under Buwin launch screen; it fills the screen Android shows while Instagram starts with the accent color. Accent color is that Layout switch's own label, Custom the accent list's choice for a typed color (#528)
+# context: Layout switch right under Ruslin launch screen; it fills the screen Android shows while Instagram starts with the accent color. Accent color is that Layout switch's own label, Custom the accent list's choice for a typed color (#528)
 Launch screen in the accent color	啟動畫面使用強調色
 Fills that screen with the accent color, or Instagram's blue while Accent color is off. A custom color shows as the closest one in the list. It shows from the next start.	以強調色填滿該畫面，關閉強調色時則使用 Instagram 的藍色。自訂顏色會以清單中最接近的顏色顯示。下次啟動時顯示。
 Haptic strength	觸覺回饋強度
@@ -2526,7 +2526,7 @@ Matches: %1$d of the %2$d account that loaded. Instagram didn't send the rest.	�
 Matches: %1$d of the %2$d accounts that loaded. Instagram didn't send the rest.	相符 %1$d 個，共載入 %2$d 個帳號。Instagram 未傳送其餘部分.
 Matches: %1$d of %2$d blocked account	相符 %1$d 個，共 %2$d 個已封鎖的帳號
 Matches: %1$d of %2$d blocked accounts	相符 %1$d 個，共 %2$d 個已封鎖的帳號
-# context: Profiles settings: switch that makes a long press on the picture at the top of a profile open Buwin's full size viewer with a Save button, in place of Instagram's own enlarged picture (#737)
+# context: Profiles settings: switch that makes a long press on the picture at the top of a profile open Ruslin's full size viewer with a Save button, in place of Instagram's own enlarged picture (#737)
 Long press a profile picture to view it	長按個人檔案相片即可檢視
 # context: that switch summary (#737)
 Long press the picture at the top of a profile to open the whole square picture at full size, with Save under it, instead of Instagram's own preview. A tap works as before.	長按個人檔案頂端的相片，即可開啟完整的正方形相片原尺寸檢視，下方附有「儲存」，取代 Instagram 本身的預覽。點一下的操作不變.

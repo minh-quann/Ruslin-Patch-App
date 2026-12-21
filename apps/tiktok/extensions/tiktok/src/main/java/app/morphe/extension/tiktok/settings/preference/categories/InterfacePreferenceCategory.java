@@ -826,7 +826,7 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
                     "If the feed's video blinks as you swipe with See-through bottom bar on, this draws it inside TikTok instead of on a layer of its own. It can use a little more battery. Needs See-through bottom bar.",
                     Settings.SEE_THROUGH_VIDEO_IN_WINDOW
             ));
-            addPreference(new TogglePreference(context, "Buwin Liquid Glass",
+            addPreference(new TogglePreference(context, "Ruslin Liquid Glass",
                     "Refracting glass tabs with blur. Home uses a black background. Requires Android 13 or newer and a restart.",
                     Settings.LIQUID_GLASS_BOTTOM_BAR));
             addPreference(new TogglePreference(

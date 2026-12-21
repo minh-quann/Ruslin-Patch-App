@@ -178,7 +178,7 @@ final class SettingsReopen {
                 open(activity);
             } catch (RuntimeException | LinkageError error) {
                 done();
-                Log.w("Buwin", "Couldn't reopen settings after the restart", error);
+                Log.w("Ruslin", "Couldn't reopen settings after the restart", error);
             }
         }
 
@@ -216,7 +216,7 @@ final class SettingsReopen {
                 activity.startActivity(settings);
             } catch (RuntimeException | LinkageError error) {
                 // Messenger's first screen is a fine place to land; the restart itself already worked.
-                Log.w("Buwin", "Couldn't reopen settings after the restart", error);
+                Log.w("Ruslin", "Couldn't reopen settings after the restart", error);
             }
         }
 

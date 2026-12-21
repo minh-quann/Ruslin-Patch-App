@@ -98,7 +98,7 @@ final class DownloadsCategory {
                         L10n.t("Adds Copy username and Copy bio to the menu on someone's profile. Each copies the "
                                 + "text exactly as the account has it.")));
                 downloads.addPreference(toggle(context, Settings.PROFILE_EXTRAS_BUTTON, L10n.t("Profile extras button"),
-                            L10n.t("Puts a button next to the three dots on profiles that opens Buwin's profile actions. "
+                            L10n.t("Puts a button next to the three dots on profiles that opens Ruslin's profile actions. "
                                     + "Needs Save profile picture, View profile picture or Copy username and bio on. "
                                 + "The rows in the three-dot menu stay too.")));
             }

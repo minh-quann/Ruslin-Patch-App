@@ -116,7 +116,7 @@ val hideSuggestedStoriesPatch = bytecodePatch(
     name = "Hide suggested stories",
     description = "Removes stories from accounts you don't follow from the row at the top of Home. More switches " +
         "hide rewinds and memories, keep only verified or unverified accounts, or hide the whole row. Starts on. " +
-        "Turn it off in Buwin settings > Stories.",
+        "Turn it off in Ruslin settings > Stories.",
 ) {
     category("Stories")
     dependsOn(settingsPatch, instagramExtensionPatch, floatingTrayGuardPatch)

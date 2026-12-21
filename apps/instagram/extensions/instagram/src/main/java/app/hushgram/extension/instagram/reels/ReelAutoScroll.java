@@ -306,7 +306,7 @@ public final class ReelAutoScroll {
         Logger.printInfo(() -> "Reel auto scroll: answer since start, Instagram says " + (scrolling ? "on" : "off")
                 + (learns ? ", keep switch " + (keeping ? "on" : "off") + ", move on switch " + (moving ? "on" : "off")
                         + ", last left " + (left ? "on" : "off")
-                        : ", Buwin paused or settings not read yet"));
+                        : ", Ruslin paused or settings not read yet"));
     }
 
     /** Whether the memory may follow Instagram: the settings are read and HushGram isn't paused. */

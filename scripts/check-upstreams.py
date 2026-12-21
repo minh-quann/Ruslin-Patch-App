@@ -18,7 +18,7 @@ from pathlib import Path
 
 DEFAULT_WORKSPACE = Path(__file__).resolve().parents[1]
 
-# Mapping between Buwin app directory and upstream SysAdminDoc repository
+# Mapping between Ruslin app directory and upstream SysAdminDoc repository
 UPSTREAM_MAP = {
     'facebook': {
         'name': 'Facebook',
@@ -98,7 +98,7 @@ def fetch_github_releases(repo: str, per_page: int = 15):
     """Fetch releases from GitHub API."""
     url = f'https://api.github.com/repos/SysAdminDoc/{repo}/releases?per_page={per_page}'
     headers = {
-        'User-Agent': 'Buwin-Update-Checker/1.0',
+        'User-Agent': 'Ruslin-Update-Checker/1.0',
         'Accept': 'application/vnd.github.v3+json',
     }
     token = os.environ.get('GITHUB_TOKEN') or os.environ.get('GH_TOKEN')

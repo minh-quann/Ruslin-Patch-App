@@ -207,9 +207,9 @@ def main():
     identity=canonical_inputs(args.desktop_jar,sdk)
     payloads['buwin/canonical-inputs.json']=(json.dumps(identity,sort_keys=True,indent=2)+'\n').encode()
     payloads['META-INF/MANIFEST.MF']=manifest_bytes({
-        'Manifest-Version':'1.0','Name':'Buwin','Version':'0.1.1-local','Timestamp':'0',
-        'Description':'Buwin patches for ' + ', '.join(app.capitalize() for app in args.apps),
-        'Author':'Buwin and upstream contributors','License':'GPL-3.0; see bundled notices',
+        'Manifest-Version':'1.0','Name':'Ruslin','Version':'0.1.1-local','Timestamp':'0',
+        'Description':'Ruslin patches for ' + ', '.join(app.capitalize() for app in args.apps),
+        'Author':'Ruslin and upstream contributors','License':'GPL-3.0; see bundled notices',
         'Patcher-Version':'2.0.1','Buwin-Source-Commit':commit,
         'HushGram-Build-Identity':identity['id'],'Buwin-Build-Kind':'local-monorepo'})
     dist=ROOT/'dist'

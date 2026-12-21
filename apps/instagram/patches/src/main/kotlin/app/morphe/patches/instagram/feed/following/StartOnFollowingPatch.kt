@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Buwin contributors
+ * Copyright 2026 Ruslin contributors
  * https://github.com/SysAdminDoc/Buwin
  */
 package app.morphe.patches.instagram.feed.following
@@ -89,7 +89,7 @@ val startOnFollowingPatch = bytecodePatch(
         "suggested posts, unless you picked a feed. A fifth, Mix in Following, shows a page of posts from " +
         "accounts you follow after each page of For you. Restart Instagram to see the change. Keep the tab bar on " +
         "Favorites leaves Search and Messages a tap away there, and a tab you choose can open Favorites with a long " +
-        "press. Starts off. Turn it on in Buwin settings > Feed.",
+        "press. Starts off. Turn it on in Ruslin settings > Feed.",
 ) {
     category("Feed")
     dependsOn(settingsPatch, instagramExtensionPatch)

@@ -7,6 +7,9 @@ import com.android.tools.smali.dexlib2.dexbacked.*;
 public final class CheckBundle {
  public static void main(String[] args)throws Exception {
   try(var jar=new JarFile(args[0])) {
+   var headers=jar.getManifest().getMainAttributes();
+   if(!"Ruslin".equals(headers.getValue("Name")) || !headers.getValue("Description").startsWith("Ruslin ")
+      || !headers.getValue("Author").startsWith("Ruslin "))throw new IllegalStateException("Unexpected bundle branding");
    if(jar.stream().anyMatch(e->e.getName().startsWith("extensions/telegram/") ||
        e.getName().equals("extensions/viettype.dex") || e.getName().startsWith("app/hushtelegram/")))
     throw new IllegalStateException("Unexpected Telegram or keyboard payload");
@@ -60,20 +63,20 @@ public final class CheckBundle {
   }
   if(!names.keySet().equals(Set.of("com.facebook.katana","com.instagram.android","com.facebook.orca","com.zhiliaoapp.musically")))
    throw new IllegalStateException("Unexpected package catalog: "+names.keySet());
-  var facebook=Set.of("Hide Dating","Buwin Liquid Glass","AMOLED black theme","Unlock app icons","Open Messenger from the top bar",
+  var facebook=Set.of("Hide Dating","Ruslin Liquid Glass","AMOLED black theme","Unlock app icons","Open Messenger from the top bar",
       "Hide sponsored posts","Hide sponsored stories","Hide sponsored reels","Hide sponsored profile posts",
       "Hide sponsored search results","Hide sponsored Marketplace listings");
   if(!names.get("com.facebook.katana").equals(facebook))
    throw new IllegalStateException("Unexpected Facebook patches: "+names.get("com.facebook.katana"));
-  var tiktok=Set.of("Buwin Settings","Buwin Liquid Glass","Hide feed ads","Skip the splash ad","Hide floating rewards",
+  var tiktok=Set.of("Ruslin Settings","Ruslin Liquid Glass","Hide feed ads","Skip the splash ad","Hide floating rewards",
       "Hide CAPTCHA popups","Block suggested video notifications","Show the progress bar","Show the progress bar thumbnail",
       "Remember playback speed","Resume videos after scrolling","Copy comments without username","Always show publish date",
       "Show follow status","Always upload in HD","Use system font","Remove unused language packs");
   if(!names.get("com.zhiliaoapp.musically").equals(tiktok))
    throw new IllegalStateException("Unexpected TikTok patches: "+names.get("com.zhiliaoapp.musically"));
-  if(!names.get("com.instagram.android").equals(Set.of("Buwin Liquid Glass","AMOLED black theme","Hide ads")))
+  if(!names.get("com.instagram.android").equals(Set.of("Ruslin Liquid Glass","AMOLED black theme","Hide ads")))
    throw new IllegalStateException("Unexpected Instagram patches: "+names.get("com.instagram.android"));
-  if(!names.getOrDefault("com.facebook.orca",Set.of()).equals(Set.of("Buwin Liquid Glass","Hide Meta AI")))throw new IllegalStateException("Unexpected Messenger patches");
+  if(!names.getOrDefault("com.facebook.orca",Set.of()).equals(Set.of("Ruslin Liquid Glass","Hide Meta AI")))throw new IllegalStateException("Unexpected Messenger patches");
   System.out.println("Public patches: "+named.size());targets.forEach((pkg,count)->System.out.println(pkg+": "+count));
   System.out.println("Resolved extension streams: "+extensions);System.out.println("PASS: all patch classes loaded; package boundaries, unique names and extension resources verified");
  }

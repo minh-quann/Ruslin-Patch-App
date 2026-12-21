@@ -1,4 +1,4 @@
-/* Kyant0 component customized in Buwin; source hash in third-party/kyant0-backdrop/buwin.sha256.json. */
+/* Kyant0 component customized in Ruslin; source hash in third-party/kyant0-backdrop/buwin.sha256.json. */
 package app.morphe.extension.tiktok.glass.buwin.components
 
 import androidx.compose.animation.core.Animatable

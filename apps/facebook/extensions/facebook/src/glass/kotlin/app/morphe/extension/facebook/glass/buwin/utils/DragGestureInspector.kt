@@ -1,4 +1,4 @@
-/* Kyant0 component customized in Buwin; source hash in third-party/kyant0-backdrop/buwin.sha256.json. */
+/* Kyant0 component customized in Ruslin; source hash in third-party/kyant0-backdrop/buwin.sha256.json. */
 package app.morphe.extension.facebook.glass.buwin.utils
 
 import androidx.compose.foundation.gestures.awaitEachGesture

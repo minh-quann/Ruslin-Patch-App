@@ -355,7 +355,7 @@ public final class Fonts {
             } else if (choice == FontChoice.FILE) {
                 base = loadKept();
                 if (base == null) Utils.showToastLong(L10n.t(
-                        "Couldn't load your font. Pick it again in Buwin settings > Layout."));
+                        "Couldn't load your font. Pick it again in Ruslin settings > Layout."));
             }
             chosen = base;
             return base;

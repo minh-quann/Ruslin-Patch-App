@@ -2,7 +2,7 @@
  * Copyright 2026 Hushfacebook contributors
  * https://github.com/SysAdminDoc/Hushfacebook
  *
- * Modified for Buwin (Instagram), 2026.
+ * Modified for Ruslin (Instagram), 2026.
  */
 package app.hushgram.extension.instagram.settings;
 
@@ -19,17 +19,17 @@ import java.util.Set;
 import app.hushgram.extension.instagram.settings.HushgramPreferenceFragment.Row;
 import app.hushgram.extension.shared.L10n;
 
-/** Builds the Settings backup category of Buwin settings. */
+/** Builds the Settings backup category of Ruslin settings. */
 final class BackupCategory {
     private BackupCategory() { }
 
     static void add(HushgramPreferenceFragment page, PreferenceScreen screen, Context context, Set<PatchFamily> build) {
         PreferenceCategory backup = category(screen, L10n.t("Settings backup"), SettingsIcons.TOOLS,
-                L10n.t("Save your Buwin choices to a file, or bring them back."));
+                L10n.t("Save your Ruslin choices to a file, or bring them back."));
         page.exportConfiguration = new Row(context);
         page.exportConfiguration.setKey("hushgram_export_configuration");
         page.exportConfiguration.setPersistent(false);
-        page.exportConfiguration.setTitle(L10n.t("Export Buwin settings"));
+        page.exportConfiguration.setTitle(L10n.t("Export Ruslin settings"));
         // With the profile picture patch in, the file carries the saved profiles too.
         page.exportConfiguration.setSummary(build.contains(PatchFamily.PROFILE_PICTURE)
                 ? L10n.t("Choose a file for your installed patches' settings and saved profiles. Your login and history "
@@ -38,11 +38,11 @@ final class BackupCategory {
         page.exportConfiguration.setOnPreferenceClickListener(p -> { page.pickConfiguration(false); return true; });
         backup.addPreference(mark(page.exportConfiguration, SettingsIcons.EXPORT));
         backup.addPreference(toggle(context, Settings.DATE_SETTINGS_EXPORT, L10n.t("Date in backup file names"),
-                L10n.t("Add the current date and time when exporting settings. Off keeps Buwin-settings.json.")));
+                L10n.t("Add the current date and time when exporting settings. Off keeps Ruslin-settings.json.")));
         page.importConfiguration = new Row(context);
         page.importConfiguration.setKey("hushgram_import_configuration");
         page.importConfiguration.setPersistent(false);
-        page.importConfiguration.setTitle(L10n.t("Import Buwin settings"));
+        page.importConfiguration.setTitle(L10n.t("Import Ruslin settings"));
         page.importConfiguration.setSummary(L10n.t("Choose a settings file. All valid choices apply together, and ones "
                 + "this version doesn't know are skipped. The Undo row shows how long you can undo."));
         page.importConfiguration.setOnPreferenceClickListener(p -> { page.pickConfiguration(true); return true; });

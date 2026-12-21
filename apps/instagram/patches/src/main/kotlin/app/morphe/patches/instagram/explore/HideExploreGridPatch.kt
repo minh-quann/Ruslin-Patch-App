@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Buwin contributors
+ * Copyright 2026 Ruslin contributors
  * https://github.com/SysAdminDoc/Buwin
  */
 package app.morphe.patches.instagram.explore
@@ -71,7 +71,7 @@ val hideExploreGridPatch = bytecodePatch(
     name = "Hide the Explore grid",
     description = "Empties the grid of posts and reels on the Search tab. Search, recent searches and results " +
         "stay. Two more switches hide the suggested accounts that show when you tap the search bar and the You " +
-        "may also like posts below search results. Starts off. Turn it on in Buwin settings > Explore.",
+        "may also like posts below search results. Starts off. Turn it on in Ruslin settings > Explore.",
 ) {
     category("Interface")
     dependsOn(settingsPatch, instagramExtensionPatch)

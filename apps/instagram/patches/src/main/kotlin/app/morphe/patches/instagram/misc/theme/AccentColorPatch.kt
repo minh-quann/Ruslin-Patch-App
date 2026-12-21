@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Buwin contributors
+ * Copyright 2026 Ruslin contributors
  * https://github.com/SysAdminDoc/Buwin
  */
 package app.morphe.patches.instagram.misc.theme
@@ -62,7 +62,7 @@ private const val RESOURCES = "Landroid/content/res/Resources;"
 private val GET_COLOR = listOf(listOf("I"), listOf("I", THEME))
 
 /**
- * Instagram's blue turns into a color picked in Buwin settings, after a restart. Included in
+ * Instagram's blue turns into a color picked in Ruslin settings, after a restart. Included in
  * the default selection with its switch off.
  *
  * Instagram reads its colors from the theme. Most reads go through one of two small statics taking
@@ -105,7 +105,7 @@ val accentColorPatch = bytecodePatch(
     description = "Swaps Instagram's blue on Follow buttons, links and other highlights for purple, pink, red, orange, " +
         "green, teal or your wallpaper's colors (Material You, on Android 12 and newer). Its `Classic colors` switch brings back " +
         "Instagram's older look, with a navy dark mode, charcoal gray panels and an off-white light mode, and it works with the " +
-        "accent off too. Restart Instagram to see a change. Starts off. Turn it on in Buwin settings > Layout.",
+        "accent off too. Restart Instagram to see a change. Starts off. Turn it on in Ruslin settings > Layout.",
     default = true,
 ) {
     category("Interface")

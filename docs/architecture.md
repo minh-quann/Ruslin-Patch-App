@@ -1,4 +1,4 @@
-# Kiến trúc Buwin Patch App
+# Kiến trúc Ruslin Patch App
 
 Repo giữ năm dự án dưới `apps/`. Các thư mục là mã nguồn thật đã nhập vào Git, không phải submodule và không phụ thuộc vào thư mục Honor cũ khi build. `upstreams.lock.json` ghi URL và commit nhập; LICENSE/NOTICE của từng nguồn được giữ nguyên.
 
@@ -22,8 +22,7 @@ Outline tự vẽ dùng cùng canvas/aspect và bounding box nét với glyph đ
 
 ## Messenger
 
-- Không tạo launcher alias/icon settings riêng. Mở Buwin từ Menu bên trong Messenger hoặc shortcut khi nhấn giữ icon Messenger.
-- Có patch `Buwin Liquid Glass`, được đưa vào lựa chọn mặc định. Công tắc runtime `Liquid Glass` bắt đầu tắt, trong Buwin settings > Controls > Navigation.
+- Messenger chỉ có Ruslin Liquid Glass và Hide Meta AI. Cả hai được chọn mặc định trong Morphe.
 - Dựa trên renderer Facebook nhưng là bản thích nghi độc lập trong module Messenger; dùng chung core màu icon, không dùng chung chính sách viewport.
 - Trên APK Messenger 584.1 thật, ImageView có thể chỉ là hit target: `ComponentHost` giữ glyph trong sparse mount store, bọc bằng image drawable có matrix riêng. Adapter đọc một tầng mount store → array/list → mount content, ghép bounds với slot và lấy `getCurrent()` để snapshot glyph gốc; không dùng tên class/field bị obfuscate. Chỉ nhận drawable callback đúng host, bỏ background, label và mount đã tháo.
 - Lấy mask glyph trước khi tint, kể cả drawable đang alpha 0 hoặc ImageView tự vẽ mà không trả drawable. Không cache ảnh trống, không đổi thứ tự slot khi một icon chưa sẵn sàng, giữ icon cũ trong lúc đợi artwork mới. Khôi phục toàn bộ alpha/background/foreground sau khi lấy ảnh. Log chỉ ghi số lượng glyph/mount để phân biệt lỗi nguồn artwork với lỗi renderer.
@@ -38,8 +37,8 @@ Outline tự vẽ dùng cùng canvas/aspect và bounding box nét với glyph đ
 
 ## Instagram và Telegram
 
-Mục cài đặt đổi thành Buwin; package, khóa cấu hình và thông tin ghi nhận nguồn giữ nguyên. Instagram dùng renderer Compose/Kyant của Facebook khi bật Liquid glass trên Android 12+; xem `instagram-liquid-glass.md`. Telegram chưa có kính.
+Mục cài đặt đổi thành Ruslin; package, khóa cấu hình và thông tin ghi nhận nguồn giữ nguyên. Instagram dùng renderer Compose/Kyant của Facebook khi bật Liquid glass trên Android 12+; xem `instagram-liquid-glass.md`. Telegram chưa có kính.
 
 Một lỗi hợp đồng upstream của Telegram được sửa: `ProxyPromotions.isSponsoredProxyDialog` phải public static, đúng như patch kiểm tra và viết lại. Bản build D8 giữ quyền truy cập Java thật nên package-private làm patch mặc định dừng.
 
-Instagram yêu cầu build identity trong manifest. Bundle Buwin ghi các digest nguồn, catalog và công cụ local theo schema hg1 mà runtime này hiểu. Đây là định danh build local của Buwin, không phải chứng nhận phát hành HushGram. Chi tiết nằm trong `buwin/canonical-inputs.json` của MPP.
+Instagram yêu cầu build identity trong manifest. Bundle Ruslin ghi các digest nguồn, catalog và công cụ local theo schema hg1 mà runtime này hiểu. Đây là định danh build local của Ruslin, không phải chứng nhận phát hành HushGram. Chi tiết nằm trong `buwin/canonical-inputs.json` của MPP.

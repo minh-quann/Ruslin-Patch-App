@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Buwin contributors
+ * Copyright 2026 Ruslin contributors
  * https://github.com/SysAdminDoc/Buwin
  */
 package app.morphe.patches.instagram.stories.seekbar
@@ -72,7 +72,7 @@ val storySeekBarPatch = bytecodePatch(
     name = "Seek bar on stories",
     description = "Shows a bar near the bottom of a video story that you can drag to jump to any point in the " +
         "video. Photos don't get one. A choice under it makes the bar see-through or puts it on frosted glass, and " +
-        "another moves it into the space under the Send message box. Starts off. Turn it on in Buwin settings > Stories.",
+        "another moves it into the space under the Send message box. Starts off. Turn it on in Ruslin settings > Stories.",
 ) {
     category("Stories")
     dependsOn(settingsPatch, instagramExtensionPatch)

@@ -138,7 +138,7 @@ internal object AppResetReturnFingerprint : Fingerprint(
 val keepHomePlacePatch = bytecodePatch(
     name = "Keep your place in Home",
     description = "Coming back to Instagram leaves Home on the post you were on, however long you were away, " +
-        "instead of reloading it and jumping to the top. Starts off. Turn it on in Buwin settings > Feed.",
+        "instead of reloading it and jumping to the top. Starts off. Turn it on in Ruslin settings > Feed.",
 ) {
     category("Feed")
     dependsOn(settingsPatch, instagramExtensionPatch)

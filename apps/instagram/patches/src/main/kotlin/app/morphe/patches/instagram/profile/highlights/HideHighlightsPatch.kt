@@ -59,7 +59,7 @@ internal const val REEL_TRAY = "ITEM_TYPE_REEL_TRAY"
 val hideHighlightsPatch = bytecodePatch(
     name = "Hide highlights",
     description = "Takes the row of story highlights off profiles, yours and other people's. Bios, counts and " +
-        "posts stay. Starts off. Turn it on in Buwin settings > Profiles.",
+        "posts stay. Starts off. Turn it on in Ruslin settings > Profiles.",
     default = true,
 ) {
     category("Profiles")

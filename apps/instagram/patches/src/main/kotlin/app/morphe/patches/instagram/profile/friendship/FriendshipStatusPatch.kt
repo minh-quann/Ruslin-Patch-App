@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Buwin contributors
+ * Copyright 2026 Ruslin contributors
  * https://github.com/SysAdminDoc/Buwin
  */
 package app.morphe.patches.instagram.profile.friendship
@@ -99,7 +99,7 @@ val friendshipStatusPatch = bytecodePatch(
         "Follows you, green for Following each other and red for Doesn't follow you, and it can go small under " +
         "the profile picture. Tap the chip to see the rest of what Instagram says about you two, like Close " +
         "Friends, Favorites, mutes, restrictions and pending follow requests. On by default. Turn it " +
-        "off in Buwin settings > Profiles.",
+        "off in Ruslin settings > Profiles.",
 ) {
     category("Profiles")
     dependsOn(settingsPatch, instagramExtensionPatch)

@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Hushfeed contributors and Buwin contributors
+ * Copyright 2026 Hushfeed contributors and Ruslin contributors
  * https://github.com/minh-quann/buwin-tiktok-patches
  */
 package app.morphe.extension.tiktok.feed;

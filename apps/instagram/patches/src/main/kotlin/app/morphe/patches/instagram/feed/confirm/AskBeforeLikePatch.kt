@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Buwin contributors
+ * Copyright 2026 Ruslin contributors
  * https://github.com/SysAdminDoc/Buwin
  */
 package app.morphe.patches.instagram.feed.confirm
@@ -86,7 +86,7 @@ internal object LikeButtonFingerprint : Fingerprint(
 val askBeforeLikePatch = bytecodePatch(
     name = "Ask before a like",
     description = "Asks you to confirm before the Like button under a post, on a reel or on a comment likes or " +
-        "unlikes it, so a stray tap doesn't do it for you. Starts off. Turn it on in Buwin settings > Feed.",
+        "unlikes it, so a stray tap doesn't do it for you. Starts off. Turn it on in Ruslin settings > Feed.",
     default = true,
 ) {
     category("Interaction")

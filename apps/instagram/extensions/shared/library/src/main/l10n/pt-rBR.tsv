@@ -1,4 +1,4 @@
-# Brazilian Portuguese for Buwin: the English key, a tab, the translation. One row per string.
+# Brazilian Portuguese for Ruslin: the English key, a tab, the translation. One row per string.
 # After editing, run python scripts/gen-l10n.py from the repository root.
 %1$d of them because storage is low.	%1$d deles porque o armazenamento está quase cheio.
 %1$s of %2$s	%1$s de %2$s
@@ -6,7 +6,7 @@
 %1$s. It was set when you patched, so Pause can't turn it off. To rule it out, patch again and leave out that patch.	%1$s. Isso foi definido quando você aplicou os patches, então a pausa não pode desativá-lo. Para descartar essa possibilidade, aplique os patches novamente sem esse patch.
 %1$s. They were set when you patched, so Pause can't turn them off. To rule one out, patch again and leave out the patch in brackets after it.	%1$s. Esses itens foram definidos quando você aplicou os patches, então a pausa não pode desativá-los. Para descartar um deles, aplique os patches novamente sem o patch entre parênteses depois dele.
 A diagnostic report is already being saved.	Um relatório de diagnóstico já está sendo salvo.
-A file named %1$s in %2$s paused Buwin.	Um arquivo chamado %1$s em %2$s pausou o Buwin.
+A file named %1$s in %2$s paused Ruslin.	Um arquivo chamado %1$s em %2$s pausou o Ruslin.
 About	Sobre
 Add the source to saved photos and videos	Adicionar a origem às fotos e vídeos salvos
 Ads and privacy	Anúncios e privacidade
@@ -14,7 +14,7 @@ Asks Android to run Instagram at your screen's fastest refresh rate, at the same
 Back	Voltar
 Before you sign in	Antes de entrar
 Cancel	Cancelar
-Chat saved in Downloads/Buwin.	Conversa salva em Downloads/Buwin.
+Chat saved in Downloads/Ruslin.	Conversa salva em Downloads/Ruslin.
 Chat saved in the app's Download folder.	Conversa salva na pasta Download do app.
 Clear diagnostic data	Limpar dados de diagnóstico
 Copy a quick report or save the full one to %1$s. Links, IDs, cookies and sign-in details are left out. Check it for other private text before you share it.	Copie um relatório rápido ou salve o completo em %1$s. Links, IDs, cookies e dados de acesso ficam de fora. Confira se há outro texto privado antes de compartilhar.
@@ -25,7 +25,7 @@ Couldn't find this chat's messages.	Mensagens não encontradas.
 Couldn't put back the diagnostic data. Try again.	Erro ao restaurar o diagnóstico. Tente de novo.
 Couldn't save the chat.	A conversa não foi salva.
 Couldn't start the report export. Try again shortly.	A exportação não começou. Tente daqui a pouco.
-Couldn't turn Buwin back on. Try again.	Não foi possível reativar o Buwin. Tente novamente.
+Couldn't turn Ruslin back on. Try again.	Não foi possível reativar o Ruslin. Tente novamente.
 Debug logging	Registro de depuração
 Diagnostic data cleared. Tap again to put it back.	Diagnóstico apagado. Toque de novo para restaurar.
 Diagnostic data put back.	Dados de diagnóstico restaurados.
@@ -73,20 +73,20 @@ Settings locked	Configurações bloqueadas
 Lock turned off	Bloqueio desligado
 These settings are locked. Ask to unlock first.	Configurações bloqueadas. Peça para desbloquear.
 Full report saved to %1$s	Relatório completo salvo em %1$s
-GPL-3.0, with the notices of the projects this is built on	GPL-3.0, com os avisos dos projetos em que o Buwin se baseia
+GPL-3.0, with the notices of the projects this is built on	GPL-3.0, com os avisos dos projetos em que o Ruslin se baseia
 Gray out stories you've watched	Deixar em cinza os Stories que você já viu
 Hide ads	Ocultar anúncios
 How far a photo or video you're saving has got, with a button to cancel it	Indica o progresso do salvamento de uma foto ou vídeo, com um botão para cancelá-lo
-Buwin %1$s on Instagram %2$s	Buwin %1$s no Instagram %2$s
-Buwin is on	O Buwin está ativo
-Buwin is paused	O Buwin está pausado
-Buwin pauses when Instagram restarts.	O Buwin será pausado quando o Instagram for reiniciado.
-Buwin saves	Salvamentos do Buwin
-Buwin settings	Configurações do Buwin
-Buwin settings couldn't open	Não foi possível abrir as configurações do Buwin
-Buwin settings are locked	As configurações do Buwin estão bloqueadas
-Buwin turns back on when Instagram restarts.	O Buwin será reativado quando o Instagram for reiniciado.
-Instagram crashed or froze within a minute of starting three times in a row, so Buwin paused itself.	O Instagram fechou com erro ou travou no primeiro minuto após iniciar, três vezes seguidas, então o Buwin foi pausado automaticamente.
+Ruslin %1$s on Instagram %2$s	Ruslin %1$s no Instagram %2$s
+Ruslin is on	O Ruslin está ativo
+Ruslin is paused	O Ruslin está pausado
+Ruslin pauses when Instagram restarts.	O Ruslin será pausado quando o Instagram for reiniciado.
+Ruslin saves	Salvamentos do Ruslin
+Ruslin settings	Configurações do Ruslin
+Ruslin settings couldn't open	Não foi possível abrir as configurações do Ruslin
+Ruslin settings are locked	As configurações do Ruslin estão bloqueadas
+Ruslin turns back on when Instagram restarts.	O Ruslin será reativado quando o Instagram for reiniciado.
+Instagram crashed or froze within a minute of starting three times in a row, so Ruslin paused itself.	O Instagram fechou com erro ou travou no primeiro minuto após iniciar, três vezes seguidas, então o Ruslin foi pausado automaticamente.
 Instagram stops showing the screen that says this version is too old. A patched build doesn't update on its own, so this keeps it usable.	Impede que o Instagram mostre o aviso de que a versão está desatualizada. Como uma versão modificada não recebe atualizações automaticamente, isso ajuda a continuar usando-a.
 Instagram's own checks of who signed the app keep passing on this patched build.	Esta versão modificada continua passando pelas verificações do Instagram sobre a assinatura do aplicativo.
 Joining the picture and sound	Juntando a imagem e o som
@@ -100,7 +100,7 @@ No app can open the bug report.	Nenhum app consegue abrir o relatório de erro.
 Not saved: that isn't an Instagram photo or video	Não salvo: isso não é uma foto nem um vídeo do Instagram
 Not saved: the file is over 512 MB	Não foi salvo: o arquivo tem mais de 512 MB
 OK	OK
-Pause Buwin	Pausar o Buwin
+Pause Ruslin	Pausar o Ruslin
 Pause and diagnostics	Pausa e diagnóstico
 Instagram accepts this build	O Instagram aceita esta versão
 Record patch activity and show errors for a bug report. Leave off during normal use.	Registra a atividade dos patches e mostra os erros para um relatório de erro. Mantenha desativado durante o uso normal.
@@ -118,7 +118,7 @@ Saved. Restart Instagram to apply this change.	Salvo. Reinicie o Instagram para 
 Saving a photo	Salvando uma foto
 Saving a video	Salvando um vídeo
 Saving...	Salvando...
-Saving... You can cancel from Downloads in Buwin settings.	Salvando... Você pode cancelar em Downloads nas configurações do Buwin.
+Saving... You can cancel from Downloads in Ruslin settings.	Salvando... Você pode cancelar em Downloads nas configurações do Ruslin.
 Set when you patched	Definido ao aplicar os patches
 Settings couldn't open	Não foi possível abrir as configurações
 Settings couldn't refresh completely. Reopen settings and try again.	Não foi possível atualizar completamente as configurações. Reabra as configurações e tente novamente.
@@ -133,7 +133,7 @@ Couldn't hide this notice. Try again.	Não foi possível ocultar este aviso. Ten
 Tap to turn it back on.	Toque para reativar.
 The report isn't saved yet. Try again in a moment.	O relatório ainda não foi salvo. Tente daqui a pouco.
 Couldn't save the diagnostic report. Try again.	Não deu para salvar o relatório. Tente de novo.
-The file %1$s couldn't be removed. Delete it from %2$s to turn Buwin back on.	Não foi possível remover o arquivo %1$s. Exclua-o de %2$s para reativar o Buwin.
+The file %1$s couldn't be removed. Delete it from %2$s to turn Ruslin back on.	Não foi possível remover o arquivo %1$s. Exclua-o de %2$s para reativar o Ruslin.
 Couldn't finish that change. Showing what's saved.	A mudança não terminou. Mostrando o que está salvo.
 There's no diagnostic data to clear.	Não há dados de diagnóstico para limpar.
 There's no diagnostic data to put back.	Não há dados de diagnóstico para restaurar.
@@ -144,7 +144,7 @@ Version %1$s for Instagram %2$s	Versão %1$s para o Instagram %2$s
 While you view anonymously, a story you've watched turns gray and moves to the end of the row, on this phone only. Instagram still isn't told you watched it.	Enquanto você visualiza stories anonimamente, os que já foram vistos ficam acinzentados e vão para o fim da lista, somente neste celular. O Instagram não recebe a informação de que você os visualizou.
 Writes the account that posted, the post date and a link to the post into a saved photo or video, in the EXIF or MP4 tags a gallery or exiftool reads. JPEG photos and MP4 videos only, and only what the save knows. The picture and the sound are unchanged.	Escreve em uma foto ou um vídeo salvo a conta que publicou, a data da publicação e um link para a publicação, nas tags EXIF ou MP4 que uma galeria ou o exiftool leem. Apenas fotos JPEG e vídeos MP4, e apenas o que o salvamento sabe. A imagem e o som não mudam.
 You	Você
-You paused Buwin.	Você pausou o Buwin.
+You paused Ruslin.	Você pausou o Ruslin.
 the re-signed build fix	a correção para versão reassinada
 Don't send reel watch history	Não enviar o histórico de reels assistidos
 Stops telling Instagram which reels you watched or how far you got. Instagram uses that to pick your Reels. Watched reels may come back.	Impede que o Instagram registre quais reels você assistiu e até que ponto. Esses dados são usados para recomendar conteúdo no Reels, então vídeos já vistos podem voltar a aparecer.
@@ -390,7 +390,7 @@ Pure black dark mode isn't in this build	Modo escuro preto puro não está nesta
 To make dark mode pure black instead of dark gray, which can save battery on an OLED screen, pick Pure black dark mode in Morphe Manager the next time you patch Instagram.	Para deixar o modo escuro preto puro em vez de cinza escuro, o que pode economizar bateria numa tela OLED, escolha Modo escuro preto puro no Morphe Manager na próxima vez que fizer o patch do Instagram.
 the pure black dark mode	o modo escuro preto puro
 No Play Store updates	Sem atualizações da Play Store
-Google Play won't offer Meta's updates over this build. To go back to the normal Instagram, uninstall this one first, which deletes Instagram's data on this phone. Later Buwin builds need Change version code too, or they won't install over this one.	O Google Play não vai oferecer as atualizações da Meta sobre esta versão. Para voltar ao Instagram normal, desinstale esta primeiro, o que apaga os dados do Instagram neste celular. As próximas versões do Buwin também precisam de Change version code, ou não serão instaladas por cima desta.
+Google Play won't offer Meta's updates over this build. To go back to the normal Instagram, uninstall this one first, which deletes Instagram's data on this phone. Later Ruslin builds need Change version code too, or they won't install over this one.	O Google Play não vai oferecer as atualizações da Meta sobre esta versão. Para voltar ao Instagram normal, desinstale esta primeiro, o que apaga os dados do Instagram neste celular. As próximas versões do Ruslin também precisam de Change version code, ou não serão instaladas por cima desta.
 the raised version code	o código de versão aumentado
 Sharing	Compartilhamento
 Hide group buttons	Ocultar botões de grupo
@@ -472,23 +472,23 @@ Updating remembered positions...	Atualizando posições salvas...
 Undo cleared positions	Restaurar posições apagadas
 Clear remembered positions	Apagar posições salvas
 Undo is available until %1$s.	Você pode desfazer até %1$s.
-Buwin remembers where you stopped in up to 200 videos for 30 days. Tap to clear them from this device.	O Buwin lembra onde você parou em até 200 vídeos por 30 dias. Toque para apagá-los deste dispositivo.
+Ruslin remembers where you stopped in up to 200 videos for 30 days. Tap to clear them from this device.	O Ruslin lembra onde você parou em até 200 vídeos por 30 dias. Toque para apagá-los deste dispositivo.
 Remembered playback positions restored.	Posições de reprodução salvas restauradas.
 Undo has expired.	O prazo para restaurar terminou.
 You cleared the remembered playback positions.	Você apagou as posições de reprodução salvas.
 Couldn't update remembered playback positions.	Não deu para atualizar as posições de reprodução.
 Settings backup	Backup das configurações
-Export Buwin settings	Exportar configurações do Buwin
+Export Ruslin settings	Exportar configurações do Ruslin
 Choose a file for your installed patches' settings. Accounts and history stay on this device.	Escolha um arquivo para as configurações dos patches instalados. As contas e o histórico ficam neste dispositivo.
-Import Buwin settings	Importar configurações do Buwin
+Import Ruslin settings	Importar configurações do Ruslin
 Choose a settings file. All valid choices apply together, and ones this version doesn't know are skipped. The Undo row shows how long you can undo.	Escolha um arquivo de configurações. Todas as escolhas válidas são aplicadas juntas, e as que esta versão não conhece são ignoradas. A linha Desfazer mostra por quanto tempo você pode desfazer.
 Undo settings import	Desfazer importação das configurações
 Undo is available until %1$s. Restarting Instagram discards Undo.	Você pode desfazer até %1$s. Reiniciar o Instagram descarta essa opção.
 No settings import to undo.	Não há importação de configurações para desfazer.
 There's no file picker. Your settings haven't changed.	Não há seletor de arquivos. Configurações sem mudança.
 Couldn't use that file. Your settings haven't changed.	Não deu para usar o arquivo. Configurações sem mudança.
-Buwin settings exported.	Configurações do Buwin exportadas.
-Couldn't export Buwin settings. Try another file.	Erro ao exportar. Tente outro arquivo.
+Ruslin settings exported.	Configurações do Ruslin exportadas.
+Couldn't export Ruslin settings. Try another file.	Erro ao exportar. Tente outro arquivo.
 Settings restored.	Configurações restauradas.
 Imported %1$d settings. Skipped %2$d that this version doesn't know.	%1$d configurações importadas. %2$d ignoradas porque esta versão não as conhece.
 Imported %1$d settings.	%1$d configurações importadas.
@@ -551,7 +551,7 @@ Preparing diagnostic report...	Preparando relatório de diagnóstico...
 Saving diagnostic report...	Salvando relatório de diagnóstico...
 Diagnostic report saved.	Relatório de diagnóstico salvo.
 Choose a file for the settings export.	Escolha um arquivo para exportar as configurações.
-Exporting Buwin settings...	Exportando as configurações do Buwin...
+Exporting Ruslin settings...	Exportando as configurações do Ruslin...
 Settings export canceled.	Exportação das configurações cancelada.
 Round handle on the seek bar	Mostrar controle circular nos Reels
 Adds a white round handle to the seek bar that you can drag. Ads keep their own bar.	Adiciona à barra de progresso uma alça redonda branca que você pode arrastar. Os anúncios mantêm a barra deles.
@@ -579,8 +579,8 @@ Creator tools	Ferramentas do criador
 Home feed picker	Seletor do Início
 Custom tab	Aba personalizada
 Off	Desativado
-Tab long presses keep Instagram's own action. Choose one to open Buwin instead.	Manter uma aba pressionada continua usando a ação do Instagram. Escolha uma para abrir o Buwin no lugar dela.
-Long press %1$s to open Buwin instead of that tab's usual action. Normal taps and other tabs stay the same. Only tabs your account shows can be used.	Mantenha %1$s pressionado para abrir o Buwin no lugar da ação normal dessa aba. Os toques normais e as outras abas continuam iguais. Só é possível usar as abas que sua conta mostra.
+Tab long presses keep Instagram's own action. Choose one to open Ruslin instead.	Manter uma aba pressionada continua usando a ação do Instagram. Escolha uma para abrir o Ruslin no lugar dela.
+Long press %1$s to open Ruslin instead of that tab's usual action. Normal taps and other tabs stay the same. Only tabs your account shows can be used.	Mantenha %1$s pressionado para abrir o Ruslin no lugar da ação normal dessa aba. Os toques normais e as outras abas continuam iguais. Só é possível usar as abas que sua conta mostra.
 A sideways swipe no longer moves you between Home, Reels and the other main tabs. Tap the tab bar instead. Stop swipe to create covers the camera.	Deslizar para o lado não troca mais entre Início, Reels e as outras abas principais. Toque na barra de abas. A câmera fica por conta de Parar de deslizar para criar.
 Ask for larger photos	Pedir fotos maiores
 Empties Home on purpose, so you see the stories row and nothing under it. Profiles, Explore and Reels still show posts. Pull down on Home to refresh after changing it.	Esvazia o Início de propósito, então você vê a fileira de stories e nada abaixo dela. Perfis, Explorar e Reels continuam mostrando posts. Puxe o Início para baixo para atualizar depois de mudar.
@@ -621,9 +621,9 @@ New message	Nova mensagem
 Notifications	Notificações
 Puts every notification from Instagram in one group that shows how many it holds, so they don't fill your notification shade. Tapping one still opens it.	Coloca cada notificação do Instagram em um grupo que mostra quantas ele tem, para elas não encherem sua aba de notificações. Tocar em uma ainda abre a notificação.
 Right away	Na hora
-Set a phone screen lock so Buwin can lock Instagram.	Use bloqueio de tela para travar o Instagram.
-Set a phone screen lock so Buwin can lock messages.	Use bloqueio de tela para travar as mensagens.
-Set a phone screen lock so Buwin can lock Saved.	Use bloqueio de tela para travar os Salvos.
+Set a phone screen lock so Ruslin can lock Instagram.	Use bloqueio de tela para travar o Instagram.
+Set a phone screen lock so Ruslin can lock messages.	Use bloqueio de tela para travar as mensagens.
+Set a phone screen lock so Ruslin can lock Saved.	Use bloqueio de tela para travar os Salvos.
 Hides the cards between posts that ask you to rate what you saw.	Esconde os cartões entre posts que pedem para você avaliar o que viu.
 Hides the rows of products to shop and live shopping that Instagram puts between posts, and the shop tiles in Explore. Posts with tagged products don't show the shopping bag.	Esconde as fileiras de produtos para comprar e de compras ao vivo que o Instagram coloca entre os posts, e os blocos de lojas no Explorar. Posts com produtos marcados não mostram a sacola de compras.
 Unlock	Desbloquear
@@ -633,7 +633,7 @@ Your inbox and chats stay covered until your fingerprint, face or screen lock sa
 Your messages are locked	Suas mensagens estão bloqueadas
 Allow screenshots	Permitir capturas de tela
 Ghost mode partly changed. Check the switches below.	O modo fantasma mudou só em parte. Confira abaixo.
-Ghost mode partly changed. Check Buwin settings.	O modo fantasma mudou só em parte. Confira o Buwin.
+Ghost mode partly changed. Check Ruslin settings.	O modo fantasma mudou só em parte. Confira o Ruslin.
 Don't report screenshots	Não avisar sobre capturas de tela
 Ghost mode	Modo fantasma
 Ghost mode is off, and so is each of its switches.	O modo fantasma está desativado, e cada uma das chaves dele também.
@@ -725,14 +725,14 @@ Descriptions behind an info button	Descrições atrás de um botão de informaç
 Shows each switch by its name alone. Tap the i next to a name to read what it does.	Mostra cada chave só pelo nome. Toque no i ao lado de um nome para ler o que ela faz.
 Expanded	Expandida
 Collapsed	Recolhida
-Hide the Buwin row in Instagram's menu	Ocultar a linha do Buwin no menu do Instagram
+Hide the Ruslin row in Instagram's menu	Ocultar a linha do Ruslin no menu do Instagram
 Settings shortcut on the app icon	Atalho das configurações no ícone do app
 Open settings from the logo	Abrir configurações pelo logotipo
-Puts Buwin settings in the menu you get by holding Instagram's icon. Off, it leaves that menu.	Coloca as Configurações do Buwin no menu que aparece ao segurar o ícone do Instagram. Desligado, o atalho sai desse menu.
+Puts Ruslin settings in the menu you get by holding Instagram's icon. Off, it leaves that menu.	Coloca as Configurações do Ruslin no menu que aparece ao segurar o ícone do Instagram. Desligado, o atalho sai desse menu.
 A long press on the Instagram logo at the top of Home opens these settings. Off, the long press goes back to Instagram.	Tocar e segurar o logotipo do Instagram, no topo da Página inicial, abre estas configurações. Desligado, o toque longo volta a ser do Instagram.
 The last way into these settings stays on.	A última forma de chegar a estas configurações continua ligada.
-No other way into Buwin is on, so the row stays in Instagram's menu.	Nenhuma outra forma de abrir o Buwin está ligada, então a linha fica no menu do Instagram.
-Instagram's Settings and activity screen leaves out the Buwin row while another way here opens Buwin. With every other way off, the row comes back.	Enquanto outra forma de chegar aqui abrir o Buwin, a tela Configurações e atividade do Instagram não mostra a linha do Buwin. Com todas as outras formas desligadas, a linha volta.
+No other way into Ruslin is on, so the row stays in Instagram's menu.	Nenhuma outra forma de abrir o Ruslin está ligada, então a linha fica no menu do Instagram.
+Instagram's Settings and activity screen leaves out the Ruslin row while another way here opens Ruslin. With every other way off, the row comes back.	Enquanto outra forma de chegar aqui abrir o Ruslin, a tela Configurações e atividade do Instagram não mostra a linha do Ruslin. Com todas as outras formas desligadas, a linha volta.
 Stop loading stories and highlights	Não carregar stories e destaques
 Takes the Comment button and the comment count off the posts in your feed.	Tira o botão Comentar e a contagem de comentários dos posts do seu feed.
 # context: Comments: a second Hide comments switch that takes the Reply button off each comment in a comment sheet (#619). Reply and View more replies are Instagram's own labels under a comment; use this language's Instagram words for them.
@@ -867,8 +867,8 @@ Bio copied	Bio copiada
 Copy bio	Copiar bio
 Copy username and bio	Copiar nome de usuário e bio
 Profile extras button	Botão de extras do perfil
-Puts a button next to the three dots on profiles that opens Buwin's profile actions. Needs Save profile picture, View profile picture or Copy username and bio on. The rows in the three-dot menu stay too.	Coloca um botão ao lado dos três pontos nos perfis que abre as ações de perfil do Buwin. Precisa de Salvar foto do perfil, Ver foto do perfil ou Copiar nome de usuário e bio. As linhas do menu de três pontos continuam lá.
-Buwin profile actions	Ações de perfil do Buwin
+Puts a button next to the three dots on profiles that opens Ruslin's profile actions. Needs Save profile picture, View profile picture or Copy username and bio on. The rows in the three-dot menu stay too.	Coloca um botão ao lado dos três pontos nos perfis que abre as ações de perfil do Ruslin. Precisa de Salvar foto do perfil, Ver foto do perfil ou Copiar nome de usuário e bio. As linhas do menu de três pontos continuam lá.
+Ruslin profile actions	Ações de perfil do Ruslin
 Nothing to do for this profile	Nada a fazer neste perfil
 Couldn't copy the bio	Não foi possível copiar a bio
 Couldn't open the picture	Não foi possível abrir a foto
@@ -929,9 +929,9 @@ Green	Verde
 Teal	Azul-petróleo
 Material You	Material You
 Material You needs Android 12 or newer, so Instagram's blue stays.	O Material You precisa do Android 12 ou mais recente, então o azul do Instagram continua.
-# context: Layout switch; it puts Buwin's logo on the screen Android shows while Instagram starts
-Buwin launch screen	Tela de abertura do Buwin
-Shows Buwin's logo instead of Instagram's on the screen you see while Instagram starts, on Android 13 and newer. It shows from the next start.	Mostra o logotipo do Buwin em vez do logotipo do Instagram na tela que aparece enquanto o Instagram abre, no Android 13 ou mais recente. Ele aparece a partir da próxima abertura.
+# context: Layout switch; it puts Ruslin's logo on the screen Android shows while Instagram starts
+Ruslin launch screen	Tela de abertura do Ruslin
+Shows Ruslin's logo instead of Instagram's on the screen you see while Instagram starts, on Android 13 and newer. It shows from the next start.	Mostra o logotipo do Ruslin em vez do logotipo do Instagram na tela que aparece enquanto o Instagram abre, no Android 13 ou mais recente. Ele aparece a partir da próxima abertura.
 # context: Downloads switch under Download feed videos; it adds Download cover to a feed video post's menu
 Download video covers	Baixar capas de vídeos
 Adds Download cover to the menu of a feed post with a video, and of a carousel showing one. It saves the still picture shown before the video plays, at its largest size.	Adiciona Baixar capa ao menu de um post do feed com vídeo e de um carrossel mostrando um. Salva a imagem estática exibida antes de o vídeo começar, no maior tamanho.
@@ -1029,10 +1029,10 @@ Open a chat in Instagram, then come back here to pin it.	Abra uma conversa no In
 %1$s is shown again	%1$s voltou a aparecer
 Pick the playback quality with a tab long press	Escolher a qualidade de reprodução ao manter uma aba pressionada
 Tab long presses keep Instagram's own action. Choose one to pick the playback quality instead.	Manter uma aba pressionada continua usando a ação do Instagram. Escolha uma para escolher a qualidade de reprodução no lugar dela.
-Long press %1$s to pick the playback quality instead of that tab's usual action. Normal taps and other tabs stay the same. Needs Default playback quality on. If the same tab opens Buwin, that comes first.	Mantenha %1$s pressionado para escolher a qualidade de reprodução no lugar da ação normal dessa aba. Os toques normais e as outras abas ficam como estão. É preciso que a Qualidade de reprodução padrão esteja ativada. Se a mesma aba abrir o Buwin, isso vem primeiro.
+Long press %1$s to pick the playback quality instead of that tab's usual action. Normal taps and other tabs stay the same. Needs Default playback quality on. If the same tab opens Ruslin, that comes first.	Mantenha %1$s pressionado para escolher a qualidade de reprodução no lugar da ação normal dessa aba. Os toques normais e as outras abas ficam como estão. É preciso que a Qualidade de reprodução padrão esteja ativada. Se a mesma aba abrir o Ruslin, isso vem primeiro.
 Playback quality: %1$s. The next video uses it.	Qualidade: %1$s. Vale a partir do próximo vídeo.
-Couldn't save the quality. Set it in Buwin settings.	Qualidade não salva. Defina no Buwin.
-Support Buwin	Apoie o Buwin
+Couldn't save the quality. Set it in Ruslin settings.	Qualidade não salva. Defina no Ruslin.
+Support Ruslin	Apoie o Ruslin
 Hide the Home tab	Ocultar a aba Início
 Takes Home off the tab bar. Your Start tab opens wherever Home would, so pick one other than Home that's on the bar, or Home stays. Restart Instagram to see the change.	Tira o Início da barra de abas. A Aba inicial abre onde o Início abriria, então escolha uma diferente do Início que esteja na barra, ou o Início fica. Reinicie o Instagram para ver a mudança.
 Hide the Search tab	Ocultar a aba Pesquisar
@@ -1177,8 +1177,8 @@ Full screen Messages	Mensagens em tela cheia
 Hides the status bar and the navigation bar while your messages or a chat shows. Swipe in from the edge to bring them back for a moment. Back and the keyboard work as usual.	Oculta a barra de status e a barra de navegação enquanto suas mensagens ou uma conversa aparecem. Deslize a partir da borda para mostrá-las por um instante. Voltar e o teclado funcionam como sempre.
 Hide Notes on profile pictures	Ocultar Notas nas fotos de perfil
 Takes the Notes bubble off profile pictures, yours included. Notes in Messages stay as they are.	Tira o balão de Notas das fotos de perfil, inclusive a sua. As Notas nas Mensagens continuam como estão.
-# context: the line that opens a category's page in Buwin settings, under the page title
-How you open Buwin and lay out settings.	Como abrir o Buwin e organizar as configurações.
+# context: the line that opens a category's page in Ruslin settings, under the page title
+How you open Ruslin and lay out settings.	Como abrir o Ruslin e organizar as configurações.
 Hide ads and share less with Instagram.	Oculte anúncios e compartilhe menos com o Instagram.
 Choose what Home shows and how it behaves.	Escolha o que o Início mostra e como ele se comporta.
 Control where Meta AI appears.	Escolha onde a Meta AI aparece.
@@ -1198,10 +1198,10 @@ Save photos, videos and more, and choose where they go.	Salve fotos, vídeos e m
 Stop background work Instagram doesn't need.	Pare o trabalho em segundo plano de que o Instagram não precisa.
 Stop Instagram from saying this version is too old.	Impeça o Instagram de dizer que esta versão é antiga demais.
 Chosen when you patched, so Pause leaves them on. Patch again to change them.	Escolhidos quando você aplicou os patches, então a pausa não os desativa. Aplique os patches de novo para alterá-los.
-Save your Buwin choices to a file, or bring them back.	Salve suas escolhas do Buwin em um arquivo ou traga-as de volta.
+Save your Ruslin choices to a file, or bring them back.	Salve suas escolhas do Ruslin em um arquivo ou traga-as de volta.
 Your version, the source code and licenses.	Sua versão, o código-fonte e as licenças.
 Open settings with a long press on your profile's menu	Abrir configurações ao manter o menu do seu perfil pressionado
-A long press on the menu button, the three lines at the top right of your own profile, opens Buwin. A tap still opens Instagram's menu, and other profiles stay the same.	Manter pressionado o botão de menu, as três linhas no canto superior direito do seu próprio perfil, abre o Buwin. Um toque continua abrindo o menu do Instagram, e os outros perfis ficam como estão.
+A long press on the menu button, the three lines at the top right of your own profile, opens Ruslin. A tap still opens Instagram's menu, and other profiles stay the same.	Manter pressionado o botão de menu, as três linhas no canto superior direito do seu próprio perfil, abre o Ruslin. Um toque continua abrindo o menu do Instagram, e os outros perfis ficam como estão.
 Hide the top bar on the Reels tab	Ocultar a barra superior da aba Reels
 Takes away the row at the top of the Reels tab, with the Reels title, the camera button and anything else Instagram puts there. Reels you open from a profile, a post or a chat keep theirs. The camera still opens from Home.	Tira a linha do topo da aba Reels, com o título Reels, o botão da câmera e tudo o mais que o Instagram colocar ali. Os reels que você abre de um perfil, de uma publicação ou de uma conversa continuam com ela. A câmera continua abrindo pelo Início.
 Hide the top bar on other reels	Ocultar a barra superior em outros reels
@@ -1252,10 +1252,10 @@ Hide the pause icon on reels	Ocultar o ícone de pausa nos reels
 A paused reel shows just its frame, without the big pause icon and the sound button over it. Tap the reel to play it again.	Um reel pausado mostra só a imagem, sem o ícone grande de pausa e o botão de som por cima. Toque no reel para continuar assistindo.
 Keep clear mode on	Manter o modo limpo ativado
 Turn on Instagram's clear mode on a reel and the next reels open in it too. Leave clear mode yourself and the next reels show their buttons again.	Ative o modo limpo do Instagram em um reel e os próximos reels também abrem nele. Saia do modo limpo você mesmo e os próximos reels voltam a mostrar os botões.
-# context: Reels settings: a switch under Keep clear mode on (#138). Clear mode is the name used for Instagram's own mode that hides a reel's buttons; Allow screenshots is Buwin's switch of that name
+# context: Reels settings: a switch under Keep clear mode on (#138). Clear mode is the name used for Instagram's own mode that hides a reel's buttons; Allow screenshots is Ruslin's switch of that name
 Start every reel in clear mode	Começar cada reel no modo limpo
 Reels open in clear mode from the first one, with no tap. Leave it yourself and the next reels show their buttons again. Instagram blocks screenshots in clear mode unless Allow screenshots is on.	Os reels abrem no modo limpo desde o primeiro, sem tocar. Saia você mesmo e os próximos reels voltam a mostrar os botões. O Instagram bloqueia capturas no modo limpo, a menos que Permitir capturas de tela esteja ativado.
-# context: Reels settings: a switch under Start every reel in clear mode (#480). It stops the short vibration Instagram plays when a reel opens in clear mode; Keep clear mode on is Buwin's switch of that name, so use the same words as that row
+# context: Reels settings: a switch under Start every reel in clear mode (#480). It stops the short vibration Instagram plays when a reel opens in clear mode; Keep clear mode on is Ruslin's switch of that name, so use the same words as that row
 Don't vibrate in clear mode	Não vibrar no modo limpo
 Stops the short buzz Instagram plays when a reel opens in clear mode. With Keep clear mode on, that's every swipe.	Para a vibração curta que o Instagram faz quando um reel abre no modo limpo. Com Manter o modo limpo ativado, isso acontece a cada deslize.
 # context: Reels settings: a switch under Don't vibrate in clear mode (#480). It keeps the seek bar on screen in clear mode; seek bar and clear mode use the same words as Keep a seek bar and Keep clear mode on
@@ -1263,14 +1263,14 @@ Always show seek bar in clear mode	Sempre mostrar a barra de progresso no modo l
 Keeps the seek bar on a reel in clear mode, and you can still drag it, while the other buttons stay hidden. Short reels get a bar too, in clear mode or not.	Mantém a barra de progresso em um reel no modo limpo, e você ainda pode arrastá-la, enquanto os outros botões continuam ocultos. Reels curtos também ganham uma barra, no modo limpo ou não.
 Unlock with	Desbloquear com
 Phone lock	Bloqueio do celular
-Buwin PIN	PIN do Buwin
+Ruslin PIN	PIN do Ruslin
 A PIN you set here unlocks your messages, in place of your screen lock. It can't be recovered, only cleared by clearing Instagram's storage.	Um PIN que você define aqui desbloqueia suas mensagens no lugar do bloqueio de tela. Ele não pode ser recuperado, só removido limpando o armazenamento do Instagram.
 Your fingerprint, face or screen lock unlocks your messages.	A digital, o rosto ou o bloqueio de tela do celular desbloqueia suas mensagens.
 Fingerprint or face only	Só digital ou rosto
 Only your fingerprint or face unlocks your messages. If the phone has none set up, your screen lock does.	Só sua digital ou seu rosto desbloqueiam suas mensagens. Se o celular não tiver nenhum configurado, o bloqueio de tela desbloqueia.
 Add a fingerprint or face in your phone's settings first.	Primeiro adicione uma digital ou seu rosto nas configurações do celular.
 This phone has no fingerprint or face unlock to use.	Este celular não tem desbloqueio por digital ou rosto que dê para usar.
-Your phone won't let Buwin use your fingerprint or face right now. Check its fingerprint and face settings.	Seu celular não está deixando o Buwin usar sua digital ou seu rosto agora. Confira as configurações de digital e rosto.
+Your phone won't let Ruslin use your fingerprint or face right now. Check its fingerprint and face settings.	Seu celular não está deixando o Ruslin usar sua digital ou seu rosto agora. Confira as configurações de digital e rosto.
 Set or change the 4 to 8 digit PIN. It stays on this phone and isn't in a backup.	Defina ou troque o PIN de 4 a 8 dígitos. Ele fica só neste celular e não vai para o backup.
 PIN saved.	PIN salvo.
 PIN	PIN
@@ -1284,7 +1284,7 @@ Set a PIN	Definir um PIN
 Use 4 to 8 digits.	Use de 4 a 8 dígitos.
 The PINs don't match.	Os PINs não são iguais.
 Couldn't save the PIN.	Não deu para salvar o PIN.
-The PIN can't be recovered. To remove it, clear Instagram's storage in Android's app settings. That signs you out and resets Buwin's settings. A saved settings backup brings the rest back, but not the PIN.	O PIN não pode ser recuperado. Para removê-lo, limpe o armazenamento do Instagram nas configurações de apps do Android. Isso desconecta você e redefine as configurações do Buwin. Um backup das configurações traz o resto de volta, mas não o PIN.
+The PIN can't be recovered. To remove it, clear Instagram's storage in Android's app settings. That signs you out and resets Ruslin's settings. A saved settings backup brings the rest back, but not the PIN.	O PIN não pode ser recuperado. Para removê-lo, limpe o armazenamento do Instagram nas configurações de apps do Android. Isso desconecta você e redefine as configurações do Ruslin. Um backup das configurações traz o resto de volta, mas não o PIN.
 Open app info	Abrir info do app
 Hide 'Are you interested?' bubbles	Ocultar as perguntas “Você tem interesse nesta publicação?”
 Hides the bubble under a post that asks 'Are you interested in this post?' with Not interested and Interested buttons. Nothing is answered for you.	Oculta o balão sob uma publicação que pergunta “Você tem interesse nesta publicação?” com os botões Não tenho interesse e Tenho interesse. Nada é respondido por você.
@@ -1316,10 +1316,10 @@ Peek at the next carousel page	Espiar a próxima página do carrossel
 A carousel post's page sits a little in from the edges, with the start of the next page showing at the right.	A página de um post em carrossel fica um pouco afastada das bordas, com o começo da próxima página aparecendo à direita.
 Large	Grande
 Small	Pequeno
-# context: a toast shown once when safe mode has paused Buwin on its own after crashes at start
-Instagram kept crashing, so Buwin paused itself.	O Instagram travava muito e o Buwin se pausou.
-# context: the second toast after safe mode paused Buwin, saying where to turn it back on
-Turn it back on in Buwin settings.	Ative de novo nas Configurações do Buwin.
+# context: a toast shown once when safe mode has paused Ruslin on its own after crashes at start
+Instagram kept crashing, so Ruslin paused itself.	O Instagram travava muito e o Ruslin se pausou.
+# context: the second toast after safe mode paused Ruslin, saying where to turn it back on
+Turn it back on in Ruslin settings.	Ative de novo nas Configurações do Ruslin.
 # context: a toast when a save couldn't reach Instagram's servers or the connection dropped
 Download failed. Check your connection and try again.	Falha no download. Verifique sua conexão e tente novamente.
 # context: a toast when a save arrived incomplete or couldn't be written to the phone
@@ -1336,7 +1336,7 @@ Forgets everything Skip what's already saved remembers, for all your accounts. Y
 Download history cleared.	Histórico de downloads apagado.
 Couldn't clear the download history. Try again.	Erro ao apagar o histórico de downloads. Tente de novo.
 Loading the picture...	Carregando a foto...
-# context: the settings row right above Support Buwin that opens a new bug report on GitHub
+# context: the settings row right above Support Ruslin that opens a new bug report on GitHub
 Report a problem	Relatar um problema
 Opens a GitHub report with your versions and settings filled in. Add what happened.	Abre um relatório no GitHub com suas versões e configurações já preenchidas. Conte o que aconteceu.
 Hide the reply bar on reels from chats	Ocultar a barra de resposta nos reels das conversas
@@ -1454,18 +1454,18 @@ Ghost mode needs at least one switch to turn.	O modo fantasma precisa de ao meno
 # context: Ghost mode: turning it on or off with a long press on a tab (#255). %1$s is a tab's name
 Turn Ghost mode on or off with a tab long press	Ativar ou desativar o modo fantasma ao manter uma aba pressionada
 Tab long presses keep Instagram's own action. Choose one to turn Ghost mode on or off instead.	Manter uma aba pressionada continua usando a ação do Instagram. Escolha uma para ativar ou desativar o modo fantasma no lugar dela.
-Long press %1$s to turn Ghost mode on or off instead of that tab's usual action, and a toast says which way it went. Normal taps and other tabs stay the same. If the same tab opens Buwin or picks the playback quality, that comes first.	Mantenha %1$s pressionado para ativar ou desativar o modo fantasma no lugar da ação normal dessa aba, e um aviso mostra como ficou. Os toques normais e as outras abas ficam como estão. Se a mesma aba abrir o Buwin ou escolher a qualidade de reprodução, isso vem primeiro.
-# context: Profiles: opening Your saved profiles with a long press on a tab (#629). %1$s is a tab's name; Saved profiles is Buwin's switch of that name
+Long press %1$s to turn Ghost mode on or off instead of that tab's usual action, and a toast says which way it went. Normal taps and other tabs stay the same. If the same tab opens Ruslin or picks the playback quality, that comes first.	Mantenha %1$s pressionado para ativar ou desativar o modo fantasma no lugar da ação normal dessa aba, e um aviso mostra como ficou. Os toques normais e as outras abas ficam como estão. Se a mesma aba abrir o Ruslin ou escolher a qualidade de reprodução, isso vem primeiro.
+# context: Profiles: opening Your saved profiles with a long press on a tab (#629). %1$s is a tab's name; Saved profiles is Ruslin's switch of that name
 Open Saved profiles with a tab long press	Abrir Perfis salvos ao manter uma aba pressionada
 Tab long presses keep Instagram's own action. Choose one to open Saved profiles instead.	Manter uma aba pressionada continua usando a ação do Instagram. Escolha uma para abrir Perfis salvos no lugar dela.
-Long press %1$s to open Your saved profiles instead of that tab's usual action. Normal taps and other tabs stay the same. Needs Saved profiles on. If the same tab opens Buwin, picks the playback quality or turns Ghost mode, that comes first.	Mantenha %1$s pressionado para abrir Seus perfis salvos no lugar da ação normal dessa aba. Os toques normais e as outras abas ficam como estão. Precisa de Perfis salvos ativado. Se a mesma aba abrir o Buwin, escolher a qualidade de reprodução ou alternar o modo fantasma, isso vem primeiro.
+Long press %1$s to open Your saved profiles instead of that tab's usual action. Normal taps and other tabs stay the same. Needs Saved profiles on. If the same tab opens Ruslin, picks the playback quality or turns Ghost mode, that comes first.	Mantenha %1$s pressionado para abrir Seus perfis salvos no lugar da ação normal dessa aba. Os toques normais e as outras abas ficam como estão. Precisa de Perfis salvos ativado. Se a mesma aba abrir o Ruslin, escolher a qualidade de reprodução ou alternar o modo fantasma, isso vem primeiro.
 # context: Feed > switch and its summary under Start Home on Following; Favorites is Instagram's Home feed choice of that name, Search and Messages are Instagram's tabs (#643)
 Keep the tab bar on Favorites	Manter a barra de abas em Favoritos
 Instagram hides the tab bar when Favorites opens from the top of Home. This keeps it, so Search and Messages stay a tap away.	O Instagram esconde a barra de abas quando Favoritos abre pelo topo do Início. Isto a mantém, então Pesquisar e Mensagens ficam a um toque.
-# context: Feed: opening Instagram's Favorites feed with a long press on a tab (#643). %1$s is a tab's name; Saved profiles is Buwin's switch of that name
+# context: Feed: opening Instagram's Favorites feed with a long press on a tab (#643). %1$s is a tab's name; Saved profiles is Ruslin's switch of that name
 Open Favorites with a tab long press	Abrir Favoritos ao manter uma aba pressionada
 Tab long presses keep Instagram's own action. Choose one to open Favorites instead.	Manter uma aba pressionada continua usando a ação do Instagram. Escolha uma para abrir Favoritos no lugar dela.
-Long press %1$s to open Favorites instead of that tab's usual action. Normal taps and other tabs stay the same. If the same tab opens Buwin, picks the playback quality, turns Ghost mode or opens Saved profiles, that comes first.	Mantenha %1$s pressionado para abrir Favoritos no lugar da ação normal dessa aba. Os toques normais e as outras abas ficam como estão. Se a mesma aba abrir o Buwin, escolher a qualidade de reprodução, alternar o modo fantasma ou abrir Perfis salvos, isso vem primeiro.
+Long press %1$s to open Favorites instead of that tab's usual action. Normal taps and other tabs stay the same. If the same tab opens Ruslin, picks the playback quality, turns Ghost mode or opens Saved profiles, that comes first.	Mantenha %1$s pressionado para abrir Favoritos no lugar da ação normal dessa aba. Os toques normais e as outras abas ficam como estão. Se a mesma aba abrir o Ruslin, escolher a qualidade de reprodução, alternar o modo fantasma ou abrir Perfis salvos, isso vem primeiro.
 Buttons on the share sheet	Botões da folha de compartilhamento
 Every button under the people on the share sheet shows. Untick the ones you don't use.	Todos os botões abaixo das pessoas na folha de compartilhamento aparecem. Desmarque os que você não usa.
 Left off the share sheet: %1$s.	Fora da folha de compartilhamento: %1$s.
@@ -1573,7 +1573,7 @@ Every row of Instagram's Settings and activity shows. Untick the ones you don't 
 %1$d rows are left off Instagram's Settings and activity.	%1$d linhas foram tiradas de Configurações e atividade do Instagram.
 Open Settings and activity in Instagram once, then come back here. Its rows show up in this list to untick.	Abra Configurações e atividade no Instagram uma vez e depois volte aqui. As linhas dessa tela aparecem nesta lista para desmarcar.
 Date in backup file names	Data nos nomes dos arquivos de backup
-Add the current date and time when exporting settings. Off keeps Buwin-settings.json.	Adiciona a data e a hora atuais ao exportar as configurações. Desativado mantém Buwin-settings.json.
+Add the current date and time when exporting settings. Off keeps Ruslin-settings.json.	Adiciona a data e a hora atuais ao exportar as configurações. Desativado mantém Ruslin-settings.json.
 %1$s is the post's shortcode. Stories and unknown posts leave it out. Using it also names photos.	%1$s é o código curto da publicação. Stories e publicações desconhecidas deixam esse campo vazio. Com ele, o modelo também dá nome às fotos.
 Videos and photos use %1$s. Unknown codes are left out.	Vídeos e fotos usam %1$s. Códigos desconhecidos são omitidos.
 Tab bar layout	Layout da barra de abas
@@ -1586,11 +1586,11 @@ Instagram picks the tab bar for your account, and it can switch between the two 
 Group or mute Instagram's notifications, and take suggestions off the Notifications page.	Agrupe ou silencie as notificações do Instagram e tire as sugestões da página de notificações.
 Take suggestions and Featured off the Notifications page.	Tire as sugestões e Em destaque da página de notificações.
 Version warnings	Avisos de versão
-Pause Buwin, lock these settings, or make a report when something breaks.	Pause o Buwin, bloqueie estas configurações ou crie um relatório quando algo der errado.
+Pause Ruslin, lock these settings, or make a report when something breaks.	Pause o Ruslin, bloqueie estas configurações ou crie um relatório quando algo der errado.
 Choose a folder	Escolher uma pasta
 Saves go to Movies and Pictures. Pick any folder instead, a hidden one too, and every photo and video goes there.	O que você salva vai para Movies e Pictures. Escolha qualquer pasta no lugar, até uma oculta, e cada foto e vídeo vai para lá.
 Photos and videos go to %1$s. Tap to pick another folder.	Fotos e vídeos vão para %1$s. Toque para escolher outra pasta.
-Buwin can't reach %1$s anymore, so saves go to Movies and Pictures. Pick the folder again.	O Buwin não consegue mais acessar %1$s, então o que você salva vai para Movies e Pictures. Escolha a pasta de novo.
+Ruslin can't reach %1$s anymore, so saves go to Movies and Pictures. Pick the folder again.	O Ruslin não consegue mais acessar %1$s, então o que você salva vai para Movies e Pictures. Escolha a pasta de novo.
 Use Movies and Pictures	Usar Movies e Pictures
 Stop using the folder you picked. Saves go back to Movies and Pictures.	Parar de usar a pasta escolhida. O que você salva volta para Movies e Pictures.
 Couldn't use that folder. Saves go where they did.	Não deu para usar a pasta. Salva onde salvava antes.
@@ -1620,7 +1620,7 @@ Stops the notification types you tick, even ones Instagram's own notification se
 Instagram hasn't set up its notification types on this phone yet. Open Instagram once, then come back here.	O Instagram ainda não configurou os tipos de notificação neste celular. Abra o Instagram uma vez e depois volte aqui.
 Unmute all	Reativar todos
 Settings button on Home's header	Botão de Configurações no cabeçalho da Página inicial
-Adds a gear at the top of Home that opens Buwin settings. Restart Instagram to see the change.	Adiciona uma engrenagem no topo da Página inicial que abre as configurações do Buwin. Reinicie o Instagram para ver a mudança.
+Adds a gear at the top of Home that opens Ruslin settings. Restart Instagram to see the change.	Adiciona uma engrenagem no topo da Página inicial que abre as configurações do Ruslin. Reinicie o Instagram para ver a mudança.
 Download button on stories	Botão de download nos stories
 Puts a Download button at the top of a story, beside the three dots. One tap saves the photo or video in front, the same as Download in the menu.	Coloca um botão de download no topo de um story, ao lado dos três pontos. Um toque salva a foto ou o vídeo à frente, igual a Baixar no menu.
 Start reels muted	Iniciar reels sem som
@@ -1748,7 +1748,7 @@ Stop videos looping	Não repetir os vídeos
 Feed videos and reels stop at their last frame instead of playing again. Reels still loop while auto scroll is on, so it can move on.	Os vídeos do feed e os reels param no último quadro em vez de tocar de novo. Os reels continuam repetindo enquanto a rolagem automática está ativada, para que ela possa avançar.
 Not used while you've picked a folder. Saves go there.	Não é usada enquanto você tiver uma pasta escolhida. Tudo é salvo nela.
 All	Tudo
-# context: names of the groups the settings categories fall into, shown over each group on the list of categories and on the chips above it next to All (#642): privacy, what the app shows, media and storage, how the app looks, and App for Buwin's own updates, backup, pause and about
+# context: names of the groups the settings categories fall into, shown over each group on the list of categories and on the chips above it next to All (#642): privacy, what the app shows, media and storage, how the app looks, and App for Ruslin's own updates, backup, pause and about
 Privacy	Privacidade
 Content	Conteúdo
 Media and storage	Mídia e armazenamento
@@ -1761,10 +1761,10 @@ Tap to see all %1$d, by kind or by search.	Toque para ver todos os %1$d, por tip
 Instagram gradient on dark	Instagram em degradê no escuro
 Retro Instagram	Instagram retrô
 Menu button on Home's header	Botão de menu no cabeçalho da Página inicial
-Adds a menu button at the top of Home with your viewing history, Ghost mode and Buwin settings. Restart Instagram to see the change.	Adiciona um botão de menu no topo da Página inicial com seu histórico, o modo fantasma e as configurações do Buwin. Reinicie o Instagram para ver a mudança.
+Adds a menu button at the top of Home with your viewing history, Ghost mode and Ruslin settings. Restart Instagram to see the change.	Adiciona um botão de menu no topo da Página inicial com seu histórico, o modo fantasma e as configurações do Ruslin. Reinicie o Instagram para ver a mudança.
 History button on Home's header	Botão de histórico no cabeçalho da Página inicial
 Adds a clock at the top of Home that opens your viewing history in one tap. Restart Instagram to see the change.	Adiciona um relógio no topo da Página inicial que abre seu histórico com um toque. Reinicie o Instagram para ver a mudança.
-Buwin menu	Menu do Buwin
+Ruslin menu	Menu do Ruslin
 Seek bar button on feed videos	Botão da barra de progresso nos vídeos do feed
 Adds a small button at the bottom left of a feed video that shows or hides its seek bar. It works with Seek bar on feed videos on or off.	Adiciona um botão pequeno no canto inferior esquerdo de um vídeo do feed que mostra ou oculta a barra de progresso. Funciona com a barra de progresso nos vídeos do feed ligada ou desligada.
 Seek bar	Barra de progresso
@@ -1819,7 +1819,7 @@ Remove from Stories priority	Remover da Prioridade dos stories
 Added to Stories priority	Adicionado à Prioridade dos stories
 Removed from Stories priority	Removido da Prioridade dos stories
 Stories priority didn't change	Prioridade dos stories não mudou
-# context: last sentence of the Stories priority summary in Buwin settings > Stories; names the menu row Add to Stories priority (#641)
+# context: last sentence of the Stories priority summary in Ruslin settings > Stories; names the menu row Add to Stories priority (#641)
 To add someone, tap Add to Stories priority in their story's menu.	Para adicionar alguém, toque em Adicionar à Prioridade dos stories no menu do story dessa pessoa.
 # context: Stories switch Stories priority, its summary, the Priority accounts row, its dialog message and the row's summaries (none, one account, several accounts) (#451)
 Stories priority	Prioridade dos stories
@@ -1861,10 +1861,10 @@ That isn't a picture.	Isso não é uma imagem.
 That picture is over %1$d MB.	Essa imagem passa de %1$d MB.
 Couldn't save the picture.	Não foi possível salvar a imagem.
 Open a chat, tap the clock button next to the call buttons at the top, or long press the chat's name, and pick Jump to the first message or Jump to a date. The chat loads its older messages on its own, with a count and a Cancel button.	Abra uma conversa, toque no botão de relógio ao lado dos botões de chamada no topo, ou mantenha o nome da conversa pressionado, e escolha Ir para a primeira mensagem ou Ir para uma data. A conversa carrega as mensagens mais antigas sozinha, com uma contagem e um botão Cancelar.
-Open a chat, tap the clock button next to the call buttons at the top, or long press the chat's name, and pick Export chat. The whole chat is saved as a text file in Downloads, Buwin folder, one line per message.	Abra uma conversa, toque no botão de relógio ao lado dos botões de chamada no topo, ou mantenha o nome da conversa pressionado, e escolha Exportar conversa. A conversa inteira é salva como arquivo de texto em Downloads, pasta Buwin, com uma linha por mensagem.
+Open a chat, tap the clock button next to the call buttons at the top, or long press the chat's name, and pick Export chat. The whole chat is saved as a text file in Downloads, Ruslin folder, one line per message.	Abra uma conversa, toque no botão de relógio ao lado dos botões de chamada no topo, ou mantenha o nome da conversa pressionado, e escolha Exportar conversa. A conversa inteira é salva como arquivo de texto em Downloads, pasta Ruslin, com uma linha por mensagem.
 Instagram stopped loading older messages.	O Instagram parou de carregar mensagens antigas.
 Black settings page	Página de configurações preta
-Black rows and dialogs, with Buwin's name at the top.	Linhas e caixas de diálogo pretas, com o nome do Buwin no topo.
+Black rows and dialogs, with Ruslin's name at the top.	Linhas e caixas de diálogo pretas, com o nome do Ruslin no topo.
 Mark as read	Marcar como lida
 Nothing to mark as read	Nada para marcar como lida
 Mark as read button in chats	Botão Marcar como lida nas conversas
@@ -1872,7 +1872,7 @@ A check mark shows at the top of a chat while it hasn't told the other person yo
 # context: a switch on the Messages page and the eye it adds to a chat's header (#13). "Seen" is Instagram's own read receipt label in a chat. A tap on the eye opens a menu with the three rows after the summary; the toasts and the eye's spoken label say what the chat does now.
 Choose Seen in each chat	Escolher Visto em cada conversa
 An eye at the top of each chat holds or sends Seen in that chat alone, whatever Read messages without the seen receipt says. Changing it doesn't send anything by itself.	Um olho no topo de cada conversa segura ou envia Visto só nessa conversa, não importa o que diga Ler mensagens sem a confirmação de visto. Mudar isso não envia nada por si só.
-Use the Buwin setting	Usar a configuração do Buwin
+Use the Ruslin setting	Usar a configuração do Ruslin
 Hold Seen in this chat	Segurar Visto nesta conversa
 Send Seen in this chat	Enviar Visto nesta conversa
 Seen held in this chat	Visto retido nesta conversa
@@ -1967,12 +1967,12 @@ Attachment	Anexo
 Send	Enviar
 Dim stories too	Escurecer stories também
 Burn-in guard also fades the top and bottom of a story while you watch without touching, the eye button too. Any tap brings them back.	A proteção contra burn-in também esmaece a parte de cima e de baixo de um story enquanto você assiste sem tocar, o olho incluso. Qualquer toque traz tudo de volta.
-# context: Reels settings: a switch for a speed icon beside each reel that opens a list of speeds, after Copy text button on reels (#480). Keep the reel speed is Buwin's switch of that name
+# context: Reels settings: a switch for a speed icon beside each reel that opens a list of speeds, after Copy text button on reels (#480). Keep the reel speed is Ruslin's switch of that name
 Speed button on reels	Botão de velocidade nos reels
 Puts a speed icon beside a reel. Tap it to pick a speed from 0.5x to 3x. With Keep the reel speed on, the next reels play at it too.	Coloca um ícone de velocidade ao lado de um reel. Toque nele para escolher uma velocidade de 0,5x a 3x. Com Manter a velocidade do reel ativado, os próximos reels também tocam nessa velocidade.
 Speed in the reel menu	Velocidade no menu do reel
 Adds Playback speed to the menu a reel's three dots open. Pick a speed there from 0.5x to 3x. With Keep the reel speed on, the next reels play at it too.	Adiciona Velocidade de reprodução ao menu que os três pontos de um reel abrem. Escolha ali uma velocidade de 0,5x a 3x. Com Manter a velocidade do reel ativado, os próximos reels também tocam nessa velocidade.
-# context: Reels settings: a switch for an icon beside each reel that does what Instagram's own Full screen row in the reel's menu does (#480). Full screen is Instagram's term for it (bundled 453 string packs: Vollbild, pantalla completa, layar penuh, schermo intero, 전체 화면, tela cheia, tam ekran, toàn màn hình, 全螢幕); Start every reel in clear mode is Buwin's switch of that name
+# context: Reels settings: a switch for an icon beside each reel that does what Instagram's own Full screen row in the reel's menu does (#480). Full screen is Instagram's term for it (bundled 453 string packs: Vollbild, pantalla completa, layar penuh, schermo intero, 전체 화면, tela cheia, tam ekran, toàn màn hình, 全螢幕); Start every reel in clear mode is Ruslin's switch of that name
 Full screen button on reels	Botão de tela cheia nos reels
 Puts a Full screen icon beside a reel, so one tap does what Full screen in its menu does. Start every reel in clear mode opens every reel that way.	Coloca um ícone de Tela cheia ao lado de um reel, então um toque faz o mesmo que Tela cheia no menu dele. Começar cada reel no modo limpo abre todos os reels assim.
 # context: TalkBack label of the speed icon beside a reel (#480)
@@ -2055,7 +2055,7 @@ Custom	Personalizada
 # context: a row under Accent color where a color is typed as hex
 Custom color	Cor personalizada
 # context: the Custom color dialog's message
-A color as six hex digits, like #4A6B82. Buwin makes it darker or lighter where text needs it. Restart Instagram to see it.	Uma cor em seis dígitos hexadecimais, como #4A6B82. O Buwin a escurece ou clareia onde o texto precisa. Reinicie o Instagram para ver.
+A color as six hex digits, like #4A6B82. Ruslin makes it darker or lighter where text needs it. Restart Instagram to see it.	Uma cor em seis dígitos hexadecimais, como #4A6B82. O Ruslin a escurece ou clareia onde o texto precisa. Reinicie o Instagram para ver.
 # context: the Custom color row's summary when nothing is typed yet
 None yet. Custom stays Instagram's blue until you type one.	Nenhuma ainda. Personalizada fica no azul do Instagram até você digitar uma.
 # context: shown under the Custom color field when what's typed isn't a color
@@ -2158,7 +2158,7 @@ Stop looping this video	Parar de repetir este vídeo
 Looping this video	Repetindo este vídeo
 This video plays once	Este vídeo não se repete
 Loop didn't change	A repetição não mudou
-# context: second sentence of the Stop videos looping summary in Buwin settings > Playback; names the menu row Loop this video (#610)
+# context: second sentence of the Stop videos looping summary in Ruslin settings > Playback; names the menu row Loop this video (#610)
 To loop one video anyway, tap Loop this video in its menu.	Para repetir só um vídeo mesmo assim, toque em Repetir este vídeo no menu dele.
 # context: row in a story's three-dot menu while Loop a story is off; makes only the story on screen play again from the start when it ends (#610)
 Loop this story	Repetir este story
@@ -2166,17 +2166,17 @@ Stop looping this story	Parar de repetir este story
 # context: toasts after tapping Loop this story or Stop looping this story (#610)
 Looping this story	Repetindo este story
 This story plays once	Este story não se repete
-# context: last sentence of the Loop a story summary in Buwin settings > Stories; names the menu row Loop this story (#610)
+# context: last sentence of the Loop a story summary in Ruslin settings > Stories; names the menu row Loop this story (#610)
 To loop one story, tap Loop this story in its menu.	Para repetir só um story, toque em Repetir este story no menu dele.
-# context: switch in Buwin settings > Feed; removes posts whose author is a business or creator (professional) Instagram account from Home (#579)
+# context: switch in Ruslin settings > Feed; removes posts whose author is a business or creator (professional) Instagram account from Home (#579)
 Hide posts from business and creator accounts	Ocultar posts de contas comerciais e de criador
 Removes posts by business and creator accounts from Home and Following, friends who use one included. Pull down on Home to refresh after changing it.	Tira do Início e de Seguindo os posts de contas comerciais e de criador, inclusive de amigos que usam uma. Puxe o Início para baixo para atualizar depois de mudar.
 # context: added after the summary of Hide posts from business and creator accounts; Favorites is the feed of accounts you picked at the top of Home (#579)
 Favorites still shows them.	Favoritos continua mostrando esses posts.
-# context: switch in Buwin settings > Profiles; keeps the username, bio and profile picture of each profile opened, on the phone, and says when one changed (#611)
+# context: switch in Ruslin settings > Profiles; keeps the username, bio and profile picture of each profile opened, on the phone, and says when one changed (#611)
 Keep profile history	Manter um histórico de perfis
 Remembers the username, bio and profile picture of each profile you open, on this phone only, and tells you when one changed since your last visit. Pictures are copied from Instagram's image servers. Turn it off and it stops at once.	Guarda o nome de usuário, a bio e a foto do perfil de cada perfil que você abre, só neste celular, e avisa quando algo mudou desde a sua última visita. As fotos são copiadas dos servidores de imagem do Instagram. Desative e ele para na hora.
-# context: row and page title in Buwin settings > Profiles listing the old usernames, bios and profile pictures Keep profile history saw replaced (#611)
+# context: row and page title in Ruslin settings > Profiles listing the old usernames, bios and profile pictures Keep profile history saw replaced (#611)
 Profile changes	Mudanças em perfis
 Nothing here yet. With Keep profile history on, the old usernames, bios and pictures of profiles you open show up here.	Nada aqui ainda. Com Manter um histórico de perfis ativado, os nomes de usuário, bios e fotos antigos dos perfis que você abre aparecem aqui.
 # context: last line of the Profile changes row; %1$d is how many old values are listed (#611)
@@ -2197,10 +2197,10 @@ Clear profile history	Apagar o histórico de perfis
 Forgets every username, bio and picture on the list, for all your accounts. The switch stays as it is.	Esquece todos os nomes de usuário, bios e fotos da lista, de todas as suas contas. A chave continua como está.
 Profile history cleared.	Histórico de perfis apagado.
 Couldn't clear the profile history. Try again.	Histórico de perfis não apagado. Tente de novo.
-# context: switch in Buwin settings > Profiles; notes, on this phone, when people in your messages come online and go offline, from the active status Instagram already shows (#590)
+# context: switch in Ruslin settings > Profiles; notes, on this phone, when people in your messages come online and go offline, from the active status Instagram already shows (#590)
 Keep online history	Manter um histórico de status online
 Notes when people in your messages come online and go offline, from the active status Instagram already shows, on this phone only. Turn it off and it stops at once.	Anota quando as pessoas das suas mensagens ficam online e offline, pelo status de atividade que o Instagram já mostra, só neste celular. Desative e ele para na hora.
-# context: row and page title in Buwin settings > Profiles listing when people came online and went offline (#590)
+# context: row and page title in Ruslin settings > Profiles listing when people came online and went offline (#590)
 Online history	Histórico de status online
 Nothing here yet. With Keep online history on, the times people in your messages come online and go offline show up here.	Nada aqui ainda. Com Manter um histórico de status online ativado, os horários em que as pessoas das suas mensagens ficam online e offline aparecem aqui.
 # context: a row on the Online history page; %s is Android's relative time of the change, like 5 minutes ago (#590)
@@ -2250,7 +2250,7 @@ Takes the rest of the banners under the bio off other people's profiles, like ev
 Hide links	Ocultar links
 # context: Profiles > summary of Hide links (#627)
 Takes the row of links, like a website or a business's links, from under the bio on other people's profiles. Yours keeps it.	Tira a linha de links, como um site ou os links de uma empresa, de baixo da bio nos perfis de outras pessoas. O seu continua com ela.
-# context: the row Buwin adds to the menu on someone's profile; it puts the account on the Saved profiles list (#629)
+# context: the row Ruslin adds to the menu on someone's profile; it puts the account on the Saved profiles list (#629)
 Save profile	Salvar perfil
 # context: toast after Save profile; %s is the account's username (#629)
 Saved @%s	@%s salvo
@@ -2286,7 +2286,7 @@ Saved profiles is full.	A lista de perfis salvos está cheia.
 Saved profiles	Perfis salvos
 # context: Profiles > summary of Saved profiles; Favorites and Following are Instagram's own lists of accounts (#629)
 Adds Save profile to the menu on someone's profile, even one you don't follow. The list stays on this phone, apart from Instagram's Favorites and Following.	Adiciona Salvar perfil ao menu no perfil de outra pessoa, mesmo que você não siga a conta. A lista fica neste celular, separada de Favoritos e Seguindo do Instagram.
-# context: row in Buwin settings > Profiles that opens the page of saved accounts (#629)
+# context: row in Ruslin settings > Profiles that opens the page of saved accounts (#629)
 Your saved profiles	Seus perfis salvos
 # context: summary of Your saved profiles, and the Saved profiles page's text, when nothing is saved (#629)
 Nothing saved yet. With Saved profiles on, tap Save profile in the menu on someone's profile and it shows up here.	Nada salvo ainda. Com Perfis salvos ativado, toque em Salvar perfil no menu do perfil de alguém e ele aparece aqui.
@@ -2294,7 +2294,7 @@ Nothing saved yet. With Saved profiles on, tap Save profile in the menu on someo
 Remove @%s from saved	Remover @%s dos salvos
 # context: sentence an import of a settings file adds to its receipt; %d is how many saved profiles it put on the list (#629)
 Saved profiles added: %d.	Perfis salvos adicionados: %d.
-# context: summary under Export Buwin settings in a build with Saved profiles; the file holds the settings and the saved list, never the Instagram sign-in or any history (#629)
+# context: summary under Export Ruslin settings in a build with Saved profiles; the file holds the settings and the saved list, never the Instagram sign-in or any history (#629)
 Choose a file for your installed patches' settings and saved profiles. Your login and history stay on this device.	Escolha um arquivo para as configurações dos patches instalados e os perfis salvos. Seu login e o histórico ficam neste dispositivo.
 # context: Profiles > title of the switch that asks before a Follow or Follow back button follows someone (#631)
 Ask before a follow	Perguntar antes de seguir
@@ -2324,11 +2324,11 @@ Sent requests cleared.	Solicitações enviadas limpas.
 Couldn't clear the sent requests. Try again.	Não foi possível limpar a lista. Tente de novo.
 # context: Hint at the top of the Sent follow requests page; Instagram's Requested button cancels a request and asks first (#690)
 Tap an account to open its profile, where its follow button cancels the request. Instagram asks before it does.	Toque em uma conta para abrir o perfil dela, onde o botão de seguir cancela a solicitação. O Instagram pergunta antes.
-# context: Long-press menu item on the Sent follow requests page; takes the account off Buwin's list only (#690)
+# context: Long-press menu item on the Sent follow requests page; takes the account off Ruslin's list only (#690)
 Remove from the list	Remover da lista
 # context: Toast after Remove from the list; %s is the account's username; two lines of 28 characters at most (#690)
 Removed @%s from the list	@%s removido da lista
-# context: switch in Buwin settings > Reels; a reel link opened from outside Instagram plays the linked reel first instead of a reel Instagram kept on the phone (#606)
+# context: switch in Ruslin settings > Reels; a reel link opened from outside Instagram plays the linked reel first instead of a reel Instagram kept on the phone (#606)
 Open reel links on that reel	Abrir links de reels no próprio reel
 A reel link opens on the reel it points to. Instagram doesn't play another reel it kept on your phone while that one loads.	Um link de reel abre o reel para o qual aponta. O Instagram não reproduz outro reel guardado no seu celular enquanto esse carrega.
 # context: Stories settings: moves the story speed button into a video story's three-dot menu as a Playback speed row (#621)
@@ -2348,7 +2348,7 @@ Below the Send message box	Abaixo da caixa Enviar mensagem
 The bar sits just above the Send message box at the bottom of a story.	A barra fica logo acima da caixa Enviar mensagem, na parte de baixo de um story.
 # context: Summary of the Below choice of Seek bar position; when there's too little space under the box, the bar stays above it (#636)
 The bar sits in the space under the Send message box. Where there's no room under it, the bar stays above it.	A barra fica no espaço abaixo da caixa Enviar mensagem. Onde não há espaço abaixo dela, a barra fica acima.
-# context: Layout switch right under Buwin launch screen; it fills the screen Android shows while Instagram starts with the accent color. Accent color is that Layout switch's own label, Custom the accent list's choice for a typed color (#528)
+# context: Layout switch right under Ruslin launch screen; it fills the screen Android shows while Instagram starts with the accent color. Accent color is that Layout switch's own label, Custom the accent list's choice for a typed color (#528)
 Launch screen in the accent color	Tela de abertura na cor de destaque
 Fills that screen with the accent color, or Instagram's blue while Accent color is off. A custom color shows as the closest one in the list. It shows from the next start.	Preenche essa tela com a cor de destaque, ou com o azul do Instagram enquanto Cor de destaque está desativada. Uma cor personalizada aparece como a mais parecida da lista. Ela aparece a partir da próxima abertura.
 Haptic strength	Intensidade da vibração
@@ -2523,7 +2523,7 @@ Matches: %1$d of the %2$d account that loaded. Instagram didn't send the rest.	R
 Matches: %1$d of the %2$d accounts that loaded. Instagram didn't send the rest.	Resultados: %1$d de %2$d contas carregadas. O Instagram não enviou o resto.
 Matches: %1$d of %2$d blocked account	Resultados: %1$d de %2$d conta bloqueada
 Matches: %1$d of %2$d blocked accounts	Resultados: %1$d de %2$d contas bloqueadas
-# context: Profiles settings: switch that makes a long press on the picture at the top of a profile open Buwin's full size viewer with a Save button, in place of Instagram's own enlarged picture (#737)
+# context: Profiles settings: switch that makes a long press on the picture at the top of a profile open Ruslin's full size viewer with a Save button, in place of Instagram's own enlarged picture (#737)
 Long press a profile picture to view it	Mantenha uma foto do perfil pressionada para vê-la
 # context: that switch summary (#737)
 Long press the picture at the top of a profile to open the whole square picture at full size, with Save under it, instead of Instagram's own preview. A tap works as before.	Mantenha pressionada a foto no topo de um perfil para abrir a foto quadrada inteira em tamanho real, com Salvar embaixo, no lugar da prévia do próprio Instagram. Um toque funciona como antes.

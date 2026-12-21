@@ -54,7 +54,7 @@ private const val PATCH_NAME = "Hide video overlays"
 
 @Suppress("unused")
 val hideVideoOverlaysPatch = bytecodePatch(
-    name = "Buwin Liquid Glass",
+    name = "Ruslin Liquid Glass",
     description = "Thanh kính mặc định bật trên Android 13+, thanh trạng thái trong suốt và chống lưu ảnh OLED.",
     default = true,
 ) {
