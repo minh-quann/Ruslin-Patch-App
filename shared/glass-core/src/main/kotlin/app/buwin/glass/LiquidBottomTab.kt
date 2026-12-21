@@ -1,5 +1,5 @@
 /* Kyant0 component customized in Buwin; source hash in third-party/kyant0-backdrop/buwin.sha256.json. */
-package app.hushgram.extension.instagram.glass.buwin.components
+package app.buwin.glass
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column

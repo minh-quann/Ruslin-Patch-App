@@ -55,8 +55,8 @@ import androidx.lifecycle.*
 import androidx.savedstate.*
 import kotlinx.coroutines.launch
 import app.hushmessenger.extension.glass.resources.GlassResourceTable
-import app.hushmessenger.extension.glass.buwin.components.LiquidBottomTab
-import app.hushmessenger.extension.glass.buwin.components.LiquidBottomTabs
+import app.buwin.glass.LiquidBottomTab
+import app.buwin.glass.LiquidBottomTabs
 import app.hushmessenger.extension.navigation.NativeGlassViewport
 import app.hushmessenger.extension.navigation.NativeTabArtwork
 import app.hushmessenger.extension.navigation.NativeGlassBar

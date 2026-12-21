@@ -1,5 +1,5 @@
 /* Kyant0 component customized in Buwin; source hash in third-party/kyant0-backdrop/buwin.sha256.json. */
-package app.hushgram.extension.instagram.glass.buwin.components
+package app.buwin.glass
 
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.EaseOut
@@ -24,6 +24,7 @@ import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -38,7 +39,6 @@ import androidx.compose.ui.graphics.CompositingStrategy
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.pointer.changedToUpIgnoreConsumed
 import androidx.compose.ui.input.pointer.pointerInput
-import app.buwin.glass.GlassTabGesture
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.semantics.clearAndSetSemantics
@@ -53,8 +53,6 @@ import com.kyant.backdrop.Backdrop
 import com.kyant.backdrop.backdrops.layerBackdrop
 import com.kyant.backdrop.backdrops.rememberCombinedBackdrop
 import com.kyant.backdrop.backdrops.rememberLayerBackdrop
-import app.buwin.glass.DampedDragAnimation
-import app.buwin.glass.InteractiveHighlight
 import com.kyant.backdrop.drawBackdrop
 import com.kyant.backdrop.effects.blur
 import com.kyant.backdrop.effects.lens
@@ -103,7 +101,7 @@ fun LiquidBottomTabs(
         if (isLightTheme) Color(0xFFE65100)
         else Color(0xFFE65100)
     val accentColor = parsedActiveColor ?: defaultAccentColor
-    // Keep Facebook's content readable through the capsule rather than painting
+    // Keep the host content readable through the capsule rather than painting
     // a milky plate over the native backdrop (including the active-content pass).
     val containerColor =
         if (isLightTheme) Color(0xFFFAFAFA).copy(0.18f)
@@ -118,25 +116,29 @@ fun LiquidBottomTabs(
         contentAlignment = Alignment.CenterStart
     ) {
         val density = LocalDensity.current
-        val tabWidth = with(density) {
-            ((constraints.maxWidth.toFloat() - 8f.dp.toPx()) / tabsCount).coerceAtLeast(1f)
-        }
-        // Horizontal padding in px for pill area (matches padding(horizontal = 4.dp))
-        val horizontalPaddingPx = with(density) { 4f.dp.toPx() }
+        // Keep the same lens-to-bar proportions throughout the collapse animation.
+        // Compose rounds padding per edge. Use those exact pixels for touch and artwork.
+        val barScale = barHeightDp / 56f
+        val inset = (4f * barScale).dp
+        val innerHeight = (barHeightDp * 6f / 7f).dp
+        val horizontalPaddingPx by rememberUpdatedState(with(density) { inset.roundToPx().toFloat() })
+        val panelWidth by rememberUpdatedState(constraints.maxWidth.coerceAtLeast(1))
+        val tabWidth by rememberUpdatedState(((panelWidth - 2f * horizontalPaddingPx) / tabsCount).coerceAtLeast(1f))
+        val expansion = (16f * barScale).dp
 
         val offsetAnimation = remember { Animatable(0f) }
         val panelOffset by remember(density) {
             derivedStateOf {
-                val fraction = (offsetAnimation.value / constraints.maxWidth.coerceAtLeast(1)).fastCoerceIn(-1f, 1f)
+                val fraction = (offsetAnimation.value / panelWidth).fastCoerceIn(-1f, 1f)
                 with(density) {
-                    4f.dp.toPx() * fraction.sign * EaseOut.transform(abs(fraction))
+                    horizontalPaddingPx * fraction.sign * EaseOut.transform(abs(fraction))
                 }
             }
         }
 
         val isLtr = LocalLayoutDirection.current == LayoutDirection.Ltr
         val animationScope = rememberCoroutineScope()
-        val dampedDragAnimation = remember(animationScope) {
+        val dampedDragAnimation = remember(animationScope, tabsCount, isLtr) {
             DampedDragAnimation(
                 animationScope = animationScope,
                 initialValue = selectedTabIndex().toFloat(),
@@ -179,14 +181,14 @@ fun LiquidBottomTabs(
             }
         }
 
-        val interactiveHighlight = remember(animationScope) {
+        val interactiveHighlight = remember(animationScope, tabsCount, isLtr) {
             InteractiveHighlight(
                 animationScope = animationScope,
                 position = { size, offset ->
                     Offset(
                         if (offset != Offset.Zero) offset.x + panelOffset
-                        else if (isLtr) (dampedDragAnimation.value + 0.5f) * tabWidth + panelOffset
-                        else size.width - (dampedDragAnimation.value + 0.5f) * tabWidth + panelOffset,
+                        else if (isLtr) horizontalPaddingPx + (dampedDragAnimation.value + 0.5f) * tabWidth + panelOffset
+                        else size.width - horizontalPaddingPx - (dampedDragAnimation.value + 0.5f) * tabWidth + panelOffset,
                         size.height / 2f
                     )
                 }
@@ -206,19 +208,19 @@ fun LiquidBottomTabs(
                         effects = {
                             vibrancy()
                             blur(blurRadiusDp.dp.toPx())
-                            lens(14f.dp.toPx(), 14f.dp.toPx())
+                            lens(14f.dp.toPx() * barScale, 14f.dp.toPx() * barScale)
                         },
                         highlight = { Highlight.Default },
                         shadow = {
                             Shadow(
-                                radius = 16f.dp,
-                                offset = DpOffset(0f.dp, 8f.dp),
+                                radius = expansion,
+                                offset = DpOffset(0f.dp, inset * 2f),
                                 color = if (isLightTheme) Color.Black.copy(alpha = 0.08f) else Color.Black.copy(alpha = 0.32f)
                             )
                         },
                         layerBlock = {
                             val progress = dampedDragAnimation.pressProgress
-                            val scale = lerp(1f, 1f + 16f.dp.toPx() / size.width, progress)
+                            val scale = lerp(1f, 1f + expansion.toPx() / size.width, progress)
                             scaleX = scale
                             scaleY = scale
                         },
@@ -227,7 +229,7 @@ fun LiquidBottomTabs(
                     .then(interactiveHighlight.modifier)
                     .height(barHeightDp.dp)
                     .fillMaxWidth()
-                    .padding(4f.dp)
+                    .padding(inset)
             )
         } else {
             // Solid color bar (no screen capture needed from RN, 100% GPU inside Compose)
@@ -238,7 +240,7 @@ fun LiquidBottomTabs(
                     .graphicsLayer {
                         translationX = panelOffset
                         val progress = dampedDragAnimation.pressProgress
-                        val scale = lerp(1f, 1f + 16f.dp.toPx() / size.width, progress)
+                        val scale = lerp(1f, 1f + expansion.toPx() / size.width, progress)
                         scaleX = scale
                         scaleY = scale
                         shadowElevation = 16f
@@ -251,7 +253,7 @@ fun LiquidBottomTabs(
                     .then(interactiveHighlight.modifier)
                     .height(barHeightDp.dp)
                     .fillMaxWidth()
-                    .padding(4f.dp)
+                    .padding(inset)
             )
         }
 
@@ -262,13 +264,13 @@ fun LiquidBottomTabs(
                     translationX = panelOffset
                     compositingStrategy = CompositingStrategy.Offscreen
                     val progress = dampedDragAnimation.pressProgress
-                    val scale = lerp(1f, 1f + 16f.dp.toPx() / size.width, progress)
+                    val scale = lerp(1f, 1f + expansion.toPx() / size.width, progress)
                     scaleX = scale
                     scaleY = scale
                 }
                 .height(barHeightDp.dp)
                 .fillMaxWidth()
-                .padding(4f.dp)
+                .padding(inset)
                 .drawWithContent {
                     drawContent()
 
@@ -345,8 +347,8 @@ fun LiquidBottomTabs(
                                 blur(blurRadiusDp.dp.toPx())
                             }
                             lens(
-                                20f.dp.toPx() * progress,
-                                20f.dp.toPx() * progress
+                                20f.dp.toPx() * barScale * progress,
+                                20f.dp.toPx() * barScale * progress
                             )
                         },
                         highlight = {
@@ -364,9 +366,9 @@ fun LiquidBottomTabs(
                         }
                     )
                     .then(interactiveHighlight.modifier)
-                    .height((barHeightDp - 8f).dp)
+                    .height(innerHeight)
                     .fillMaxWidth()
-                    .padding(horizontal = 4f.dp)
+                    .padding(horizontal = inset)
                     .graphicsLayer(colorFilter = if (tintActiveContent) ColorFilter.tint(accentColor) else null),
                 verticalAlignment = Alignment.CenterVertically,
                 content = activeContent ?: content
@@ -376,7 +378,7 @@ fun LiquidBottomTabs(
         // 4. THE LIQUID GLASS PILL
         Box(
             Modifier
-                .padding(horizontal = 4f.dp)
+                .padding(horizontal = inset)
                 .graphicsLayer {
                     translationX =
                         if (isLtr) dampedDragAnimation.value * tabWidth + panelOffset
@@ -389,8 +391,8 @@ fun LiquidBottomTabs(
                         val progress = dampedDragAnimation.pressProgress
                         val baseLens = if (isGlassActive) 0f else 5f.dp.toPx()
                         lens(
-                            baseLens + 8.5f.dp.toPx() * progress,
-                            baseLens + 12f.dp.toPx() * progress,
+                            (baseLens + 8.5f.dp.toPx() * progress) * barScale,
+                            (baseLens + 12f.dp.toPx() * progress) * barScale,
                             chromaticAberration = true
                         )
                     },
@@ -403,7 +405,7 @@ fun LiquidBottomTabs(
                         if (isGlassActive) {
                             val progress = dampedDragAnimation.pressProgress
                             Shadow(
-                                radius = 16f.dp,
+                                radius = expansion,
                                 color = if (isLightTheme) Color.Black.copy(alpha = 0.1f) else Color.Black.copy(alpha = 0.2f),
                                 alpha = progress
                             )
@@ -415,7 +417,7 @@ fun LiquidBottomTabs(
                         if (isGlassActive) {
                             val progress = dampedDragAnimation.pressProgress
                             InnerShadow(
-                                radius = 4f.dp + 4f.dp * progress,
+                                radius = inset * (1f + progress),
                                 alpha = progress
                             )
                         } else {
@@ -452,7 +454,7 @@ fun LiquidBottomTabs(
                         }
                     }
                 )
-                .height((barHeightDp - 8f).dp)
+                .height(innerHeight)
                 .fillMaxWidth(1f / tabsCount)
         )
 
@@ -461,7 +463,7 @@ fun LiquidBottomTabs(
         Box(
             Modifier
                 .matchParentSize()
-                .pointerInput(tabWidth, isLtr, tabsCount) {
+                .pointerInput(isLtr, tabsCount) {
                     awaitEachGesture {
                         // Wait for initial touch
                         val down = awaitFirstDown(requireUnconsumed = false)

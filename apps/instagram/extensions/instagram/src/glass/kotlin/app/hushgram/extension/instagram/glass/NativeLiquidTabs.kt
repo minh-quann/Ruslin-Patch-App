@@ -56,8 +56,8 @@ import androidx.lifecycle.*
 import androidx.savedstate.*
 import kotlinx.coroutines.launch
 import app.hushgram.extension.instagram.glass.resources.GlassResourceTable
-import app.hushgram.extension.instagram.glass.buwin.components.LiquidBottomTab
-import app.hushgram.extension.instagram.glass.buwin.components.LiquidBottomTabs
+import app.buwin.glass.LiquidBottomTab
+import app.buwin.glass.LiquidBottomTabs
 import app.hushgram.extension.instagram.navigation.NativeTabArtwork
 import app.hushgram.extension.instagram.glass.InstagramGlass as NativeGlassBar
 import app.hushgram.extension.instagram.navigation.NativeGlassGeometry

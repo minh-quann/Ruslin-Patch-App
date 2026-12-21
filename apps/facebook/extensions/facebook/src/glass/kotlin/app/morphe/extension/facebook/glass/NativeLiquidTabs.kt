@@ -55,8 +55,8 @@ import androidx.lifecycle.*
 import androidx.savedstate.*
 import kotlinx.coroutines.launch
 import app.morphe.extension.facebook.glass.resources.GlassResourceTable
-import app.morphe.extension.facebook.glass.buwin.components.LiquidBottomTab
-import app.morphe.extension.facebook.glass.buwin.components.LiquidBottomTabs
+import app.buwin.glass.LiquidBottomTab
+import app.buwin.glass.LiquidBottomTabs
 import app.morphe.extension.facebook.navigation.NativeGlassViewport
 import app.morphe.extension.facebook.navigation.NativeTabArtwork
 import app.morphe.extension.facebook.navigation.NativeGlassBar

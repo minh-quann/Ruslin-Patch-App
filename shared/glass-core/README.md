@@ -38,3 +38,15 @@ and RGB dispersion on Android 13+. `LiquidGlassControls` exposes the matching
 sliders and their defaults. The renderer does not acquire its own backdrop.
 Buwin Keyboard's settings preview applies the shader to the preview's own image
 layer. Its input window uses WeType's compositor blur for content behind the IME.
+
+## Bottom tabs
+
+Facebook, Instagram and Messenger import `LiquidBottomTabs` and `LiquidBottomTab`
+from this module. Each host supplies the current animated bar height in dp.
+The lens, shadows, padding and touch positions use that same height and the
+current measured width. Keep the gesture alive across size changes so a press
+during collapse follows the selected tab without jumping.
+
+To check a change, hold the first and last tabs at full height and after
+scrolling down. Drag across the compact bar and release on a different tab.
+Check that the highlight stays centered and the selected tab follows the release.
