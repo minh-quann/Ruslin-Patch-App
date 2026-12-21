@@ -34,3 +34,4 @@
 -keep class app.buwin.bundle.tiktok.patches.tiktok.misc.settings.SettingsPatchKt { public static *** getSettingsPatch(); }
 -keep class app.buwin.bundle.tiktok.patches.tiktok.profile.ShowFollowStatusPatchKt { public static *** getShowFollowStatusPatch(); }
 -keep class app.buwin.bundle.tiktok.patches.tiktok.promobanners.HideFloatingPromotionsPatchKt { public static *** getHideFloatingPromotionsPatch(); }
+-keep class app.buwin.bundle.facebook.patches.facebook.menu.HideDatingPatchKt { public static *** getHideDatingPatch(); }

@@ -394,6 +394,10 @@ public final class SettingsStatus {
         return false;
     }
 
+    public static boolean hideDating() {
+        return false;
+    }
+
     public static boolean hiddenTabs() {
         return false;
     }

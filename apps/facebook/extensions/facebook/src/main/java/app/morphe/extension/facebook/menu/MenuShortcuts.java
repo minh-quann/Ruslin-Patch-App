@@ -145,4 +145,25 @@ public final class MenuShortcuts {
     static boolean isMetaAiName(@Nullable String name) {
         return name != null && META_AI.equalsIgnoreCase(name.trim());
     }
+
+    /** Filter only Facebook Dating, without applying the optional Menu customizations. */
+    @Nullable
+    public static List<?> withoutDating(@Nullable List<?> bookmarks) {
+        if (bookmarks == null) return null;
+        try {
+            List<Object> kept = null;
+            for (int i = 0; i < bookmarks.size(); i++) {
+                Object bookmark = bookmarks.get(i);
+                String key = PostDetails.isLiveTree(bookmark) ? keyOf(bookmark) : null;
+                if ("gemstone".equals(key) || "dating".equals(key)) {
+                    if (kept == null) kept = new ArrayList<>(bookmarks.subList(0, i));
+                } else if (kept != null) {
+                    kept.add(bookmark);
+                }
+            }
+            return kept == null ? bookmarks : kept;
+        } catch (RuntimeException ignored) {
+            return bookmarks;
+        }
+    }
 }

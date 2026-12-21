@@ -12,6 +12,7 @@ import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
 
 import app.morphe.extension.facebook.settings.FamilyNames;
+import app.morphe.extension.facebook.settings.SettingsStatus;
 import app.morphe.extension.shared.Logger;
 import app.morphe.extension.shared.diagnostics.DiagnosticCategory;
 import app.morphe.extension.shared.diagnostics.HookStatus;
@@ -57,6 +58,8 @@ public final class TabBarFilter {
      */
     public static boolean hidesTab(boolean hidden, @Nullable Object tab, @Nullable List<?> configured,
                                    @Nullable Set<?> hiddenIds) {
+        if (tab != null && FacebookTabs.DATING_CLASS.equals(tab.getClass().getName())
+                && SettingsStatus.hideDating()) return true;
         boolean marketplaceOnly = MarketplaceOnly.hidesTab(hidden, tab, configured, hiddenIds);
         boolean reelsTab = ReelsTab.hidesTab(hidden, tab);
         boolean hiddenTabs = HiddenTabs.hidesTab(hidden, tab);
