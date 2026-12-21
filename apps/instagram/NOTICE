@@ -382,7 +382,7 @@ Original outlined icons, embedded as PNG images.
    See the License for the specific language governing permissions and
    limitations under the License.
 
-Buwin Instagram Liquid Glass adaptation (2026):
-Native Compose renderer adapted from the Buwin Facebook extension. Kyant0/Buwin
+Ruslin Instagram Liquid Glass adaptation (2026):
+Native Compose renderer adapted from the Ruslin Facebook extension. Kyant0/Ruslin
 component attribution and Apache-2.0 license are carried in third-party/kyant0-backdrop.
-Shared Buwin glass effects and native Instagram tab actions are retained.
+Shared Ruslin glass effects and native Instagram tab actions are retained.
