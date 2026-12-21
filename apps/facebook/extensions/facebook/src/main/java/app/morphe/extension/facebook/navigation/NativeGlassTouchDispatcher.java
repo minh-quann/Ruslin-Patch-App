@@ -3,6 +3,7 @@ package app.morphe.extension.facebook.navigation;
 
 import android.app.Activity;
 import android.content.Context;
+import android.content.Intent;
 import android.content.ContextWrapper;
 import android.view.MotionEvent;
 import android.view.View;
@@ -30,6 +31,26 @@ public final class NativeGlassTouchDispatcher {
         if (found != null) return found;
         WeakReference<Window> reference = ROOTS.get(view.getRootView());
         return reference == null ? null : reference.get();
+    }
+
+    /** The mirror owns the pointer stream, so Facebook never receives a native hold. */
+    public static boolean customizeTab(View tab) {
+        if (!tab.isAttachedToWindow() || !tab.isShown() || !tab.hasWindowFocus()) return false;
+        if (tab.isLongClickable() && tab.performLongClick()) return true;
+        // Some tabs lack a context menu. Use the same internal screen as Settings.
+        Window host = window(tab);
+        Activity owner = host == null ? null : activity(host.getContext());
+        if (owner == null || owner.isFinishing() || owner.isDestroyed()) return false;
+        Intent intent = new Intent().setClassName(owner,
+                "com.facebook.navigation.tabbar.ui.tabcustomization.TabCustomizationSettingsActivity")
+                .putExtra("tab_hiding_settings_source", "SETTINGS")
+                .putExtra("extra_launch_uri", "fbinternal://tab_hiding_settings/");
+        try {
+            owner.startActivity(intent);
+            return true;
+        } catch (android.content.ActivityNotFoundException | SecurityException unavailable) {
+            return false;
+        }
     }
 
     public static void attach(View view, Receiver receiver) {
