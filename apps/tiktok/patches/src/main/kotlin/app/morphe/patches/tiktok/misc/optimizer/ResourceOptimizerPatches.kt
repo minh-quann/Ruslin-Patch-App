@@ -101,23 +101,12 @@ val coreAssetDebloatPatch = rawResourcePatch(
 @Suppress("unused")
 val languagePackPurgerPatch = rawResourcePatch(
     name = "Remove unused language packs",
-    description = "Removes the app languages you don't list in this patch's options, saving " +
-        "up to about 26 MB of storage. English is always kept. With no list it keeps them all. " +
-        "Only patching again brings removed ones back.",
-    default = false,
+    description = "Giữ tiếng Việt và tiếng Anh dự phòng. Loại các gói ngôn ngữ khác của TikTok.",
+    default = true,
 ) {
     category("Performance")
     compatibleWith(*AppCompatibilities.tiktok())
-    dependsOn(buildChoicePatch(BuildChoice.LANGUAGES))
-    val targetLocales by stringOption(
-        key = "locales",
-        title = "Languages to keep",
-        description = "The languages to keep, as short codes separated by commas, like en, es, " +
-            "pt, fr or de. Type all to keep every language. English is always kept.",
-        // Keep native translations unless the user chooses which languages to remove (#67).
-        default = "all",
-        required = false,
-    )
+    val targetLocales = "vi,en"
 
     execute {
         decode("assets/strings#lang_*")
@@ -126,7 +115,7 @@ val languagePackPurgerPatch = rawResourcePatch(
             // Build details keep "unverified": nothing here was checked against a reviewed APK.
             println("[Language Pack Purger] Kept every language pack. This APK's set isn't a reviewed one, so none could be removed.")
         } else {
-            BuildDetails.languages(get(BUILD_DETAILS_ASSET), result)
+
             if (result.missingLocales.isNotEmpty()) {
                 println(
                     "[Language Pack Purger] This TikTok has no pack for " +
@@ -433,16 +422,18 @@ internal val voiceToolsProfiles = listOf(
 )
 
 internal val languageInventories = listOf(
-    // The universal APK: 207 files in 64 directories.
+    // TikTok 48.3.3 universal, 207 files in 64 directories.
     LanguageInventoryContract(
         directories = setOf(
-            "af", "ar", "az", "bg", "bn", "ca", "ceb", "cs", "da", "de", "el", "en", "es", "et", "fa", "fi",
-            "fil", "fr", "ga", "gu", "he", "hi", "hr", "hu", "id", "in", "is", "it", "iw", "ja", "jv", "kk",
-            "km", "kn", "ko", "lt", "lv", "ml", "mr", "ms", "my", "nb", "nl", "or", "pa", "pl", "pt", "ro",
-            "ru", "sk", "sl", "sq", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "uz", "vi", "zh", "zu",
+            "af", "ar", "az", "bg", "bn", "ca", "ceb", "cs", "da", "de", "el", "en",
+            "es", "et", "fa", "fi", "fil", "fr", "ga", "gu", "he", "hi", "hr", "hu",
+            "id", "in", "is", "it", "iw", "ja", "jv", "kk", "km", "kn", "ko", "lt",
+            "lv", "ml", "mr", "ms", "my", "nb", "nl", "or", "pa", "pl", "pt", "ro",
+            "ru", "sk", "sl", "sq", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur",
+            "uz", "vi", "zh", "zu",
         ),
         pathManifestSha256 = "38f412319f00a31a025e03095ea9bf4266b412c2322d2a6b0b4a031a073b0c08",
-        contentManifestSha256 = setOf("89f50764cefcb40ae44610f80259dd050d6dc6c3c0166fec96b73caf7c119e9b"),
+        contentManifestSha256 = setOf("a0694160deff9f537a4d8bb5cd2e47f3fb79bd372b2c68455071d7da3bc386b5"),
     ),
     // The split bundle: 25 language splits and 102 files.
     LanguageInventoryContract(
