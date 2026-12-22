@@ -109,6 +109,7 @@ def main():
         'app/morphe/extension/facebook/navigation/StartTabRouteForTests.java',
         'app/morphe/extension/facebook/navigation/NativeGlassViewportTest.java',
         'app/morphe/extension/facebook/navigation/NativeGlassBarTest.java',
+        'app/morphe/extension/facebook/navigation/NativeTabArtworkTest.java',
         'app/morphe/extension/facebook/navigation/NativeGlassBackdropTest.java',
         'app/morphe/extension/facebook/settings/LiquidGlassPreferencesTest.java',
         'app/morphe/extension/facebook/navigation/NativeGlassHostTest.java',
@@ -145,7 +146,7 @@ def main():
          '-Drobolectric.offline=true', '-Drobolectric.dependency.dir=' + str(sdk_jars),
          '-cp', cp, 'org.junit.runner.JUnitCore',
          *['app.morphe.extension.facebook.navigation.' + name for name in (
-             'NativeGlassBarTest', 'NativeGlassViewportTest', 'NativeGlassHostTest', 'NativeGlassBackdropTest', 'NativeGlassTouchDispatcherTest', 'BottomTabBarTest', 'TabBarScrollAwayTest', 'TranslucentBarsTest')],
+             'NativeGlassBarTest', 'NativeTabArtworkTest', 'NativeGlassViewportTest', 'NativeGlassHostTest', 'NativeGlassBackdropTest', 'NativeGlassTouchDispatcherTest', 'BottomTabBarTest', 'TabBarScrollAwayTest', 'TranslucentBarsTest')],
          'app.morphe.extension.facebook.settings.LiquidGlassPreferencesTest'])
 
 
