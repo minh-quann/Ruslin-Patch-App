@@ -193,7 +193,25 @@ public final class BurnInGuard {
 
     /** Called for native foreground targets already selected by the overlay traversal. */
     static void control(View view) {
-        if (shiftingControls && view != null && view.getId() != android.R.id.content) CONTROLS.add(view);
+        if (view == null || view.getId() == android.R.id.content) return;
+        // TikTok 48.3.3: n15 is shared by multiple bottom banners. Only the
+        // search row (gk3 > jx2 > x52) needs an opaque backing up to its top edge.
+        if (view.getId() == 0x7f0a3c9f) {
+            View row = view.findViewById(0x7f0a1a12);
+            View search = row == null ? null : row.findViewById(0x7f0a2bfd);
+            if (search != null && search.isShown() && search.findViewById(0x7f0a72a8) != null) {
+                android.graphics.drawable.Drawable background = row.getBackground();
+                if (!(background instanceof android.graphics.drawable.ColorDrawable)
+                        || ((android.graphics.drawable.ColorDrawable) background).getColor() != 0xff242424) {
+                    row.setBackgroundColor(0xff242424);
+                }
+                // Keep the full-width background anchored while the label shifts.
+                View label = search.findViewById(0x7f0a72aa);
+                if (shiftingControls && label != null) CONTROLS.add(label);
+                return;
+            }
+        }
+        if (shiftingControls) CONTROLS.add(view);
     }
 
     /** Finish after the traversal: restore stale targets first, then shift each group once. */
