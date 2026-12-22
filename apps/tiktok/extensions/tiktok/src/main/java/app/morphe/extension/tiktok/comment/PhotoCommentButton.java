@@ -1,55 +1,48 @@
 package app.morphe.extension.tiktok.comment;
 
 import android.view.View;
-import android.widget.ImageView;
-import android.widget.LinearLayout;
-import android.widget.TextView;
-import android.widget.Toast;
-import java.lang.reflect.Method;
+import android.view.ViewTreeObserver;
 
-/** Adds a shortcut to TikTok's own picker in the collapsed 48.3.3 comment panel. */
-public final class PhotoCommentButton {
-    private static final int ACTIONS = 0x7f0a37d4;
-    private static final int STICKERS = 0x7f0a3f98;
-    private static final int MENTION = 0x7f0a3e8e;
-    private static final int PROMPT = 0x7f0a1888;
+/** Keep TikTok's own photo action and click listener in both 48.3.3 comment toolbars. */
+public final class PhotoCommentButton implements View.OnAttachStateChangeListener,
+        ViewTreeObserver.OnGlobalLayoutListener {
+    private static final int PHOTO = 0x7f0a4062;
+    private static final int PHOTO_SLOT = 0x7f0a39f3;
+    private final View icon;
+    private final View slot;
 
-    public static void attach(Object panel, View root) {
+    private PhotoCommentButton(View icon, View slot) {
+        this.icon = icon;
+        this.slot = slot;
+    }
+
+    public static void attach(View root) {
         if (root == null) return;
-        root.post(() -> {
-            View row = root.findViewById(ACTIONS);
-            View prompt = root.findViewById(PROMPT);
-            if (!(row instanceof LinearLayout) || !(prompt instanceof TextView)) return;
-            LinearLayout actions = (LinearLayout) row;
-            if (actions.findViewById(STICKERS) == null || actions.findViewById(MENTION) == null) return;
-            // Leave existing native photo buttons and alternative toolbars alone.
-            for (int i = 0; i < actions.getChildCount(); i++) {
-                View child = actions.getChildAt(i);
-                if (child.getVisibility() == View.VISIBLE && child.getId() != STICKERS
-                        && child.getId() != MENTION) return;
-            }
-            final Method open;
-            try {
-                open = panel.getClass().getMethod("XY1");
-            } catch (ReflectiveOperationException | SecurityException unavailable) {
-                return;
-            }
-            ImageView button = new ImageView(root.getContext());
-            button.setImageResource(android.R.drawable.ic_menu_gallery);
-            button.setColorFilter(((TextView) prompt).getCurrentTextColor());
-            button.setContentDescription("Bình luận bằng ảnh");
-            int size = Math.round(36 * root.getResources().getDisplayMetrics().density);
-            int pad = size / 6;
-            button.setPadding(pad, pad, pad, pad);
-            button.setOnClickListener(v -> {
-                if (!prompt.isEnabled() || !prompt.isShown()) return;
-                try {
-                    open.invoke(panel);
-                } catch (ReflectiveOperationException | RuntimeException unavailable) {
-                    Toast.makeText(v.getContext(), "TikTok chưa mở được trình chọn ảnh", Toast.LENGTH_SHORT).show();
-                }
-            });
-            actions.addView(button, 0, new LinearLayout.LayoutParams(size, size));
-        });
+        // The composer has a second, inactive copy of the icon outside the real slot.
+        View slot = root.findViewById(PHOTO_SLOT);
+        if (slot == null) return;
+        View icon = slot.findViewById(PHOTO);
+        if (icon == null || icon.getParent() != slot) return;
+        PhotoCommentButton binding = new PhotoCommentButton(icon, slot);
+        slot.addOnAttachStateChangeListener(binding);
+        if (slot.isAttachedToWindow()) binding.onViewAttachedToWindow(slot);
+    }
+
+    @Override public void onViewAttachedToWindow(View view) {
+        slot.getViewTreeObserver().addOnGlobalLayoutListener(this);
+        slot.post(this::onGlobalLayout);
+    }
+
+    @Override public void onViewDetachedFromWindow(View view) {
+        ViewTreeObserver observer = slot.getViewTreeObserver();
+        if (observer.isAlive()) observer.removeOnGlobalLayoutListener(this);
+    }
+
+    @Override public void onGlobalLayout() {
+        if (!slot.isAttachedToWindow() || !icon.isEnabled()
+                || (!icon.hasOnClickListeners() && !slot.hasOnClickListeners())) return;
+        // TikTok resets both flags after binding a post and after switching input modes.
+        if (slot.getVisibility() != View.VISIBLE) slot.setVisibility(View.VISIBLE);
+        if (icon.getVisibility() != View.VISIBLE) icon.setVisibility(View.VISIBLE);
     }
 }

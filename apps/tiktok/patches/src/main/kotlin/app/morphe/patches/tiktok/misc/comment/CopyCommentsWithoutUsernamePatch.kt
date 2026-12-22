@@ -83,17 +83,13 @@ val copyCommentsWithoutUsernamePatch = bytecodePatch(
     compatibleWith(*AppCompatibilities.tiktok())
 
     execute {
-        val panel = "Lcom/ss/android/ugc/aweme/comment/keyboard/keyboardv2/refactor/CommentPanelFakeInput;"
-        if (classDefBy(panel).methods.any { it.name == "XY1" && it.parameterTypes.isEmpty() &&
-                it.returnType == "V" && AccessFlags.PUBLIC.isSet(it.accessFlags) &&
-                it.implementation?.instructions?.any { insn ->
-                    insn.getReference<com.android.tools.smali.dexlib2.iface.reference.StringReference>()
-                        ?.string == "click_comment_photo"
-                } == true }) {
+        val keyboard = "Lcom/ss/android/ugc/aweme/comment/keyboard/keyboardv2/refactor/"
+        for (owner in listOf("CommentPanelFakeInput", "KeyboardIconGroupAssem")) {
+            val panel = "$keyboard$owner;"
             mutableClassDefBy(panel).methods.single {
                 it.name == "onViewCreated" && it.parameterTypes == listOf("Landroid/view/View;")
-            }.addInstruction(0, "invoke-static/range {p0 .. p1}, " +
-                "Lapp/morphe/extension/tiktok/comment/PhotoCommentButton;->attach(Ljava/lang/Object;Landroid/view/View;)V")
+            }.addInstruction(0, "invoke-static/range {p1 .. p1}, " +
+                "Lapp/morphe/extension/tiktok/comment/PhotoCommentButton;->attach(Landroid/view/View;)V")
         }
 
         SettingsStatusLoadFingerprint.method.addInstruction(
