@@ -175,6 +175,7 @@ def main():
     public static *** topViewPreloadInstalled(...);
     public static *** dropTopViewPreload(...);
 }
+-keep class app.morphe.extension.tiktok.comment.PhotoCommentButton { *; }
 -keep class app.morphe.extension.tiktok.comment.CommentCopySanitizer { *; }
 -keep class app.morphe.extension.tiktok.featurecontrols.** { *; }
 -keep class app.morphe.extension.tiktok.font.** { *; }
