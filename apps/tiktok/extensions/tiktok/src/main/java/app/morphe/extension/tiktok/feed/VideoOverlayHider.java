@@ -623,6 +623,24 @@ public final class VideoOverlayHider {
     }
 
     /** One pass over {@code activity}, the same one the layout listener runs. */
+    private static final String[] SERIES_CONTROLS = {
+            "widget_container", "48.3.3:hug", "48.3.3:knd", "48.3.3:e9i", "48.3.3:xca"
+    };
+
+    // Each buffered episode has its own widget layer. Never fade the player or the comment sheet.
+    private static void fadeSeries(View view, int level, int[] ids) {
+        if (view == null) return;
+        for (int id : ids) {
+            if (id != 0 && view.getId() == id) {
+                setFaded(view, level);
+                return;
+            }
+        }
+        if (view instanceof ViewGroup group) {
+            for (int i = 0; i < group.getChildCount(); i++) fadeSeries(group.getChildAt(i), level, ids);
+        }
+    }
+
     static void applyTo(Activity activity) {
         try {
             if (activity.isFinishing()) {
@@ -689,6 +707,16 @@ public final class VideoOverlayHider {
             boolean invisibleOffered = InvisibleControls.offered(activity, overlaysOn, detailPager, clearLive);
             ghostNow = InvisibleControls.ghosting(invisibleOffered);
             fadeLevel = BurnInGuard.pass(activity, ghostNow ? 0 : chosenFade, overlaysOn);
+            if (FeedVisibility.isSeriesPlayer(activity)) {
+                int[] ids = new int[SERIES_CONTROLS.length];
+                for (int i = 0; i < ids.length; i++) {
+                    ids[i] = RESOURCE_IDS.resolve(activity.getResources(), activity.getPackageName(),
+                            SERIES_CONTROLS[i], false);
+                }
+                fadeSeries(activity.findViewById(android.R.id.content), fadeLevel, ids);
+                BurnInGuard.finishControls();
+                return;
+            }
             anchorLevel = ghostNow && Settings.INVISIBLE_CONTROLS_KEEP_CAPTION.get()
                     ? (chosenFade > 0 ? chosenFade : 100) : fadeLevel;
             boolean carryHides = carry && !fadedClear;

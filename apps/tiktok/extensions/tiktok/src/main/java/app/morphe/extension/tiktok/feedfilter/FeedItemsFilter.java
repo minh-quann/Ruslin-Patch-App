@@ -298,7 +298,13 @@ public final class FeedItemsFilter {
             List<Object> kept = null;
             for (int i = 0; i < items.size(); i++) {
                 Object item = items.get(i);
-                if (item instanceof Aweme && ADS_FILTER.getFiltered((Aweme) item)) {
+                boolean blocked = false;
+                try {
+                    blocked = item instanceof Aweme && ADS_FILTER.getFiltered((Aweme) item);
+                } catch (RuntimeException | LinkageError ex) {
+                    HookStatus.threw("main feed", "ad metadata", ex);
+                }
+                if (blocked) {
                     if (kept == null) kept = new ArrayList<>(items.subList(0, i));
                 } else if (kept != null) {
                     kept.add(item);

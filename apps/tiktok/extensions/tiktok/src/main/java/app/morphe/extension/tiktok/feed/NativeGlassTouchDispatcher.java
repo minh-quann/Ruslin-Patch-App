@@ -58,7 +58,10 @@ public final class NativeGlassTouchDispatcher {
     /** Comment input belongs to the sheet even while the native tabs remain underneath it. */
     public static boolean covered(View view) {
         Activity activity = activity(view.getContext());
-        return activity != null && app.morphe.extension.tiktok.blockauthor.FeedVisibility.isCommentSheetVisible(activity);
+        if (!view.hasWindowFocus()) return true;
+        View focus = activity == null ? null : activity.getCurrentFocus();
+        return (focus != null && focus.isShown() && focus.onCheckIsTextEditor())
+                || (activity != null && app.morphe.extension.tiktok.blockauthor.FeedVisibility.isCommentSheetVisible(activity));
     }
     private static Window window(Context context) {
         Activity activity = activity(context);

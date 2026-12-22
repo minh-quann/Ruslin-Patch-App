@@ -219,7 +219,9 @@ internal object NativeLiquidTabs {
                 }
                 LiquidBottomTabs(
                     selectedTabIndex = { selected },
-                    onTabSelected = { index ->
+                    onTabSelected = select@{ index ->
+                        val currentBar = barRef.get() ?: return@select
+                        if (NativeGlassTouchDispatcher.covered(currentBar)) return@select
                         // Compose owns pointer gestures; invoke the original native action once.
                         // Keep compatibility with the legacy native-first mirror path.
                         val nativeIndex = tabs.indexOfFirst { it.isSelected }
@@ -378,7 +380,7 @@ internal object NativeLiquidTabs {
                     val bottom = compose.height - 12*d
                     ownsTouch = copied.x >= inset && copied.x < compose.width - inset
                         && copied.y >= bottom - CAPSULE_HEIGHT_DP*d && copied.y < bottom
-                    if (ownsTouch && fromWindow && NativeGlassTouchDispatcher.covered(bar)) ownsTouch = false
+                    if (ownsTouch && NativeGlassTouchDispatcher.covered(bar)) ownsTouch = false
                     if (ownsTouch) bar.parent?.requestDisallowInterceptTouchEvent(true)
                 }
                 if (!ownsTouch) return false

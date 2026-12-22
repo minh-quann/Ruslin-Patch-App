@@ -28,10 +28,16 @@ public class AdsFilter implements IFilter {
                 || item.isSoftAd()
                 || item.getAwemeRawAd() != null
                 || item.isWithPromotionalMusic()
-                || isPseudoAd(item)
+                || sponsored(item)
                 || isLemon8PromoCard(item)
                 || hasCreatorCommissionDisclosure(item)
                 || ContentMarkerFilters.hasPaidPartnershipMarker(item);
+    }
+
+    private static boolean sponsored(Aweme item) {
+        if (!SponsoredDisclosure.matches(item)) return false;
+        FeedFilterCounters.sawKind(AD_SIGNALS_SOURCE, "sponsored");
+        return true;
     }
 
     /** The CardInsertInfo card type of the Lemon8 install promo card TikTok slots into For You. */
@@ -73,21 +79,6 @@ public class AdsFilter implements IFilter {
         if (!LEMON8_LYNX_CARD_TYPES.contains(cardType) || item.getAwemeType() != INSERT_CARD_AWEME_TYPE) return false;
         Object impl = Reflect.property(insert, "getCardImplType", "cardImplType");
         return impl instanceof Number && ((Number) impl).intValue() == LYNX_CARD_IMPL_TYPE;
-    }
-
-    /**
-     * A creator's own post that TikTok runs as an ad. isAd and the raw ad stay empty on it, so
-     * TikTok's AwemeExtKt.isPseudoAd reads the commerce struct instead, and needs both its
-     * isPseudoAd flag and the ad data it carries: either one alone is not an ad to TikTok. This
-     * is that same test. The struct itself rides along on most of the feed.
-     */
-    static boolean isPseudoAd(Aweme item) {
-        Object commerce = Reflect.property(item, "getCommerceVideoAuthInfo", "commerceVideoAuthInfo");
-        if (commerce == null) return false;
-        boolean pseudo = Boolean.TRUE.equals(Reflect.property(commerce, "isPseudoAd", "isPseudoAd"))
-                && Reflect.property(commerce, "getPseudoAdData", "pseudoAdData") != null;
-        if (pseudo) FeedFilterCounters.sawKind(AD_SIGNALS_SOURCE, "pseudo ad");
-        return pseudo;
     }
 
     /**

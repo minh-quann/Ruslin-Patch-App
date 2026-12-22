@@ -104,10 +104,7 @@ fun LiquidBottomTabs(
     val accentColor = parsedActiveColor ?: defaultAccentColor
     // ponytail: opacity higher than Kyant original (0.4f) because canvas capture
     // may not fully capture RN Fabric content. Upgrade: use PixelCopy with SurfaceControl API.
-    val containerColor =
-        if (floating) Color.Transparent
-        else if (isLightTheme) Color(0xFFEFEFF4).copy(0.48f)
-        else Color(0xFF2C2C2E).copy(0.42f)
+    val containerColor = if (floating) Color.Transparent else Color.Black
 
     val tabsBackdrop = rememberLayerBackdrop()
     val solidBarBackdrop = rememberLayerBackdrop()
@@ -234,7 +231,7 @@ fun LiquidBottomTabs(
             )
         } else {
             // Solid color bar (no screen capture needed from RN, 100% GPU inside Compose)
-            val solidContainerColor = if (isLightTheme) Color(0xFFFFFFFF) else Color(0xFF1E1E1E)
+            val solidContainerColor = if (!floating) Color.Black else if (isLightTheme) Color(0xFFFFFFFF) else Color(0xFF1E1E1E)
             val borderColor = if (isLightTheme) Color(0x1A000000) else Color(0x30FFFFFF)
             Box(
                 Modifier
@@ -361,7 +358,7 @@ fun LiquidBottomTabs(
                             if (isGlassActive) {
                                 drawRect(containerColor)
                             } else {
-                                val solidContainerColor = if (isLightTheme) Color(0xFFFFFFFF) else Color(0xFF1E1E1E)
+                                val solidContainerColor = if (!floating) Color.Black else if (isLightTheme) Color(0xFFFFFFFF) else Color(0xFF1E1E1E)
                                 drawRect(solidContainerColor)
                             }
                         }

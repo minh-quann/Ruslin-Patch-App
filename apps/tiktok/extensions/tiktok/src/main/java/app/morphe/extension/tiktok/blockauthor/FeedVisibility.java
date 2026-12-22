@@ -44,16 +44,16 @@ import java.util.WeakHashMap;
  * {@link View#isShown} does not check: it reads visibility flags up the tree and nothing else.
  */
 public final class FeedVisibility {
-    private static final String[] HOME_TAB_RESOURCE_NAMES = {"47.7.3:opf"};
-    private static final String[] INBOX_TAB_RESOURCE_NAMES = {"47.7.3:opg"};
-    private static final String[] PROFILE_TAB_RESOURCE_NAMES = {"47.7.3:oph"};
+    private static final String[] HOME_TAB_RESOURCE_NAMES = {"48.3.3:q7a", "47.7.3:opf"};
+    private static final String[] INBOX_TAB_RESOURCE_NAMES = {"48.3.3:q7b", "47.7.3:opg"};
+    private static final String[] PROFILE_TAB_RESOURCE_NAMES = {"48.3.3:q7c", "47.7.3:oph"};
     /**
      * The bottom Friends tab, the id FriendsTabProtocol loads on every declared build (one before
      * Home's). A build with no such view answers null and the tab is simply not covered.
      */
-    private static final String[] FRIENDS_TAB_RESOURCE_NAMES = {"47.7.3:ope"};
-    private static final String[] COMMENT_SHEET_RESOURCE_NAMES = {"47.7.3:pyh"};
-    private static final String[] COMMENT_TITLE_RESOURCE_NAMES = {"47.7.3:wqo"};
+    private static final String[] FRIENDS_TAB_RESOURCE_NAMES = {"48.3.3:q7_", "47.7.3:ope"};
+    private static final String[] COMMENT_SHEET_RESOURCE_NAMES = {"48.3.3:rf9", "47.7.3:pyh"};
+    private static final String[] COMMENT_TITLE_RESOURCE_NAMES = {"48.3.3:y9_", "47.7.3:wqo"};
     // Built once: the sheet check runs on every layout pass of the feed's window.
     private static final String COMMENT_SHEET_DIAGNOSTIC_NAME =
             "sheet (" + joinResourceNames(COMMENT_SHEET_RESOURCE_NAMES) + ")";
@@ -206,11 +206,17 @@ public final class FeedVisibility {
     public static boolean isFeedWindow(Activity activity) {
         if (activity == null) return false;
         String name = activity.getClass().getName();
-        return MAIN_ACTIVITY.equals(name) || DETAIL_PAGER.equals(name);
+        return MAIN_ACTIVITY.equals(name) || isDetailPager(activity);
     }
 
     public static boolean isDetailPager(Object activity) {
-        return activity instanceof Activity && DETAIL_PAGER.equals(activity.getClass().getName());
+        return activity instanceof Activity && (DETAIL_PAGER.equals(activity.getClass().getName())
+                || isSeriesPlayer(activity));
+    }
+
+    public static boolean isSeriesPlayer(Object activity) {
+        return activity != null && "com.ss.android.ugc.aweme.series.innerfeed.activity.SeriesInnerFeedActivity"
+                .equals(activity.getClass().getName());
     }
 
     /**
@@ -376,10 +382,14 @@ public final class FeedVisibility {
         View sheet = namedView(activity, COMMENT_SHEET_RESOURCE_NAMES, commentSheetReference,
                 reference -> commentSheetReference = reference, "comments sheet",
                 COMMENT_SHEET_DIAGNOSTIC_NAME);
+        if (sheet == null || !sheet.isShown() || isScrolledAway(sheet)) return false;
+        int panelId = IDS.resolve(activity.getResources(), activity.getPackageName(), "48.3.3:k8j", false);
+        View panel = panelId == 0 ? null : sheet.findViewById(panelId);
+        if (panel != null) return panel.isShown() && !isScrolledAway(panel);
         View title = namedView(activity, COMMENT_TITLE_RESOURCE_NAMES, commentTitleReference,
                 reference -> commentTitleReference = reference, "comments sheet",
                 COMMENT_TITLE_DIAGNOSTIC_NAME);
-        return sheet != null && title != null && sheet.isShown() && !isScrolledAway(sheet);
+        return title != null;
     }
 
     /**

@@ -212,11 +212,10 @@ public class AdsFilterTest {
 
         assertTrue(filter.getFiltered(pseudo));
         assertTrue(FeedFilterCounters.report().toString(),
-                FeedFilterCounters.report().contains("AdSignals: 0 lists, 0 items, 0 removed. Kinds: pseudo ad 1"));
+                FeedFilterCounters.report().contains("AdSignals: 0 lists, 0 items, 0 removed. Kinds: sponsored 1"));
     }
 
-    /** TikTok's isPseudoAd returns false unless the flag and the ad data are both there. */
-    @Test public void theFlagOrTheAdDataAloneIsNotAPseudoAd() {
+    @Test public void eitherPseudoAdSignalBlocksThePost() {
         Video ordinary = video(null);
         ordinary.commerceVideoAuthInfo = new Commerce();
         Video flagged = video(null);
@@ -229,9 +228,8 @@ public class AdsFilterTest {
         carrying.commerceVideoAuthInfo = data;
 
         assertFalse(filter.getFiltered(ordinary));
-        assertFalse(filter.getFiltered(flagged));
-        assertFalse(filter.getFiltered(carrying));
-        assertTrue(FeedFilterCounters.report().isEmpty());
+        assertTrue(filter.getFiltered(flagged));
+        assertTrue(filter.getFiltered(carrying));
     }
 
     @Test public void missingAnchorGetterFailsOpenAndNamesTheContract() {
