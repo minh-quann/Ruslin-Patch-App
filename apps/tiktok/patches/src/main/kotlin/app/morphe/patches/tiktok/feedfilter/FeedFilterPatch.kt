@@ -176,6 +176,24 @@ val feedFilterPatch = bytecodePatch(
         ProfileDetailAdEventFingerprint.method.filterProfileDetailAdEvent()
         MidAdReplaceFingerprint.method.skipAds("return-void")
         ProfileAdEligibilityFingerprint.method.skipAds("const/4 v0, 0x0\nreturn v0")
+        // The detail pager and the standard feed decide independently whether to
+        // allocate a Tako slot. Suppress both before the right rail is measured.
+        val tako = "Lcom/ss/android/ugc/aweme/feed/assem/tikbot/"
+        val model = "Lcom/ss/android/ugc/aweme/feed/model/"
+        for (owner in listOf("TakoTrigger", "TakoAssem")) {
+            val methods = mutableClassDefBy("$tako$owner;").methods
+            val inputs = if (owner == "TakoTrigger") listOf("BaseFeedPageParams", "VideoItemParams")
+                else listOf("VideoItemParams")
+            for (input in inputs) {
+                methods.single {
+                    it.returnType == "Z" && it.parameterTypes == listOf("$model$input;")
+                }.addInstructions(0, "const/4 v0, 0x0\nreturn v0")
+            }
+        }
+        TakoAiFeedButtonBindFingerprint.method.addInstruction(
+            0, "invoke-static/range {p1 .. p1}, " +
+                "Lapp/morphe/extension/tiktok/feedfilter/TakoFeedSlot;->bind(Landroid/view/View;)V",
+        )
         TakoAiFeedButtonSetVisibleFingerprint.method.addInstruction(0, "const/4 p1, 0x0")
 
     }
