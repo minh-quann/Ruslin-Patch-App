@@ -161,6 +161,22 @@ val feedFilterPatch = bytecodePatch(
                 "$EXTENSION_CLASS_DESCRIPTOR->filterOnRead(Lcom/ss/android/ugc/aweme/feed/model/FeedItemList;)V",
         )
 
+        SearchResultRequestIdFingerprint.method.apply {
+            addInstructions(0, """
+                iget-object v0, p0, $definingClass->mItems:Ljava/util/List;
+                invoke-static {v0}, $AD_ROUTES->filter(Ljava/util/List;)Ljava/util/List;
+                move-result-object v0
+                iput-object v0, p0, $definingClass->mItems:Ljava/util/List;
+            """)
+        }
+        InsertedFeedItemsFingerprint.method.addInstructions(0, """
+            invoke-static/range {p3 .. p3}, $AD_ROUTES->filter(Ljava/util/List;)Ljava/util/List;
+            move-result-object p3
+        """)
+        ProfileDetailAdEventFingerprint.method.filterProfileDetailAdEvent()
+        MidAdReplaceFingerprint.method.skipAds("return-void")
+        ProfileAdEligibilityFingerprint.method.skipAds("const/4 v0, 0x0\nreturn v0")
+
     }
 }
 
@@ -797,7 +813,7 @@ private fun MutableMethod.filterProfileDetailAdEvent() {
     addInstructionsAtControlFlowLabel(
         pagerUpdateIndex,
         """
-            invoke-static/range {v$listRegister .. v$listRegister}, $EXTENSION_CLASS_DESCRIPTOR->filterProfileDetailAds(Ljava/util/List;)Ljava/util/List;
+            invoke-static/range {v$listRegister .. v$listRegister}, $AD_ROUTES->filter(Ljava/util/List;)Ljava/util/List;
             move-result-object v$listRegister
         """,
     )
@@ -811,4 +827,16 @@ private fun BytecodePatchContext.findColdStartOrchestrators(golden: Method, offl
             group.map { it.target }.toSet()
     }
     return coldStartOrchestrators(golden, offline, calls)
+}
+
+private const val AD_ROUTES = "Lapp/morphe/extension/tiktok/feedfilter/AdRoutes;"
+
+private fun MutableMethod.skipAds(exit: String) {
+    check(implementation!!.registerCount > numberOfParameterRegisters)
+    addInstructionsWithLabels(0, """
+        invoke-static {}, $AD_ROUTES->enabled()Z
+        move-result v0
+        if-eqz v0, :native
+        $exit
+    """, ExternalLabel("native", getInstruction(0)))
 }
