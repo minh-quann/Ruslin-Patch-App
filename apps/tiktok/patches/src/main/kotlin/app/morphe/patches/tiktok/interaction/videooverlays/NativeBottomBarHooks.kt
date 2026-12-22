@@ -4,6 +4,9 @@
  */
 package app.morphe.patches.tiktok.interaction.videooverlays
 
+import app.morphe.patcher.extensions.InstructionExtensions.replaceInstruction
+import com.android.tools.smali.dexlib2.iface.instruction.OneRegisterInstruction
+import com.android.tools.smali.dexlib2.iface.reference.StringReference
 import app.morphe.patcher.patch.BytecodePatchContext
 import app.morphe.patcher.util.proxy.mutableTypes.MutableMethod
 import app.morphe.util.addInstructions
@@ -98,6 +101,24 @@ internal fun BytecodePatchContext.installNativeGlassBar() {
     """)
     val mask = "Lcom/ss/android/ugc/aweme/feed/ui/seekbar/VideoSeekBarMaskView;"
     val maskDefinition = classDefBy(mask)
+    // Widen only the vertical tolerance of the native seek gesture. TikTok still
+    // decides whether the video is seekable and handles vertical feed swipes.
+    mutableClassDefBy(mask).methods.single { it.name == "onInterceptTouchEvent" }.apply {
+        val code = implementation!!.instructions
+        val setting = code.indexOfFirst {
+            it.getReference<StringReference>()?.string == "increase_seek_bar_touch_area"
+        }
+        if (setting >= 0) {
+            val index = (setting + 1 until minOf(setting + 16, code.size)).singleOrNull {
+                code[it].opcode == Opcode.CONST_16 &&
+                    (code[it] as NarrowLiteralInstruction).narrowLiteral == 12
+            }
+            if (index != null) {
+                val register = (code[index] as OneRegisterInstruction).registerA
+                replaceInstruction(index, "const/16 v$register, 0x12")
+            }
+        }
+    }
     val maskParent = checkNotNull(maskDefinition.superclass)
     check(maskDefinition.methods.none { it.name == "onMeasure" && it.parameterTypes == listOf("I", "I") })
     mutableClassDefBy(mask).methods.add(nativeOverride(mask, "onMeasure", listOf("I", "I"), 3, """
