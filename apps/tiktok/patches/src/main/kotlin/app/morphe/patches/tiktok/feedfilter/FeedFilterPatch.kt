@@ -176,6 +176,7 @@ val feedFilterPatch = bytecodePatch(
         ProfileDetailAdEventFingerprint.method.filterProfileDetailAdEvent()
         MidAdReplaceFingerprint.method.skipAds("return-void")
         ProfileAdEligibilityFingerprint.method.skipAds("const/4 v0, 0x0\nreturn v0")
+        TakoAiFeedButtonSetVisibleFingerprint.method.addInstruction(0, "const/4 p1, 0x0")
 
     }
 }
