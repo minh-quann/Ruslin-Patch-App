@@ -20,14 +20,18 @@ For Facebook HTTP(S) URLs, Messenger now prefers installed Facebook's known expo
 
 Regression tests include no implicit homepage handler, missing intent action, runtime alias enable/disable, non-exported handlers, immutable original intents, failed starts, spoofed hosts, and unaffected Instagram/Shopee. Tests alone do not validate the final runtime on a signed production install. CLI --validate and serialized DEX inspection check the actual stock 584.1 arm64 patch sites and success/fallback branches.
 
-Run the serialized check after patching the stock 584.1 arm64 APK:
+## Messenger 591.1.0.72.94 (348119572)
+
+The curated build previously included only Liquid Glass and Hide Meta AI. Select **Open Facebook links** to include the three routing hooks independently of the legacy restore patch. The runtime needs FamilyLinks.java. Two methods contain the browser log string in this build, so match it inside MessengerBrowserLauncher. The original immediate result is `LX/WlM;->A05:LX/WlM;`.
+
+Run the serialized check after patching the stock 591.1 arm64 APK:
 
 ```sh
 javac -cp /path/to/morphe-desktop.jar -d /tmp/buwin-link-check apps/messenger/scripts/VerifyFacebookLinkHooks.java
 java -cp /tmp/buwin-link-check:/path/to/morphe-desktop.jar VerifyFacebookLinkHooks /path/to/patched-messenger.apk
 ```
 
-The checker verifies both native sites occur once, the static coroutine versus instance launcher parameter offsets, the immediate-success result, and that declines land at the original method entry.
+The checker verifies the runtime methods exist and all three hooks occur once, the static coroutine versus instance launcher parameter offsets, the immediate-success result, and that declines land at the original method entry.
 
 ## Foreground receiver correction
 

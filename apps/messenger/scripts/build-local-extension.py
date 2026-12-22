@@ -184,6 +184,7 @@ def main():
             sources = sorted(p for directory in directories for p in (ROOT / directory if isinstance(directory, str) else directory).rglob('*.java'))
             if destination == classes:
                 sources.append(ROOT / 'extensions/messenger/src/main/java/app/hushmessenger/extension/MessengerGlass.java')
+                sources.append(ROOT / "extensions/messenger/src/main/java/app/hushmessenger/extension/FamilyLinks.java")
             source_list = work / (destination.name + '.txt')
             source_list.write_text('\n'.join('"' + str(p) + '"' for p in sources))
             run(['javac', '-encoding', 'UTF-8', '-source', '17', '-target', '17',

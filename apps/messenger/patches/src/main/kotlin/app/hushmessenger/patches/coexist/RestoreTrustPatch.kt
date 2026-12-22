@@ -114,6 +114,7 @@ internal object InstagramLinkLauncherFingerprint : Fingerprint(
 
 /** The final system-browser branch, after Messenger has selected its route. */
 internal object SystemBrowserLaunchFingerprint : Fingerprint(
+    definingClass = "Lcom/facebook/messaging/browser/util/MessengerBrowserLauncher;",
     returnType = "Ljava/lang/Object;",
     filters = listOf(string("Start launchSystemBrowser")),
 )

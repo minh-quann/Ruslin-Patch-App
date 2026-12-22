@@ -83,7 +83,7 @@ public final class CheckBundle {
    throw new IllegalStateException("Unexpected TikTok patches: "+names.get("com.zhiliaoapp.musically"));
   if(!names.get("com.instagram.android").equals(Set.of("Ruslin Liquid Glass","AMOLED black theme","Hide ads")))
    throw new IllegalStateException("Unexpected Instagram patches: "+names.get("com.instagram.android"));
-  if(!names.getOrDefault("com.facebook.orca",Set.of()).equals(Set.of("Ruslin Liquid Glass","Hide Meta AI")))throw new IllegalStateException("Unexpected Messenger patches");
+  if(!names.getOrDefault("com.facebook.orca",Set.of()).equals(Set.of("Ruslin Liquid Glass","Hide Meta AI","Open Facebook links","Hide recent media quick send","Hide inbox Instants button")))throw new IllegalStateException("Unexpected Messenger patches");
   System.out.println("Public patches: "+named.size());targets.forEach((pkg,count)->System.out.println(pkg+": "+count));
   System.out.println("Resolved extension streams: "+extensions);System.out.println("PASS: all patch classes loaded; package boundaries, unique names and extension resources verified");
  }

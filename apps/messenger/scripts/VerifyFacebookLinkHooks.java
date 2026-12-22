@@ -1,11 +1,14 @@
-// Checks serialized hooks in the patched 584.1 arm64 APK, without installing it.
+// Checks serialized hooks in the patched 591.1 arm64 APK, without installing it.
 import java.io.File;import java.util.*;
 import com.android.tools.smali.dexlib2.*;import com.android.tools.smali.dexlib2.iface.*;
 import com.android.tools.smali.dexlib2.iface.instruction.*;
 public class VerifyFacebookLinkHooks {
  public static void main(String[] args)throws Exception{
-  var dex=DexFileFactory.loadDexContainer(new File(args[0]),Opcodes.getDefault());int browser=0,nativeLink=0,mutator=0;
+  var dex=DexFileFactory.loadDexContainer(new File(args[0]),Opcodes.getDefault());var helpers=new HashSet<String>();int browser=0,nativeLink=0,mutator=0;
   for(String entry:dex.getDexEntryNames())for(ClassDef c:dex.getEntry(entry).getDexFile().getClasses()){
+   if(c.getType().equals("Lapp/hushmessenger/extension/FamilyLinks;")){
+    for(Method method:c.getMethods())if(method.getImplementation()!=null)helpers.add(method.getName());
+   }
    if(c.getType().startsWith("Lapp/"))continue;
    for(Method m:c.getMethods()){
     if(m.getImplementation()==null)continue;List<Instruction> code=new ArrayList<>();m.getImplementation().getInstructions().forEach(code::add);
@@ -28,7 +31,7 @@ public class VerifyFacebookLinkHooks {
      if(m.getParameterTypes().size()==12){
       browser++;if(first!=start+1 || second!=start+3 || code.get(5).getOpcode()!=Opcode.SGET_OBJECT || code.get(6).getOpcode()!=Opcode.RETURN_OBJECT)throw new AssertionError("coroutine parameter/result mismatch");
       String result=((ReferenceInstruction)code.get(5)).getReference().toString();
-      if(!result.equals("LX/SXp;->A05:LX/SXp;"))throw new AssertionError("stock 584 native immediate result mismatch: "+result);
+      if(!result.equals("LX/WlM;->A05:LX/WlM;"))throw new AssertionError("stock 591 native immediate result mismatch: "+result);
       System.out.println("PASS browser coroutine: before BrowserLite/external selection; high parameters preserved; native success enum; decline runs original entry");
      }else{
       nativeLink++;if(isStatic || first!=start+1 || second!=start+2 || code.get(5).getOpcode()!=Opcode.CONST_4 || code.get(6).getOpcode()!=Opcode.RETURN)throw new AssertionError("native link signature mismatch");
@@ -37,6 +40,7 @@ public class VerifyFacebookLinkHooks {
     }
    }
   }
-  if(browser!=1 || nativeLink!=1 || mutator!=1)throw new AssertionError("Expected both hooks once, got "+browser+"/"+nativeLink);
+  if(!helpers.containsAll(Set.of("openFacebookUri","prepareFacebookIntent")))throw new AssertionError("Missing FamilyLinks runtime methods");
+  if(browser!=1 || nativeLink!=1 || mutator!=1)throw new AssertionError("Expected three hooks once, got "+browser+"/"+nativeLink+"/"+mutator);
  }
 }

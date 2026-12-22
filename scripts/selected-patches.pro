@@ -38,5 +38,8 @@
 -keep class app.hushmessenger.patches.controls.LiquidGlassPatchKt {
     public static *** getLiquidGlassPatch();
     public static *** getRuslinMetaAiPatch();
+    public static *** getFacebookLinksPatch();
+    public static *** getHideQuickSendPatch();
+    public static *** getHideInboxInstantsButtonPatch();
 }
 -keep class app.hushmessenger.patches.controls.LiquidGlassPatchKt$** { *; }

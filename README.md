@@ -1,6 +1,6 @@
 # Ruslin Patch App
 
-Ruslin cung cấp **33 bản vá cho Facebook, Instagram, TikTok và Messenger** trong một gói Morphe (`.mpp`) dành cho Android ARM64.
+Ruslin cung cấp **36 bản vá cho Facebook, Instagram, TikTok và Messenger** trong một gói Morphe (`.mpp`) dành cho Android ARM64.
 
 ## Phiên bản được hỗ trợ
 
@@ -11,7 +11,7 @@ Chọn tệp gốc có đúng định dạng, phiên bản và mã bản dựng.
 | [Facebook](apps/facebook) | XAPK | 591.1.0.61.56 | `708120120` | 11 |
 | [Instagram](apps/instagram) | XAPK | 459.1.0.56.68 | `386514807` | 3 |
 | [TikTok](apps/tiktok) | APK | 48.3.3 | `2024803030` | 17 |
-| [Messenger](apps/messenger) | APK | 591.1.0.72.94 | `348119572` | 2 |
+| [Messenger](apps/messenger) | APK | 591.1.0.72.94 | `348119572` | 5 |
 
 ## Tính năng
 
@@ -20,7 +20,7 @@ Cả bốn ứng dụng đều chọn sẵn **Ruslin Liquid Glass** trong Morphe
 - **Facebook** có nền đen AMOLED, sáu bộ lọc quảng cáo, tùy chọn ẩn Dating và mở khóa biểu tượng ứng dụng. Nút nhắn tin ở thanh trên mở Messenger nếu đã cài, hoặc mở phần chat trong Facebook.
 - **Instagram** có nền đen AMOLED và chặn quảng cáo. Thanh Liquid Glass giữ ảnh đại diện thật.
 - **TikTok** có màn hình cài đặt Ruslin riêng để chỉnh giao diện, chống lưu ảnh, bảng tin, phát video và bài đăng. Mặc định, các nút mờ dần về 0% sau 2 giây không chạm và hiện lại khi chạm. Cấu hình đã lưu được giữ nguyên. Bản vá ngôn ngữ giữ tiếng Việt và tiếng Anh dự phòng.
-- **Messenger** có hai bản vá là Ruslin Liquid Glass và ẩn Meta AI.
+- **Messenger** có Ruslin Liquid Glass, ẩn Meta AI, ẩn nút nổi “Tạo ảnh tức thì” ở danh sách chat, ẩn gợi ý gửi nhanh ảnh hoặc video gần nhất và mở liên kết Facebook trong ứng dụng Facebook khi có thể.
 
 Nền AMOLED của Facebook và Instagram áp dụng khi ứng dụng dùng giao diện tối.
 

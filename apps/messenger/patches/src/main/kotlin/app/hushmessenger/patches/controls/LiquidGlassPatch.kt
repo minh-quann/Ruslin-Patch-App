@@ -1,6 +1,13 @@
 package app.hushmessenger.patches.controls
 
+import app.hushmessenger.patches.coexist.FacebookIntentMutatorFingerprint
+import app.hushmessenger.patches.coexist.FacebookLinkLauncherFingerprint
+import app.hushmessenger.patches.coexist.SystemBrowserLaunchFingerprint
+import app.hushmessenger.patches.coexist.repairFacebookDestination
+import app.hushmessenger.patches.coexist.routeFacebookBeforeBrowser
+import app.hushmessenger.patches.coexist.routeFacebookLink
 import app.hushmessenger.patches.MessengerTarget
+import app.morphe.patcher.extensions.InstructionExtensions.addInstruction
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.extensions.InstructionExtensions.getInstruction
 import app.morphe.patcher.patch.PatchException
@@ -55,5 +62,51 @@ val ruslinMetaAiPatch = bytecodePatch(
                 }
             }
         }
+    }
+}
+
+val facebookLinksPatch = bytecodePatch(
+    name = "Open Facebook links",
+    description = "Open Facebook web links in the foreground Facebook activity when available.",
+    default = true,
+) {
+    compatibleWith(MessengerTarget.COMPATIBILITY)
+    dependsOn(messengerRuntime)
+    execute {
+        SystemBrowserLaunchFingerprint.method.routeFacebookBeforeBrowser()
+        FacebookLinkLauncherFingerprint.method.routeFacebookLink()
+        FacebookIntentMutatorFingerprint.method.repairFacebookDestination()
+    }
+}
+
+val hideQuickSendPatch = bytecodePatch(
+    name = "Hide recent media quick send",
+    description = "Hide recent screenshot, photo and video suggestions in chats. Manual attachments remain available.",
+    default = true,
+) {
+    compatibleWith(MessengerTarget.COMPATIBILITY)
+    execute {
+        val id = "LX/A3M;->A01(LX/76e;Lkotlin/jvm/functions/Function0;)V"
+        val detector = mutableClassDefBy(id.substringBefore("->")).methods.singleOrNull { it.hookId() == id }
+            ?: throw PatchException("Messenger 348119572: missing recent media detector")
+        if (!detector.isRecentMediaDetector()) throw PatchException("Unexpected recent media detector: $id")
+        detector.addInstruction(0, "return-void")
+    }
+}
+
+val hideInboxInstantsButtonPatch = bytecodePatch(
+    name = "Hide inbox Instants button",
+    description = "Remove the floating Create instant (+) button from the right edge of the inbox.",
+    default = true,
+) {
+    compatibleWith(MessengerTarget.COMPATIBILITY)
+    execute {
+        // Skip attachment before the inbox can inflate either the standalone
+        // corner button or its animated photo stack on resume and scrolling.
+        val id = "LX/24H;->A0I(LX/24H;)V"
+        val attach = mutableClassDefBy(id.substringBefore("->")).methods.singleOrNull { it.hookId() == id }
+            ?: throw PatchException("Messenger 348119572: missing inbox Instants entry point")
+        if (!attach.isInstantsButtonAttach()) throw PatchException("Unexpected inbox Instants attachment: $id")
+        attach.addInstruction(0, "return-void")
     }
 }
