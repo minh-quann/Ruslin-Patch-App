@@ -2561,8 +2561,16 @@ public final class GlassTabBar {
          */
         private void keepReelsAboveTheSlot(View holder, long now) {
             if (originalBarHeight <= 0) return;
-            boolean keep = reelsKeepTheSlot(bar, id(holder.getContext(), REELS_TAB));
-            int slot = reelsMargin(barHeightPx(height, originalBarHeight, density) + lift);
+            int reelsId = id(holder.getContext(), REELS_TAB);
+            boolean keep = reelsKeepTheSlot(bar, reelsId);
+            // Only the selected Reels tab reserves the whole Liquid Glass frame.
+            // A viewer opened over Home still follows the original slot rules.
+            View tab = reelsId == 0 ? null : bar.findViewById(reelsId);
+            int frame = barHeightPx(height, originalBarHeight, density);
+            if (liquid && Build.VERSION.SDK_INT >= 31 && tab != null && tab.isSelected()) {
+                frame = Math.max(frame, bar.getLayoutParams().height - room);
+            }
+            int slot = reelsMargin(frame + lift);
             boolean behind = reelsRunBehind(Settings.GLASS_TAB_BAR_REELS_BEHIND.get(),
                     Settings.GLASS_TAB_BAR_REELS_HIDE.get());
             int wanted = reelsViewerMargin(keep, behind, slot);
