@@ -2624,6 +2624,10 @@ public final class GlassTabBar {
             int footers = id(context, REEL_FOOTERS), media = id(context, REEL_MEDIA);
             raisedNow.clear();
             float away = scrollHide == null ? 0f : scrollHide.awayShare();
+            View reelsTab = bar.findViewById(id(context, REELS_TAB));
+            // The full Liquid Glass frame already includes padding above the pill.
+            int gap = liquid && Build.VERSION.SDK_INT >= 31 && !reelsBehind
+                    && reelsTab != null && reelsTab.isSelected() ? 0 : dp(REELS_GAP_DP);
             for (View viewer : viewers) {
                 if (viewer == null || !viewer.isAttachedToWindow()) continue;
                 anchors.clear();
@@ -2632,7 +2636,7 @@ public final class GlassTabBar {
                 int footer = 0;
                 for (View view : footerViews) footer += overlapFooter(view);
                 footer += reelsBandLift(reelsKept, reelsBehind, reelsSlot, reelsKept && !(away > 0f) ? 0 : navUnder(viewer),
-                        dp(REELS_GAP_DP), away);
+                        gap, away);
                 for (View anchor : anchors) {
                     View band = bands.get(anchor);
                     if (band == null || !holds(band, anchor)) {
