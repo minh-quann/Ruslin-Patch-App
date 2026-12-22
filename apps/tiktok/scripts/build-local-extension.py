@@ -168,6 +168,7 @@ def main():
 -keep class app.morphe.extension.tiktok.glass.** { *; }
 -keep class app.morphe.extension.tiktok.feed.Native* { *; }
 -keep class app.morphe.extension.tiktok.feed.VideoOverlayHider { *; }
+-keep class app.morphe.extension.tiktok.feed.QuickSearchPlayer { *; }
 -keep class app.morphe.extension.tiktok.feedfilter.TakoFeedSlot { *; }
 -keep class app.morphe.extension.tiktok.feedfilter.AdRoutes { *; }
 -keep class app.morphe.extension.tiktok.feedfilter.FeedItemsFilter {

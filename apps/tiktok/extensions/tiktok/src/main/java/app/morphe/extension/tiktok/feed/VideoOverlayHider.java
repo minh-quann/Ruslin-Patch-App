@@ -657,7 +657,7 @@ public final class VideoOverlayHider {
                 hide(activity, SEARCH_MODULE_PACKAGE, VISUAL_SEARCH_LAYER_IDS);
                 hide(activity, SEARCH_MODULE_PACKAGE, VISUAL_SEARCH_PILL_IDS);
             }
-            boolean detailPager = FeedVisibility.isDetailPager(activity);
+            boolean detailPager = QuickSearchPlayer.isDetailPager(activity);
             // The LIVE entrance is the main feed's; looked for in the detail pager it was reported
             // missing on every pass, and the hook table called the overlay hooks broken.
             if (Settings.HIDE_LIVE_ENTRANCE.get() && !detailPager) {

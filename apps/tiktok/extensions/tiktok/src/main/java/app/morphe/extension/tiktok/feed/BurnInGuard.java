@@ -116,7 +116,7 @@ public final class BurnInGuard {
     static int pass(Activity activity, int chosen, boolean allowed) {
         String mode = allowed ? mode() : OFF;
         boolean on = !OFF.equals(mode)
-                && (FeedVisibility.isDetailPager(activity) || FeedVisibility.isOnFeed(activity));
+                && (QuickSearchPlayer.isDetailPager(activity) || FeedVisibility.isOnFeed(activity));
         long now = SystemClock.uptimeMillis();
         if (on) {
             watch(activity);
