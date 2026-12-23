@@ -34,9 +34,16 @@ public class NativeGlassViewportTest {
         final android.view.TextureView player=new android.view.TextureView(activity.get());
         final FrameLayout pause=new FrameLayout(activity.get());
         final android.widget.SeekBar seek=new android.widget.SeekBar(activity.get());
-        final View bar=new View(activity.get());
+        final FrameLayout bar=new FrameLayout(activity.get());
+        final View reelsTab=new View(activity.get());
+        final View profileTab=new View(activity.get());
         final NativeGlassViewport state=new NativeGlassViewport();
         ReelsFixture() {
+            reelsTab.setId(0x7f0a2291);
+            profileTab.setId(0x7f0a2103);
+            bar.addView(reelsTab);
+            bar.addView(profileTab);
+            reelsTab.setSelected(true);
             root.setBackgroundColor(android.graphics.Color.BLACK);
             pager.setPadding(0,0,0,56);
             page.setBackgroundColor(android.graphics.Color.RED);next.setBackgroundColor(android.graphics.Color.BLUE);
@@ -62,6 +69,34 @@ public class NativeGlassViewportTest {
         }
         public void close(){state.restore();activity.close();}
     }
+    @Test public void profileWithoutReelsTabDrawsUnderGlassEvenWithVideoRail() {
+        try (var f = new ReelsFixture()) {
+            f.bar.removeView(f.reelsTab);
+            f.profileTab.setSelected(true);
+            assertSame(f.list, NativeReelsViewport.findList(f.pager));
+            f.state.update(f.bar);
+            assertEquals(0, f.pager.getPaddingBottom());
+            assertNull(f.pager.getClipBounds());
+        }
+    }
+
+    @Test public void leavingReelsForProfileRestoresViewportWithCachedVideo() {
+        try (var f = new ReelsFixture()) {
+            f.state.update(f.bar);
+            assertEquals(56, f.pager.getPaddingBottom());
+            f.reelsTab.setSelected(false);
+            f.profileTab.setSelected(true);
+            f.state.update(f.bar);
+            assertEquals(0, f.pager.getPaddingBottom());
+            assertNull(f.pager.getClipBounds());
+            assertEquals(1f, f.player.getScaleY(), 0f);
+            f.profileTab.setSelected(false);
+            f.reelsTab.setSelected(true);
+            f.state.update(f.bar);
+            assertEquals(56, f.pager.getPaddingBottom());
+        }
+    }
+
     @Test public void reelsKeepsNativeStrideAndClipsThePreloadedPageUnderFloatingTabs() {
         try(var f=new ReelsFixture()) {
             assertSame(f.list,NativeReelsViewport.findList(f.pager));
