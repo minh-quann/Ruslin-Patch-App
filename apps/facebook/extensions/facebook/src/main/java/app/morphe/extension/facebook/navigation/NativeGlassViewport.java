@@ -44,6 +44,18 @@ public final class NativeGlassViewport {
         }
         return null;
     }
+    // Profile posts can look like a full-screen video, even on accounts without a Reels tab.
+    private static boolean isReelsSelected(View bar) {
+        if (!(bar instanceof ViewGroup tabs)) return false;
+        for (int i = 0; i < tabs.getChildCount(); i++) {
+            View tab = tabs.getChildAt(i);
+            if (tab.getVisibility() == View.VISIBLE && tab.isSelected()) {
+                return tab.getId() == 0x7f0a2291; // NativeLiquidTabs.REELS_TAB_ID
+            }
+        }
+        return false;
+    }
+
     public void update(View bar) {
         ViewGroup source = pager.get();
         if (source == null || !source.isAttachedToWindow()) {
@@ -66,7 +78,7 @@ public final class NativeGlassViewport {
         }
         int bottom = source.getPaddingBottom();
         if (bottom != 0) nativeBottom = bottom;
-        ViewGroup reelsList = reels.resolveList(source);
+        ViewGroup reelsList = isReelsSelected(bar) ? reels.resolveList(source) : null;
         if (reelsList != null) {
             if (!reels.active) {
                 for (OverlayState state : overlays) state.restore(); overlays.clear();
