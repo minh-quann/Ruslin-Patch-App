@@ -5,6 +5,11 @@
 package app.morphe.patches.tiktok.interaction.speed
 
 import app.morphe.patches.shared.compat.AppCompatibilities
+import app.morphe.patcher.extensions.InstructionExtensions.getInstruction
+import app.morphe.patcher.util.smali.ExternalLabel
+import app.morphe.patches.tiktok.interaction.gesture.FeedLongPressFingerprint
+import app.morphe.patches.tiktok.interaction.gesture.coordinateLongPressCallbacks
+import app.morphe.patches.tiktok.shared.requireLocals
 import app.morphe.util.addInstruction
 import app.morphe.util.addInstructions
 import app.morphe.patcher.patch.PatchException
@@ -34,6 +39,18 @@ import com.android.tools.smali.dexlib2.iface.instruction.RegisterRangeInstructio
 import com.android.tools.smali.dexlib2.iface.instruction.ThreeRegisterInstruction
 import com.android.tools.smali.dexlib2.iface.reference.MethodReference
 import com.android.tools.smali.dexlib2.iface.reference.FieldReference
+
+private const val EDGE_MENU = "Lapp/morphe/extension/tiktok/speed/EdgeHoldMenu;"
+
+private fun MutableMethod.guardEdgeHoldMenu() {
+    requireLocals("Speed hold menu", 1)
+    addInstructionsWithLabels(0, """
+        invoke-static {}, $EDGE_MENU->suppressMenu()Z
+        move-result v0
+        if-eqz v0, :original
+        return-void
+    """, ExternalLabel("original", getInstruction(0)))
+}
 
 private const val EXTENSION = "Lapp/morphe/extension/tiktok/speed/PlaybackSpeedPatch;"
 private const val AWEME = "Lcom/ss/android/ugc/aweme/feed/model/Aweme;"
@@ -538,6 +555,16 @@ val playbackSpeedPatch = bytecodePatch(
         // moves, the pull-down signal says when a lock is armed, its stub plays a slid speed
         // through the gesture's own apply call, and the lock banner gives way to the bubble.
         if (holdHud != null) {
+            // The timer and GestureDetector can both open a sheet after native 2x starts.
+            // Leave the native speed, haptics, lock and release paths intact.
+            coordinateLongPressCallbacks().forEach { it.guardEdgeHoldMenu() }
+            FeedLongPressFingerprint.method.guardEdgeHoldMenu()
+            press.addInstruction(press.holdGuardEnd("edge press"), "invoke-static {}, $EDGE_MENU->start()V")
+            release.addInstruction(release.holdGuardEnd("edge release"), "invoke-static {}, $EDGE_MENU->release()V")
+            holdHud.touch.addInstruction(
+                0,
+                "invoke-static/range {p2 .. p2}, $EDGE_MENU->touch(Landroid/view/MotionEvent;)V",
+            )
             holdHud.stub.addInstructions(0, """
                 check-cast p0, ${press.definingClass}
                 invoke-virtual {p0, p1}, ${holdHud.apply}
