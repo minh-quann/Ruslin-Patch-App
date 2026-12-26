@@ -74,7 +74,7 @@ private const val LINKED_VIDEO_CLASS_DESCRIPTOR = "Lapp/morphe/extension/tiktok/
 @Suppress("unused")
 val feedFilterPatch = bytecodePatch(
     name = "Hide feed ads",
-    description = "Chặn quảng cáo trên bảng tin.",
+    description = "Chặn quảng cáo trên bảng tin và giữa các tập phim.",
     default = true,
 ) {
     category("Feed")
@@ -174,6 +174,11 @@ val feedFilterPatch = bytecodePatch(
             move-result-object p3
         """)
         ProfileDetailAdEventFingerprint.method.filterProfileDetailAdEvent()
+        // Series requests ads outside FeedItemList. Reject the real-time response before
+        // insertion and leave swiping available for blocking ads already cached by TikTok.
+        SeriesRealtimeAdValidFingerprint.method.skipAds("const/4 v0, 0x0\nreturn v0")
+        DramaBlockingAdFingerprint.method.skipAds("const/4 v0, 0x0\nreturn v0")
+        SeriesFeedRespConstructorFingerprint.method.filterDramaFeedOnConstruct()
         MidAdReplaceFingerprint.method.skipAds("return-void")
         ProfileAdEligibilityFingerprint.method.skipAds("const/4 v0, 0x0\nreturn v0")
         // The detail pager and the standard feed decide independently whether to
@@ -519,7 +524,7 @@ internal fun MutableMethod.filterDramaFeedOnConstruct() {
             returnIndex,
             """
                 iget-object p1, p0, $SERIES_FEED_RESP_CLASS_DESCRIPTOR->feedItemList:Ljava/util/List;
-                invoke-static/range {p1 .. p1}, $EXTENSION_CLASS_DESCRIPTOR->filterDramaFeed(Ljava/util/List;)Ljava/util/List;
+                invoke-static/range {p1 .. p1}, $AD_ROUTES->filter(Ljava/util/List;)Ljava/util/List;
                 move-result-object p1
                 iput-object p1, p0, $SERIES_FEED_RESP_CLASS_DESCRIPTOR->feedItemList:Ljava/util/List;
             """,
