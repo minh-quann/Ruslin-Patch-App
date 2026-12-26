@@ -46,8 +46,8 @@ class FeedFilterDramaFeedTest {
             assertEquals(hookOpcodes, hook.map { it.opcode })
             assertEquals("feedItemList", hook[0].getReference<FieldReference>()?.name)
             val call = hook[1].getReference<MethodReference>()!!
-            assertEquals("Lapp/morphe/extension/tiktok/feedfilter/AdRoutes;", call.definingClass)
-            assertEquals("filter", call.name)
+            assertEquals("Lapp/morphe/extension/tiktok/feedfilter/FeedItemsFilter;", call.definingClass)
+            assertEquals("filterDramaFeed", call.name)
             assertEquals("feedItemList", hook[3].getReference<FieldReference>()?.name)
         }
         assertEquals(emptyList<BridgeTypeFlow.Problem>(), BridgeTypeFlow.check(constructor))

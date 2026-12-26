@@ -27,6 +27,8 @@ public class AdsFilter implements IFilter {
         return item.isAd()
                 || item.isSoftAd()
                 || item.getAwemeRawAd() != null
+                // HushFeed #668: the network can fill this ad slot after the feed is parsed.
+                || Boolean.TRUE.equals(Reflect.property(item, "is3rdAd", "is3rdAd"))
                 || item.isWithPromotionalMusic()
                 || sponsored(item)
                 || isLemon8PromoCard(item)

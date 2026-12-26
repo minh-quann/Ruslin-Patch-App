@@ -171,7 +171,12 @@ def main():
 -keep class app.morphe.extension.tiktok.feed.QuickSearchPlayer { *; }
 -keep class app.morphe.extension.tiktok.feedfilter.TakoFeedSlot { *; }
 -keep class app.morphe.extension.tiktok.feedfilter.AdRoutes { *; }
+-keep class app.morphe.extension.tiktok.feedfilter.CardFilters {
+    public static boolean shouldBlockForDramaAd(boolean);
+    public static boolean shouldRefuseSeriesRealtimeAd();
+}
 -keep class app.morphe.extension.tiktok.feedfilter.FeedItemsFilter {
+    public static *** filterDramaFeed(...);
     public static *** filter(com.ss.android.ugc.aweme.feed.model.FeedItemList);
     public static *** filterOnRead(...);
     public static *** topViewPreloadInstalled(...);

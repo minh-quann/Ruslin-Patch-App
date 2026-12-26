@@ -174,10 +174,34 @@ val feedFilterPatch = bytecodePatch(
             move-result-object p3
         """)
         ProfileDetailAdEventFingerprint.method.filterProfileDetailAdEvent()
-        // Series requests ads outside FeedItemList. Reject the real-time response before
-        // insertion and leave swiping available for blocking ads already cached by TikTok.
-        SeriesRealtimeAdValidFingerprint.method.skipAds("const/4 v0, 0x0\nreturn v0")
-        DramaBlockingAdFingerprint.method.skipAds("const/4 v0, 0x0\nreturn v0")
+        // HushFeed 49eaa978: release only the countdown decision, preserving native bookkeeping.
+        DramaBlockingAdFingerprint.method.apply {
+            // Every return, not the first one. This fingerprint does not even name its method,
+            // so a build that answers false down one path and true down another would have had
+            // only one of them filtered, silently.
+            findInstructionIndicesReversedOrThrow { opcode == Opcode.RETURN }.forEach { dramaReturnIndex ->
+                val dramaRegister = getInstruction<OneRegisterInstruction>(dramaReturnIndex).registerA
+                addInstructionsAtControlFlowLabel(
+                    dramaReturnIndex,
+                    """
+                        invoke-static/range {v$dramaRegister .. v$dramaRegister}, $CARD_FILTERS_CLASS_DESCRIPTOR->shouldBlockForDramaAd(Z)Z
+                        move-result v$dramaRegister
+                    """,
+                )
+            }
+        }
+
+        // The series player's own ad slot, which Remove feed ads never reached because the ad
+        // comes from a request of its own and not from the feed list (#286).
+        SeriesRealtimeAdValidFingerprint.method.guardAtEntry(
+            "Feed filter",
+            "invoke-static {}, $CARD_FILTERS_CLASS_DESCRIPTOR->shouldRefuseSeriesRealtimeAd()Z",
+            """
+                const/4 v0, 0x0
+                return v0
+            """,
+        )
+        // The drama tab's own feed answer, which its requests build without FeedItemList (#294).
         SeriesFeedRespConstructorFingerprint.method.filterDramaFeedOnConstruct()
         MidAdReplaceFingerprint.method.skipAds("return-void")
         ProfileAdEligibilityFingerprint.method.skipAds("const/4 v0, 0x0\nreturn v0")
@@ -524,7 +548,7 @@ internal fun MutableMethod.filterDramaFeedOnConstruct() {
             returnIndex,
             """
                 iget-object p1, p0, $SERIES_FEED_RESP_CLASS_DESCRIPTOR->feedItemList:Ljava/util/List;
-                invoke-static/range {p1 .. p1}, $AD_ROUTES->filter(Ljava/util/List;)Ljava/util/List;
+                invoke-static/range {p1 .. p1}, $EXTENSION_CLASS_DESCRIPTOR->filterDramaFeed(Ljava/util/List;)Ljava/util/List;
                 move-result-object p1
                 iput-object p1, p0, $SERIES_FEED_RESP_CLASS_DESCRIPTOR->feedItemList:Ljava/util/List;
             """,
